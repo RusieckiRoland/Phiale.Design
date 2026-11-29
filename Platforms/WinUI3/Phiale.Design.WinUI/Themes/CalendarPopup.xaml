@@ -1,0 +1,24 @@
+<Style xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+       TargetType="FlyoutPresenter">
+  <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Popup.Padding}" />
+  <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Grid.Calendar.Popup}" />
+  <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+  <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+  <Setter Property="Background" Value="Transparent" />
+  <Setter Property="IsDefaultShadowEnabled" Value="False" />
+  <Setter Property="Template">
+    <Setter.Value>
+      <ControlTemplate TargetType="FlyoutPresenter">
+        <Grid Margin="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Popup.ShadowMargin}">
+          <Grid x:Name="CalendarPopupShadowHost" IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw" />
+          <Border x:Name="CalendarPopupSurface" Padding="{TemplateBinding Padding}"
+                  BorderThickness="{TemplateBinding BorderThickness}" BorderBrush="{TemplateBinding BorderBrush}"
+                  CornerRadius="{TemplateBinding CornerRadius}" Background="{ThemeResource Phiale.Design.Brush.Surface.Base}">
+            <ContentPresenter Content="{TemplateBinding Content}" />
+          </Border>
+        </Grid>
+      </ControlTemplate>
+    </Setter.Value>
+  </Setter>
+</Style>

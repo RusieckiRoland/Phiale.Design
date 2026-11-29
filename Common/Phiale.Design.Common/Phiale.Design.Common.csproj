@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <PackageId>Phiale.Design.Common</PackageId>
+    <AssemblyName>Phiale.Design.Core</AssemblyName>
+    <Version>0.1.0-preview.53</Version>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+    <Authors>Roland Rusiecki</Authors>
+    <Description>Platform-neutral Phiale.Design types: density, interaction mode and resolved field metrics. Values are read from the design tokens of the platform packages.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../LICENSE.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

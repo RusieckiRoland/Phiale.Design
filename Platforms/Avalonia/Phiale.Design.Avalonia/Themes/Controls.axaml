@@ -1,0 +1,824 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:p="using:Avalonia.Controls.Primitives" xmlns:design="using:Phiale.Design.Avalonia" xmlns:converters="using:Avalonia.Data.Converters">
+    <ResourceDictionary.MergedDictionaries><ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/ActionGlyphs.axaml"/></ResourceDictionary.MergedDictionaries>
+<!-- A high-contrast separator remains visible without hover or keyboard focus. -->
+<ResourceDictionary.ThemeDictionaries>
+  <ResourceDictionary x:Key="Light"><x:Double x:Key="Phiale.Design.Internal.Panel.Splitter.IdleOpacity">0</x:Double></ResourceDictionary>
+  <ResourceDictionary x:Key="Dark"><x:Double x:Key="Phiale.Design.Internal.Panel.Splitter.IdleOpacity">0</x:Double></ResourceDictionary>
+  <ResourceDictionary x:Key="{x:Static design:DesignThemeVariants.HighContrast}"><x:Double x:Key="Phiale.Design.Internal.Panel.Splitter.IdleOpacity">1</x:Double></ResourceDictionary>
+</ResourceDictionary.ThemeDictionaries>
+    <!-- The host provides FluentTheme before importing this dictionary. No type-keyed themes. -->
+    <ControlTheme x:Key="Phiale.Design.Style.Text.Body" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="FontWeight" Value="{DynamicResource Phiale.Design.Text.Body.FontWeight}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Text.Secondary" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Secondary}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Text.Muted" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Muted}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Text.Caption" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Secondary}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Surface.Panel" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Surface.Card" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Card.Padding}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Neutral" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Neutral.Text" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Accent" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Fill}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Accent.Text" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Danger" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Danger.Fill}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Danger.Border}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Danger.Text" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Danger.Text}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Warning" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Warning.Border}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Badge.Warning.Text" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Button.Secondary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="FontWeight" Value="{DynamicResource Phiale.Design.Text.Button.FontWeight}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Style Selector="^:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Strong}" />
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pressed /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pressed">        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Internal.Opacity.Pressed}" /></Style>
+        <Style Selector="^:focus-visible /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" />
+        </Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+        <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+            <Style Selector="^:pressed:pointerover:not(:disabled) /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Strong}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Button.Primary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Text}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="FontWeight" Value="{DynamicResource Phiale.Design.Text.Button.FontWeight}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Style Selector="^:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Accent.Strong}" />
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Accent.Strong}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Text}" />
+        </Style>
+        <Style Selector="^:pressed /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Text}" />
+        </Style>
+        <Style Selector="^:pressed">        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Internal.Opacity.Pressed}" /></Style>
+        <Style Selector="^:focus-visible /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" />
+        </Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+        <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+            <Style Selector="^:pressed:pointerover:not(:disabled) /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Accent.Strong}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Accent.Strong}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Text}" />
+        </Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Button.Danger" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Danger.Fill}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Danger.Border}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Danger.Text}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="FontWeight" Value="{DynamicResource Phiale.Design.Text.Button.FontWeight}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Style Selector="^:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Danger.Hover.Fill}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Danger.Hover.Border}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Danger.Text}" />
+        </Style>
+        <Style Selector="^:pressed /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Danger.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Danger.Text}" />
+        </Style>
+        <Style Selector="^:pressed">        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Internal.Opacity.Pressed}" /></Style>
+        <Style Selector="^:focus-visible /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" />
+        </Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+        <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+            <Style Selector="^:pressed:pointerover:not(:disabled) /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Danger.Hover.Fill}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Danger.Hover.Border}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Danger.Text}" />
+        </Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Button.Tertiary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Subtle}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="FontWeight" Value="{DynamicResource Phiale.Design.Text.Button.FontWeight}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Style Selector="^:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Strong}" />
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pressed /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pressed">        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Internal.Opacity.Pressed}" /></Style>
+        <Style Selector="^:focus-visible /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" />
+        </Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+        <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+            <Style Selector="^:pressed:pointerover:not(:disabled) /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Strong}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.ToggleButton" TargetType="p:ToggleButton" BasedOn="{StaticResource {x:Type p:ToggleButton}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Style Selector="^:pointerover /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pressed /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pressed">        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Internal.Opacity.Pressed}" /></Style>
+        <Style Selector="^:checked /template/ ContentPresenter#PART_ContentPresenter">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Fill}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}" />
+        </Style>
+        <Style Selector="^:focus-visible /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" />
+        </Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+        <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+        </Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.TextBox" TargetType="TextBox" BasedOn="{StaticResource {x:Type TextBox}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.TextInput.Padding}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="SelectionBrush" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Fill}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="SelectionForegroundBrush" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}" />
+        <Style Selector="^:focus, ^:pointerover, ^:disabled">
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        </Style>
+        <Style Selector="^:pointerover /template/ Border#PART_BorderElement">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        </Style>
+        <Style Selector="^:focus /template/ Border#PART_BorderElement">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" />
+        </Style>
+        <Style Selector="^:error /template/ Border#PART_BorderElement">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Danger.Border}" />
+        </Style>
+        <Style Selector="^:disabled">        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Opacity.Disabled}" /></Style>
+    </ControlTheme>
+    <Geometry x:Key="Phiale.Design.Geometry.ChevronDown">M 1,3 L 6,8 L 11,3</Geometry>
+    <Geometry x:Key="Phiale.Design.Geometry.ChevronUp">M 1,8 L 6,3 L 11,8</Geometry>
+    <Geometry x:Key="Phiale.Design.Geometry.ChevronRight">M 3,1 L 8,6 L 3,11</Geometry>
+    <Geometry x:Key="Phiale.Design.Geometry.ChevronLeft">M 8,1 L 3,6 L 8,11</Geometry>
+    <ControlTheme x:Key="Phiale.Design.Style.ComboBoxItem" TargetType="ComboBoxItem" BasedOn="{StaticResource {x:Type ComboBoxItem}}">
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Thickness.ComboBox.Item.Padding}"/>
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}"/>
+        <Setter Property="Template"><ControlTemplate><ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}" Foreground="{TemplateBinding Foreground}" CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}"/></ControlTemplate></Setter>
+        <Style Selector="^:pointerover, ^:selected"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Fill}"/><Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}"/></Style>
+        <Style Selector="^:disabled"><Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}"/></Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.ComboBox" TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}"/>
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}"/>
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}"/>
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}"/>
+        <Setter Property="Padding" Value="{DynamicResource Phiale.Design.Internal.Thickness.TextInput.Padding}"/>
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}"/>
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}"/>
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}"/>
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}"/>
+        <Setter Property="ItemContainerTheme" Value="{StaticResource Phiale.Design.Style.ComboBoxItem}"/>
+        <Setter Property="Template"><ControlTemplate>
+          <Grid>
+            <Border Name="PART_Surface" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}">
+              <Grid ColumnDefinitions="*,Auto">
+                <ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" Margin="{DynamicResource Phiale.Design.Thickness.ComboBox.Content.Margin}" VerticalAlignment="Center"/>
+                <Border Grid.Column="1" Width="{DynamicResource Phiale.Design.Size.ComboBox.DisclosureWidth}">
+                  <Path Name="PART_Chevron" Data="{StaticResource Phiale.Design.Geometry.ChevronDown}" Width="{DynamicResource Phiale.Design.Size.ChevronIcon}" Height="{DynamicResource Phiale.Design.Size.ChevronIcon}" Stretch="Uniform" Stroke="{TemplateBinding Foreground}" StrokeThickness="{DynamicResource Phiale.Design.Size.ChevronStroke}" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                </Border>
+              </Grid>
+            </Border>
+            <Popup Name="PART_Popup" IsOpen="{TemplateBinding IsDropDownOpen, Mode=TwoWay}" Placement="Bottom" IsLightDismissEnabled="True" MinWidth="{Binding Bounds.Width, RelativeSource={RelativeSource TemplatedParent}}">
+              <Border Name="PART_PopupSurface" Background="{DynamicResource Phiale.Design.Brush.Surface.Base}" BorderBrush="{DynamicResource Phiale.Design.Brush.Border.Default}" BorderThickness="{DynamicResource Phiale.Design.Thickness.Border.Default}" CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}" ClipToBounds="True">
+                <ScrollViewer Name="PART_ScrollViewer" MaxHeight="{TemplateBinding MaxDropDownHeight}" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto"><ItemsPresenter Name="PART_ItemsPresenter" ItemsPanel="{TemplateBinding ItemsPanel}"/></ScrollViewer>
+              </Border>
+            </Popup>
+          </Grid>
+        </ControlTemplate></Setter>
+        <Style Selector="^:pointerover:not(:disabled) /template/ Border#PART_Surface"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}"/><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}"/></Style>
+        <Style Selector="^:focus-within /template/ Border#PART_Surface"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}"/></Style>
+        <Style Selector="^:dropdownopen /template/ Path#PART_Chevron"><Setter Property="Data" Value="{StaticResource Phiale.Design.Geometry.ChevronUp}"/></Style>
+        <Style Selector="^:disabled"><Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}"/><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}"/><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}"/></Style>
+    </ControlTheme>
+    <!-- Transparent page targets match the WPF scrollbar, without arrow buttons. -->
+    <ControlTheme x:Key="Phiale.Design.Internal.ScrollPageButton" TargetType="RepeatButton">
+      <Setter Property="Focusable" Value="False"/><Setter Property="MinWidth" Value="0"/><Setter Property="MinHeight" Value="0"/>
+      <Setter Property="Template"><ControlTemplate><Border Background="Transparent"/></ControlTemplate></Setter>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Internal.ScrollThumb" TargetType="p:Thumb">
+      <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Scroll.Thumb}"/>
+      <Setter Property="Template"><ControlTemplate><Border Margin="{DynamicResource Phiale.Design.Internal.Thickness.ScrollBar.Thumb.Padding}" Background="{TemplateBinding Background}" CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}"/></ControlTemplate></Setter>
+      <Style Selector="^:pointerover, ^:pressed"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Scroll.Thumb.Hover}"/></Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.ScrollBar" TargetType="p:ScrollBar">
+      <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Scroll.Track}"/>
+      <Setter Property="MinWidth" Value="0"/><Setter Property="MinHeight" Value="0"/>
+      <Setter Property="Template"><ControlTemplate><Border Background="{TemplateBinding Background}" CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}">
+        <p:Track Name="PART_Track" Orientation="{TemplateBinding Orientation}" Minimum="{TemplateBinding Minimum}" Maximum="{TemplateBinding Maximum}" ViewportSize="{TemplateBinding ViewportSize}" Value="{TemplateBinding Value, Mode=TwoWay}">
+          <p:Track.DecreaseButton><RepeatButton Name="PART_PageUpButton" Theme="{StaticResource Phiale.Design.Internal.ScrollPageButton}"/></p:Track.DecreaseButton>
+          <p:Track.Thumb><p:Thumb Name="PART_Thumb" Theme="{StaticResource Phiale.Design.Internal.ScrollThumb}"/></p:Track.Thumb>
+          <p:Track.IncreaseButton><RepeatButton Name="PART_PageDownButton" Theme="{StaticResource Phiale.Design.Internal.ScrollPageButton}"/></p:Track.IncreaseButton>
+        </p:Track>
+      </Border></ControlTemplate></Setter>
+      <Style Selector="^[Orientation=Vertical] /template/ p|Track"><Setter Property="IsDirectionReversed" Value="True"/></Style><Style Selector="^[Orientation=Vertical]"><Setter Property="Width" Value="{DynamicResource Phiale.Design.Size.ScrollBar.Thickness}"/></Style>
+      <Style Selector="^[Orientation=Horizontal]"><Setter Property="Height" Value="{DynamicResource Phiale.Design.Size.ScrollBar.Thickness}"/></Style>
+      <Style Selector="^[Orientation=Vertical] /template/ p|Thumb"><Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.ScrollBar.Thumb.Minimum}"/></Style>
+      <Style Selector="^[Orientation=Horizontal] /template/ p|Thumb"><Setter Property="MinWidth" Value="{DynamicResource Phiale.Design.Internal.Size.ScrollBar.Thumb.Minimum}"/></Style>
+      <Style Selector="^:disabled"><Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Opacity.Disabled}"/></Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Input.RangeThumb" TargetType="ContentControl">
+        <Setter Property="Width" Value="24" />
+        <Setter Property="Height" Value="24" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Grid Background="Transparent">
+                    <Ellipse Name="FocusRing" Width="24" Height="24" Stroke="{DynamicResource Phiale.Design.Brush.Focus.Ring}" StrokeThickness="2" IsVisible="False"/>
+                    <Ellipse Name="HoverInk" Width="23" Height="23" Fill="{DynamicResource Phiale.Design.Brush.Border.Accent}" Opacity="0.18" IsVisible="False"/>
+                    <Border Name="Body" Width="17" Height="17" CornerRadius="9" Background="{DynamicResource Phiale.Design.Brush.Surface.Base}"
+                            BorderBrush="{DynamicResource Phiale.Design.Brush.Border.Accent}" BorderThickness="1.5">
+                        <Border Name="Dot" Width="9" Height="9" CornerRadius="5" HorizontalAlignment="Center" VerticalAlignment="Center" Background="{DynamicResource Phiale.Design.Brush.Border.Accent}"/>
+                    </Border>
+
+                </Grid>
+            </ControlTemplate>
+        </Setter>
+        <Style Selector="^:phiale-hover /template/ Ellipse#HoverInk"><Setter Property="IsVisible" Value="True"/></Style>
+
+        <Style Selector="^:phiale-active /template/ Ellipse#FocusRing"><Setter Property="IsVisible" Value="True"/></Style>
+
+        <Style Selector="^:phiale-readonly /template/ Border#Body"><Setter Property="CornerRadius" Value="2"/></Style>
+        <Style Selector="^:phiale-readonly /template/ Border#Dot"><Setter Property="CornerRadius" Value="0"/></Style>
+        <Style Selector="^:disabled /template/ Border#Body">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}"/>
+        </Style>
+        <Style Selector="^:disabled /template/ Border#Dot"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}"/></Style>
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.Input.RangeValueBadge" TargetType="ContentControl">
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border Padding="5,1" CornerRadius="3" Background="{DynamicResource Phiale.Design.Brush.Text.Primary}">
+                    <TextBlock Text="{TemplateBinding Content}" FontSize="11" FontWeight="SemiBold"
+                               Foreground="{DynamicResource Phiale.Design.Brush.Surface.Base}"/>
+                </Border>
+            </ControlTemplate>
+        </Setter>
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.ScrollViewer" TargetType="ScrollViewer" BasedOn="{StaticResource {x:Type ScrollViewer}}">
+      <Style Selector="^ /template/ p|ScrollBar"><Setter Property="Theme" Value="{StaticResource Phiale.Design.Style.ScrollBar}"/></Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.CheckBox" TargetType="CheckBox">
+        <Setter Property="HorizontalContentAlignment" Value="Left" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Strong}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border Background="Transparent" Padding="{TemplateBinding Padding}">
+                <Grid ColumnDefinitions="Auto,Auto" HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                      VerticalAlignment="{TemplateBinding VerticalContentAlignment}">
+                    <Border Name="PART_Indicator" VerticalAlignment="Center" CornerRadius="{DynamicResource Phiale.Design.Radius.CheckBox}"
+                            Width="{DynamicResource Phiale.Design.Internal.Size.CheckBox.Glyph}"
+                            Height="{DynamicResource Phiale.Design.Internal.Size.CheckBox.Glyph}"
+                            Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}">
+                        <Grid>
+                            <Path Name="PART_Check" IsVisible="False" Data="M 2,7 L 6,11 L 12,3"
+                                  Stroke="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}"
+                                  StrokeThickness="{DynamicResource Phiale.Design.Size.Focus.Stroke}" />
+                            <Path Name="PART_Mixed" IsVisible="False" Data="M 3,7 L 11,7"
+                                  Stroke="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}"
+                                  StrokeThickness="{DynamicResource Phiale.Design.Size.Focus.Stroke}" />
+                        </Grid>
+                    </Border>
+                    <ContentPresenter Name="PART_ContentPresenter" Grid.Column="1" VerticalAlignment="Center"
+                                      IsVisible="{TemplateBinding Content, Converter={x:Static converters:ObjectConverters.IsNotNull}}"
+                                      Margin="{DynamicResource Phiale.Design.Internal.Thickness.CheckBox.Content.Margin}"
+                                      Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
+                                      RecognizesAccessKey="True" Foreground="{TemplateBinding Foreground}" />
+                </Grid>
+                </Border>
+            </ControlTemplate>
+        </Setter>
+        <Style Selector="^:pointerover"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" /></Style>
+        <Style Selector="^:checked, ^:indeterminate">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Fill}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+        </Style>
+        <Style Selector="^:checked /template/ Path#PART_Check"><Setter Property="IsVisible" Value="True" /></Style>
+        <Style Selector="^:indeterminate /template/ Path#PART_Mixed"><Setter Property="IsVisible" Value="True" /></Style>
+        <Style Selector="^:focus-visible"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" /></Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+        </Style>
+        <Style Selector="^:disabled /template/ Path"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" /></Style>
+    </ControlTheme>
+
+    <!-- Private templates belong to the base calendar, never to the global Button theme. -->
+    <ControlTheme x:Key="Phiale.Design.Internal.Theme.Calendar.Cell" TargetType="Button">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="CornerRadius" Value="{DynamicResource Phiale.Design.Radius.Medium}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="MinWidth" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="MinHeight" Value="{DynamicResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+        <Setter Property="Margin" Value="{DynamicResource Phiale.Design.Internal.Thickness.Calendar.Cell.Margin}" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border Name="PART_Root" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}">
+                    <ContentPresenter Content="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}"
+                                      HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+            </ControlTemplate>
+        </Setter>
+        <Style Selector="^:today"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" /></Style>
+        <Style Selector="^:inactive, ^:blackout"><Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Muted}" /></Style>
+        <Style Selector="^:pointerover"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" /></Style>
+        <Style Selector="^:selected">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+        </Style>
+        <Style Selector="^:focus-visible"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" /></Style>
+        <Style Selector="^:disabled">
+            <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+            <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" />
+        </Style>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Internal.Theme.Calendar.Day" TargetType="p:CalendarDayButton"
+                  BasedOn="{StaticResource Phiale.Design.Internal.Theme.Calendar.Cell}" />
+    <ControlTheme x:Key="Phiale.Design.Internal.Theme.Calendar.Month" TargetType="p:CalendarButton"
+                  BasedOn="{StaticResource Phiale.Design.Internal.Theme.Calendar.Cell}" />
+    <ControlTheme x:Key="Phiale.Design.Internal.Theme.Calendar.Item" TargetType="p:CalendarItem">
+        <Setter Property="DayTitleTemplate">
+            <Template><TextBlock Text="{Binding}" HorizontalAlignment="Center" Theme="{StaticResource Phiale.Design.Style.Text.Secondary}" /></Template>
+        </Setter>
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}">
+                    <Grid Name="PART_Root" RowDefinitions="Auto,*">
+                        <Grid ColumnDefinitions="Auto,*,Auto" Background="{TemplateBinding HeaderBackground}">
+                            <Button Name="PART_PreviousButton" Content="‹" Theme="{StaticResource Phiale.Design.Style.Button.Tertiary}" />
+                            <Button Name="PART_HeaderButton" Grid.Column="1" Theme="{StaticResource Phiale.Design.Style.Button.Tertiary}" />
+                            <Button Name="PART_NextButton" Grid.Column="2" Content="›" Theme="{StaticResource Phiale.Design.Style.Button.Tertiary}" />
+                        </Grid>
+                        <Grid Name="PART_MonthView" Grid.Row="1" ColumnDefinitions="*,*,*,*,*,*,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto" />
+                        <Grid Name="PART_YearView" Grid.Row="1" ColumnDefinitions="*,*,*,*" RowDefinitions="Auto,Auto,Auto" IsVisible="False" />
+                    </Grid>
+                </Border>
+            </ControlTemplate>
+        </Setter>
+    </ControlTheme>
+    <ControlTheme x:Key="Phiale.Design.Style.Calendar" TargetType="Calendar" BasedOn="{StaticResource {x:Type Calendar}}">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+        <Setter Property="HeaderBackground" Value="{DynamicResource Phiale.Design.Brush.Surface.Header}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+        <Setter Property="BorderThickness" Value="{DynamicResource Phiale.Design.Thickness.Border.Default}" />
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Grid Name="PART_Root">
+                <p:CalendarItem Name="PART_CalendarItem" Theme="{StaticResource Phiale.Design.Internal.Theme.Calendar.Item}"
+                                Background="{TemplateBinding Background}" HeaderBackground="{TemplateBinding HeaderBackground}"
+                                Foreground="{TemplateBinding Foreground}" BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}" FontFamily="{TemplateBinding FontFamily}"
+                                FontSize="{TemplateBinding FontSize}">
+                    <p:CalendarItem.Resources>
+                        <ControlTheme x:Key="{x:Type p:CalendarDayButton}" TargetType="p:CalendarDayButton"
+                                      BasedOn="{StaticResource Phiale.Design.Internal.Theme.Calendar.Day}" />
+                        <ControlTheme x:Key="{x:Type p:CalendarButton}" TargetType="p:CalendarButton"
+                                      BasedOn="{StaticResource Phiale.Design.Internal.Theme.Calendar.Month}" />
+                    </p:CalendarItem.Resources>
+                </p:CalendarItem>
+                </Grid>
+            </ControlTemplate>
+        </Setter>
+    </ControlTheme>
+<!-- Panel splitter mirrors the WPF Panel.Splitter; consumers only select the theme. -->
+<ControlTheme x:Key="Phiale.Design.Style.Panel.Splitter" TargetType="p:Thumb">
+  <Setter Property="Width" Value="{DynamicResource Phiale.Design.Size.Workspace.SplitterHitWidth}"/>
+  <Setter Property="Focusable" Value="True"/>
+  <Setter Property="Cursor" Value="SizeWestEast"/>
+  <Setter Property="UseLayoutRounding" Value="True"/>
+  <Setter Property="Background" Value="Transparent"/>
+  <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Accent}"/>
+  <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}"/>
+  <Setter Property="Template">
+    <ControlTemplate>
+      <Grid Background="{TemplateBinding Background}">
+        <Border Name="Track" Width="{DynamicResource Phiale.Design.Size.Panel.SplitterIndicator}"
+                HorizontalAlignment="Center" CornerRadius="1" Background="{TemplateBinding BorderBrush}"
+                Opacity="{DynamicResource Phiale.Design.Internal.Panel.Splitter.IdleOpacity}"/>
+        <Border Name="Grip" Width="4" Height="18" CornerRadius="2"
+                HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False"
+                Background="{DynamicResource Phiale.Design.Brush.Surface.Workspace}">
+          <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="3">
+            <Ellipse Width="2" Height="2" Fill="{DynamicResource Phiale.Design.Brush.Text.Muted}"/>
+            <Ellipse Width="2" Height="2" Fill="{DynamicResource Phiale.Design.Brush.Text.Muted}"/>
+            <Ellipse Width="2" Height="2" Fill="{DynamicResource Phiale.Design.Brush.Text.Muted}"/>
+          </StackPanel>
+        </Border>
+      </Grid>
+    </ControlTemplate>
+  </Setter>
+  <!-- The horizontal class is the Avalonia equivalent of SplitterVisual.Orientation. -->
+  <Style Selector="^.horizontal">
+    <Setter Property="Width" Value="NaN"/>
+    <Setter Property="Height" Value="{DynamicResource Phiale.Design.Size.Workspace.SplitterHitWidth}"/>
+    <Setter Property="Cursor" Value="SizeNorthSouth"/>
+  </Style>
+  <Style Selector="^.horizontal /template/ Border#Track">
+    <Setter Property="Width" Value="NaN"/>
+    <Setter Property="Height" Value="{DynamicResource Phiale.Design.Size.Panel.SplitterIndicator}"/>
+    <Setter Property="HorizontalAlignment" Value="Stretch"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </Style>
+  <Style Selector="^.horizontal /template/ Border#Grip">
+    <Setter Property="RenderTransform"><RotateTransform Angle="90"/></Setter>
+  </Style>
+  <Style Selector="^:pointerover /template/ Border#Track, ^:focus-visible /template/ Border#Track, ^:pressed /template/ Border#Track, ^.resizing /template/ Border#Track">
+    <Setter Property="Opacity" Value="1"/>
+    <Setter Property="Background" Value="{Binding Foreground, RelativeSource={RelativeSource TemplatedParent}}"/>
+  </Style>
+</ControlTheme>
+
+    <!-- Same options geometry and 14-DIP canvas as WPF. -->
+    <GeometryGroup x:Key="Phiale.Design.Geometry.Options">
+        <EllipseGeometry Center="3,7" RadiusX="1" RadiusY="1"/>
+        <EllipseGeometry Center="7,7" RadiusX="1" RadiusY="1"/>
+        <EllipseGeometry Center="11,7" RadiusX="1" RadiusY="1"/>
+    </GeometryGroup>
+    <ControlTheme x:Key="Phiale.Design.Style.OptionsGlyph" TargetType="ContentControl">
+        <Setter Property="Width" Value="{DynamicResource Phiale.Design.Size.DisclosureGlyph}"/>
+        <Setter Property="Height" Value="{DynamicResource Phiale.Design.Size.DisclosureGlyph}"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+        <Setter Property="VerticalAlignment" Value="Center"/>
+        <Setter Property="IsHitTestVisible" Value="False"/>
+        <Setter Property="Focusable" Value="False"/>
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}"/>
+        <Setter Property="Template"><ControlTemplate>
+            <Viewbox Stretch="Uniform"><Canvas Width="14" Height="14">
+                <Path Name="OptionsDots" Data="{StaticResource Phiale.Design.Geometry.Options}" Fill="{TemplateBinding Foreground}"/>
+            </Canvas></Viewbox>
+        </ControlTemplate></Setter>
+    </ControlTheme>
+    <x:Double x:Key="Phiale.Design.Internal.Size.Menu.TextHeight">17</x:Double>
+    <!-- Explicit checkbox chrome for menus; ordinary checkboxes keep their existing theme. -->
+    <ControlTheme x:Key="Phiale.Design.Style.CheckBox.Menu" TargetType="CheckBox" BasedOn="{StaticResource Phiale.Design.Style.CheckBox}">
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="UseLayoutRounding" Value="True"/>
+        <Setter Property="Template"><ControlTemplate>
+            <Border Name="Row" Background="Transparent" BorderBrush="Transparent" BorderThickness="1"
+                    CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}" Padding="{TemplateBinding Padding}">
+                <Grid ColumnDefinitions="Auto,*">
+                    <Border Name="Box" Width="{DynamicResource Phiale.Design.Size.CheckBox}" Height="{DynamicResource Phiale.Design.Size.CheckBox}"
+                            BorderBrush="{TemplateBinding BorderBrush}" Background="{TemplateBinding Background}"
+                            BorderThickness="{DynamicResource Phiale.Design.Thickness.Border.Default}" CornerRadius="{DynamicResource Phiale.Design.Radius.CheckBox}" VerticalAlignment="Center">
+                        <Viewbox Width="12" Height="12"><Canvas Width="12" Height="12">
+                            <Path Name="Mark" IsVisible="False" Data="M 2,6 L 5,9 10,3" Stroke="{TemplateBinding Foreground}"
+                                  StrokeThickness="2" StrokeLineCap="Round" StrokeJoin="Round"/>
+                        </Canvas></Viewbox>
+                    </Border>
+                    <ContentPresenter Name="PART_ContentPresenter" Grid.Column="1" Margin="8,0,0,0" VerticalAlignment="Center" Height="{DynamicResource Phiale.Design.Internal.Size.Menu.TextHeight}"
+                                      Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" RecognizesAccessKey="True"
+                                      Foreground="{TemplateBinding Foreground}"/>
+                </Grid>
+            </Border>
+        </ControlTemplate></Setter>
+        <Style Selector="^:checked"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Strong}"/></Style>
+        <Style Selector="^:checked /template/ Path#Mark"><Setter Property="IsVisible" Value="True"/><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Selection.Active.Text}"/></Style>
+        <Style Selector="^:disabled /template/ Path#Mark"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}"/></Style>
+    </ControlTheme>
+
+  <ControlTheme x:Key="Phiale.Design.Style.Input.Stepper.Button" TargetType="RepeatButton">
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="MinWidth" Value="0" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Template">
+      <ControlTemplate>
+        <Grid Background="Transparent">
+          <Border x:Name="Chrome" Height="{DynamicResource Phiale.Design.Size.Input.Stepper.FeedbackHeight}" VerticalAlignment="Center" Margin="{DynamicResource Phiale.Design.Thickness.Input.Stepper.FeedbackInset}" CornerRadius="{DynamicResource Phiale.Design.Radius.Input.Stepper.Pair}" Background="{TemplateBinding Background}"
+                  BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}">
+            <Path x:Name="Glyph" Data="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" Width="{DynamicResource Phiale.Design.Size.Input.Icon}" Height="{DynamicResource Phiale.Design.Size.Input.Icon}" Stroke="{DynamicResource Phiale.Design.Brush.Text.Primary}" StrokeThickness="{DynamicResource Phiale.Design.Size.Input.Icon.Stroke}" StrokeLineCap="Round" StrokeJoin="Round" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" />
+          </Border>
+        </Grid>
+      </ControlTemplate>
+    </Setter>
+    <Style Selector="^:pointerover /template/ Border#Chrome"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Stepper.Hover}" /></Style>
+    <Style Selector="^:pointerover /template/ Path#Glyph"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Text.Stepper.Active}" /></Style>
+    <Style Selector="^:pressed /template/ Border#Chrome"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Stepper.Pressed}" /></Style>
+    <Style Selector="^:pressed /template/ Path#Glyph"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Text.Stepper.Active}" /></Style>
+    <Style Selector="^:focus-visible /template/ Border#Chrome"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" /></Style>
+    <Style Selector="^:disabled /template/ Path#Glyph"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Text.TouchAction.Disabled}" /></Style>
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.Input.Clock.Option" TargetType="ListBoxItem">
+    <Setter Property="Height" Value="23" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="Template">
+      <ControlTemplate>
+        <ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}"
+          Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1"
+          HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+      </ControlTemplate>
+    </Setter>
+    <Style Selector="^:pointerover">
+      <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" />
+    </Style>
+    <Style Selector="^:selected">
+      <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Accent.Subtle}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
+    </Style>
+    <Style Selector="^:selected:focus">
+      <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+    </Style>
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.Input.Clock.List" TargetType="ListBox">
+    <Setter Property="ItemContainerTheme" Value="{StaticResource Phiale.Design.Style.Input.Clock.Option}" />
+    <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Input}" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="Template">
+      <ControlTemplate>
+        <Border BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Background="{TemplateBinding Background}">
+          <ScrollViewer Name="PART_ScrollViewer" Theme="{StaticResource Phiale.Design.Style.ScrollViewer}" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto" AllowAutoHide="False">
+            <ItemsPresenter Name="PART_ItemsPresenter" ItemsPanel="{TemplateBinding ItemsPanel}" />
+          </ScrollViewer>
+        </Border>
+      </ControlTemplate>
+    </Setter>
+  </ControlTheme>
+
+  <ControlTheme x:Key="Phiale.Design.Style.RadioButton" TargetType="RadioButton">
+    <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="FocusAdorner" Value="{x:Null}" />
+    <Setter Property="Template">
+      <ControlTemplate>
+        <Border Name="Frame" Background="{TemplateBinding Background}" BorderBrush="Transparent" BorderThickness="2"
+                CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}" Padding="5,4">
+          <StackPanel Orientation="Horizontal" Spacing="6">
+            <Grid Width="20" Height="20" VerticalAlignment="Center">
+              <Ellipse Name="Halo" Width="24" Height="24" Margin="-2" IsVisible="False"
+                       Fill="{DynamicResource Phiale.Design.Brush.Input.Choice.Halo}"/>
+              <Ellipse Name="Ring" Width="{DynamicResource Phiale.Design.Size.Radio.Outer}" Height="{DynamicResource Phiale.Design.Size.Radio.Outer}"
+                       Stroke="{DynamicResource Phiale.Design.Brush.Border.Input}" StrokeThickness="{DynamicResource Phiale.Design.Size.Border.Stroke}"
+                       Fill="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+              <Ellipse Name="Dot" Width="{DynamicResource Phiale.Design.Size.Radio.Inner}" Height="{DynamicResource Phiale.Design.Size.Radio.Inner}" IsVisible="False" Fill="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+            </Grid>
+            <ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" VerticalAlignment="Center" />
+            <Path Name="RadioLock" Width="14" Height="14" VerticalAlignment="Center" IsVisible="False" Stretch="Uniform"
+                  Stroke="{DynamicResource Phiale.Design.Brush.Text.Secondary}" StrokeThickness="1.25"
+                  Data="{DynamicResource Phiale.Design.Geometry.Input.Lock}" />
+          </StackPanel>
+        </Border>
+      </ControlTemplate>
+    </Setter>
+    <Style Selector="^:readonly /template/ Path#RadioLock"><Setter Property="IsVisible" Value="True" /></Style>
+    <Style Selector="^:checked /template/ Ellipse#Dot"><Setter Property="IsVisible" Value="True" /></Style>
+    <Style Selector="^:checked /template/ Ellipse#Ring"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" /></Style>
+    <Style Selector="^:pointerover:not(:readonly):not(:disabled) /template/ Ellipse#Halo"><Setter Property="IsVisible" Value="True" /></Style>
+    <Style Selector="^:pressed:not(:readonly) /template/ Ellipse#Halo"><Setter Property="Fill" Value="{DynamicResource Phiale.Design.Brush.Surface.Accent.Subtle}" /></Style>
+    <Style Selector="^:focus-visible:not(:readonly) /template/ Border#Frame"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" /></Style>
+    <Style Selector="^:invalid:not(:focus-visible):not(:readonly) /template/ Ellipse#Ring"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Danger.Border}" /></Style>
+    <Style Selector="^:invalid:not(:focus-visible):not(:readonly) /template/ Ellipse#Dot"><Setter Property="Fill" Value="{DynamicResource Phiale.Design.Brush.Danger.Border}" /></Style>
+    <Style Selector="^:readonly /template/ Ellipse#Ring"><Setter Property="StrokeDashArray" Value="2,2" /></Style>
+    <Style Selector="^:disabled"><Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" /></Style>
+    <Style Selector="^:disabled /template/ Ellipse#Ring"><Setter Property="Stroke" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" /><Setter Property="Fill" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" /></Style>
+    <Style Selector="^:disabled /template/ Ellipse#Dot"><Setter Property="Fill" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" /></Style>
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.SwitchGroupOption" TargetType="p:ToggleButton">
+    <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FocusAdorner" Value="{x:Null}" />
+    <Setter Property="Template">
+      <ControlTemplate>
+        <Border Name="SwitchFrame" Background="Transparent" BorderBrush="Transparent" BorderThickness="2" Padding="2,2,10,2"
+                CornerRadius="{DynamicResource Phiale.Design.Radius.Medium}">
+          <StackPanel Orientation="Horizontal" Spacing="10" VerticalAlignment="Center">
+            <Grid Width="38" Height="20" VerticalAlignment="Center">
+              <Border Name="Track" CornerRadius="10" Background="{DynamicResource Phiale.Design.Brush.Surface.Base}"
+                      BorderBrush="{DynamicResource Phiale.Design.Brush.Border.Input}" BorderThickness="1.5">
+                <Ellipse Name="Thumb" Width="12" Height="12" Margin="3,0" VerticalAlignment="Center" HorizontalAlignment="Left"
+                         Fill="{DynamicResource Phiale.Design.Brush.Text.Secondary}" />
+              </Border>
+              <Rectangle Name="ReadOnlyTrack" RadiusX="10" RadiusY="10" StrokeThickness="1.5" StrokeDashArray="2,2" IsVisible="False"
+                         IsHitTestVisible="False" Stroke="{DynamicResource Phiale.Design.Brush.Border.Input}" />
+            </Grid>
+            <ContentPresenter Name="PART_ContentPresenter" Content="{TemplateBinding Content}"
+                              ContentTemplate="{TemplateBinding ContentTemplate}" VerticalAlignment="Center" />
+            <Path Name="SwitchLock" Width="12" Height="12" VerticalAlignment="Center" IsVisible="False" Stretch="Uniform"
+                  Stroke="{DynamicResource Phiale.Design.Brush.Text.Secondary}" StrokeThickness="1"
+                  Data="{DynamicResource Phiale.Design.Geometry.Input.Lock}" />
+          </StackPanel>
+        </Border>
+      </ControlTemplate>
+    </Setter>
+    <Style Selector="^:checked /template/ Border#Track">
+      <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Accent}" />
+    </Style>
+    <Style Selector="^:checked /template/ Ellipse#Thumb">
+      <Setter Property="HorizontalAlignment" Value="Right" />
+      <Setter Property="Fill" Value="{DynamicResource Phiale.Design.Brush.Text.OnContrast}" />
+    </Style>
+    <Style Selector="^:pointerover:not(:readonly) /template/ Border#SwitchFrame"><Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Hover.Fill}" /></Style>
+    <Style Selector="^:focus-visible:not(:readonly) /template/ Border#SwitchFrame"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Focus.Ring}" /></Style>
+    <Style Selector="^:readonly:not(:disabled) /template/ Border#Track"><Setter Property="BorderBrush" Value="Transparent" /></Style>
+    <Style Selector="^:readonly:not(:disabled) /template/ Rectangle#ReadOnlyTrack"><Setter Property="IsVisible" Value="True" /></Style>
+    <Style Selector="^:readonly:not(:disabled) /template/ Path#SwitchLock"><Setter Property="IsVisible" Value="True" /></Style>
+    <Style Selector="^:disabled"><Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" /></Style>
+    <Style Selector="^:disabled /template/ Border#Track">
+      <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Disabled.Fill}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Disabled.Border}" />
+    </Style>
+    <Style Selector="^:disabled /template/ Ellipse#Thumb"><Setter Property="Fill" Value="{DynamicResource Phiale.Design.Brush.Disabled.Text}" /></Style>
+  </ControlTheme>
+</ResourceDictionary>
+

@@ -1,0 +1,5 @@
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+Inter font assets extracted without modification from the existing Avalonia.Fonts.Inter 11.3.7 package.
+The generated Inter.ttc groups these six faces for WinUI; glyph data and font names are retained.
+These fonts remain under the SIL Open Font License 1.1 in OFL.txt, separately from the Phiale software license.

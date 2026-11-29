@@ -1,0 +1,13 @@
+{
+  "source": "Existing Avalonia.Fonts.Inter 11.3.7 NuGet assets",
+  "author": "The Inter Project Authors",
+  "sha256": {
+    "Inter-Bold.ttf": "790c108befe859dac2ddbd20af3fbb6917c601b3d544c8a05761519f3b5508fe",
+    "Inter-Light.ttf": "c44ff7a5fde4816f94fc1e5e232b021a812a411339ddd08b0a475ca6e21db810",
+    "Inter-Medium.ttf": "10d48331f5b3c7362ca357b00c17ac4863ad35199b13b0eceb0962c8c1ad7dc9",
+    "Inter-Regular.ttf": "41ab0f707a2bfab8133ccdfcdab52282f5f79e5751f43a264805451c7bb95fb8",
+    "Inter-SemiBold.ttf": "e8cbc2b88bc4268237ff5e251776d3c54edcb14e015a9e66e4883bde4b55f13f",
+    "Inter-Thin.ttf": "b778a52b84f39ba1d3b08553a246643573b33453b5481b4d09c604bccced930d",
+    "Inter.ttc": "65b0d207ebb38270b928e040e1919ae65e2b60449800a3dbdeba112957cc099f"
+  }
+}

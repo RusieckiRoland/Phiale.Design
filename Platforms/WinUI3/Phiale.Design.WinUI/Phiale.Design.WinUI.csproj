@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+    <UseWinUI>true</UseWinUI>
+    <Nullable>enable</Nullable>
+    <PackageId>Phiale.Design.WinUI</PackageId>
+    <Version>0.1.0-preview.54.inputs.6</Version>
+    <PackageReleaseNotes>Shared Inter typography and input resources. The WPF package includes opt-in color emoji for participating editors.</PackageReleaseNotes>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+    <Authors>Roland Rusiecki</Authors>
+    <Description>Design tokens, Light, Dark, and HighContrast themes, and explicitly selected control styles for WinUI 3.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../Common/Phiale.Design.Common/Phiale.Design.Common.csproj" />
+    <None Include="../../../LICENSE.md" Pack="true" PackagePath="/" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.250916003" />
+    <Page Remove="Themes/CalendarPopup.xaml" />
+    <EmbeddedResource Include="Themes/CalendarPopup.xaml" LogicalName="Phiale.Design.WinUI.Themes.CalendarPopup.xaml" />
+    <Page Update="Themes/Palette.xaml"><Generator>MSBuild:Compile</Generator></Page>
+    <Page Update="Themes/Controls.xaml"><Generator>MSBuild:Compile</Generator></Page>
+    <None Include="buildTransitive/Phiale.Design.WinUI.targets" Pack="true" PackagePath="buildTransitive/Phiale.Design.WinUI.targets" />
+  </ItemGroup>
+  <Target Name="GenerateDesignPalette" BeforeTargets="BeforeBuild">
+    <Exec Command="dotnet build &quot;$(MSBuildThisFileDirectory)../../../tools/Phiale.Design.Generator/Phiale.Design.Generator.csproj&quot; --configuration Release -p:BaseIntermediateOutputPath=obj/WinUI/ -p:BaseOutputPath=bin/WinUI/ --nologo -v:q" />
+    <Exec Command="dotnet &quot;$(MSBuildThisFileDirectory)../../../tools/Phiale.Design.Generator/bin/WinUI/Release/net8.0/Phiale.Design.Generator.dll&quot; WinUI &quot;$(MSBuildThisFileDirectory)../../../Tokens/design.candidate.json&quot; &quot;$(MSBuildThisFileDirectory)Themes/Palette.xaml&quot;" />
+  </Target>
+  <ItemGroup><Content Include="../../../Assets/Fonts/Inter/Inter.ttc" Link="Assets/Fonts/Inter/Inter.ttc" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="lib/net8.0-windows10.0.19041/Phiale.Design.WinUI/Assets/Fonts/Inter/Inter.ttc" /></ItemGroup>
+  <ItemGroup><None Include="../../../Assets/Fonts/Inter/OFL.txt" Pack="true" PackagePath="licenses/Inter/OFL.txt" /><None Include="../../../Assets/Fonts/Inter/NOTICE.txt" Pack="true" PackagePath="licenses/Inter/NOTICE.txt" /></ItemGroup>
+</Project>
+
+
+
+
+
+
+
+

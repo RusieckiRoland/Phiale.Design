@@ -1,0 +1,3545 @@
+{
+  "schemaVersion": 3,
+  "status": "preview; public API subject to change",
+  "primitives": {
+    "Palette.Blue.66": "#2866A7",
+    "Palette.Green.55": "#2E9468",
+    "Palette.Red.42": "#C74747",
+    "Palette.Blue.67": "#2C6DB1",
+    "Palette.Orange.10": "#FFF2E5",
+    "Palette.Orange.60": "#BA5C30",
+    "Palette.Orange.90": "#3B2A1C",
+    "Palette.Green.10": "#E8F7ED",
+    "Palette.Green.50": "#408752",
+    "Palette.Green.90": "#17382C",
+    "Palette.Green.60": "#18794E",
+    "Palette.Green.30": "#73D6A0",
+    "Palette.Blue.10": "#EFF6FF",
+    "Palette.Blue.20": "#D7E8FF",
+    "Palette.Blue.30": "#93C5FD",
+    "Palette.Blue.40": "#5D9FFF",
+    "Palette.Blue.45": "#5E8FC7",
+    "Palette.Blue.50": "#2F80ED",
+    "Palette.Blue.52": "#447DB4",
+    "Palette.Blue.55": "#53779F",
+    "Palette.Blue.60": "#1D4ED8",
+    "Palette.Blue.70": "#274E7A",
+    "Palette.Blue.80": "#1E2D45",
+    "Palette.Blue.90": "#10253F",
+    "Palette.Blue.100": "#07101F",
+    "Palette.Neutral.10": "#FFFFFF",
+    "Palette.Neutral.15": "#F8FAFC",
+    "Palette.Neutral.20": "#F4F6FA",
+    "Palette.Neutral.30": "#F0F3F7",
+    "Palette.Neutral.40": "#E4E7EC",
+    "Palette.Neutral.50": "#D3D9E1",
+    "Palette.Neutral.60": "#A9B5C8",
+    "Palette.Neutral.65": "#61779A",
+    "Palette.Neutral.70": "#5B6572",
+    "Palette.Neutral.75": "#4B5563",
+    "Palette.Neutral.80": "#343C4B",
+    "Palette.Neutral.85": "#242B36",
+    "Palette.Neutral.90": "#1F2937",
+    "Palette.Neutral.95": "#1E232D",
+    "Palette.Neutral.100": "#171C25",
+    "Palette.Neutral.110": "#000000",
+    "Palette.Red.10": "#FEECEC",
+    "Palette.Red.20": "#FFD9DC",
+    "Palette.Red.25": "#F08B95",
+    "Palette.Red.30": "#DD6B74",
+    "Palette.Red.40": "#DC2626",
+    "Palette.Red.50": "#8B1D1D",
+    "Palette.Red.60": "#4A2528",
+    "Palette.Amber.10": "#FFF8E8",
+    "Palette.Amber.20": "#FDF6E3",
+    "Palette.Amber.30": "#F2DFB7",
+    "Palette.Amber.32": "#FFD882",
+    "Palette.Amber.35": "#F4C979",
+    "Palette.Amber.38": "#E7B04A",
+    "Palette.Amber.40": "#F59E0B",
+    "Palette.Amber.50": "#B68C42",
+    "Palette.Amber.60": "#92400E",
+    "Palette.Amber.70": "#3B3221",
+    "Palette.Sand.10": "#EEE3D5",
+    "Palette.Sand.20": "#E7D7C1",
+    "Palette.Sand.30": "#DECAAD",
+    "Palette.Sand.80": "#533C2B",
+    "Palette.Sand.90": "#493930",
+    "Palette.Sand.75": "#5A4536",
+    "Palette.Sand.60": "#6A5240",
+    "Palette.Sand.12": "#F2E3D0",
+    "Palette.Teal.10": "#B8DDD7",
+    "Palette.Teal.20": "#0F766E",
+    "Palette.Teal.30": "#0A655E",
+    "Palette.Teal.40": "#095A54",
+    "Palette.Blue.11": "#EAF2FF",
+    "Palette.Blue.12": "#E9F1FB",
+    "Palette.Blue.15": "#DDECFB",
+    "Palette.Blue.72": "#24496F",
+    "Palette.Blue.75": "#183B63",
+    "Palette.Slate.5": "#F3F6F9",
+    "Palette.Slate.10": "#EAF0F7",
+    "Palette.Slate.20": "#E9EEF5",
+    "Palette.Slate.40": "#BCC8D9",
+    "Palette.Slate.60": "#94A6BE",
+    "Palette.Red.15": "#FBD5D5",
+    "Palette.Red.45": "#B91C1C",
+    "Palette.Neutral.42": "#E1E1E1",
+    "Palette.Neutral.62": "#A3A3A3",
+    "Palette.Amber.25": "#E9D8B6",
+    "Palette.Amber.65": "#765019",
+    "Palette.Amber.68": "#44351F",
+    "Palette.Shadow.Light": "#140F172A",
+    "Palette.Shadow.Dark": "#40000000",
+    "Palette.Neutral.17": "#F5F6F8",
+    "Palette.Blue.22": "#E5EFFB",
+    "Palette.Blue.65": "#1E5799",
+    "Palette.Slate.85": "#243247",
+    "Palette.Slate.12": "#DDE3EA",
+    "Palette.Slate.8": "#ECEFF3"
+  },
+  "internalRoles": [
+    {
+      "key": "Phiale.Design.Internal.Size.Control.MinHeight",
+      "kind": "double",
+      "value": "32"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.Button.Padding",
+      "kind": "thickness",
+      "value": "12,6"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.TextInput.Padding",
+      "kind": "thickness",
+      "value": "10,6"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.Card.Padding",
+      "kind": "thickness",
+      "value": "18"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.Badge.Padding",
+      "kind": "thickness",
+      "value": "8,3"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.ScrollBar.Thumb.Padding",
+      "kind": "thickness",
+      "value": "2"
+    },
+    {
+      "key": "Phiale.Design.Internal.Size.ScrollBar.Thumb.Minimum",
+      "kind": "double",
+      "value": "8"
+    },
+    {
+      "key": "Phiale.Design.Internal.Opacity.Pressed",
+      "kind": "double",
+      "value": "0.94"
+    },
+    {
+      "key": "Phiale.Design.Internal.Size.CheckBox.Glyph",
+      "kind": "double",
+      "value": "16"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.CheckBox.Content.Margin",
+      "kind": "thickness",
+      "value": "8,0,0,0"
+    },
+    {
+      "key": "Phiale.Design.Internal.Thickness.Calendar.Cell.Margin",
+      "kind": "thickness",
+      "value": "2"
+    }
+  ],
+  "roles": [
+    {
+      "key": "Phiale.Design.Brush.Notification.Warning.Fill",
+      "kind": "brush",
+      "description": "Figma 81:314 warning panel.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Orange.10"
+        },
+        "Dark": {
+          "ref": "Palette.Orange.90"
+        },
+        "HighContrast": {
+          "system": "Window",
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Notification.Warning.Border",
+      "kind": "brush",
+      "description": "Notification border specialization; preserves existing generic Warning.Border.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Orange.60"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.50"
+        },
+        "HighContrast": {
+          "system": "WindowText",
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Thickness.Notification.Padding",
+      "kind": "thickness",
+      "value": "16,12",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Brush.Success.Fill",
+      "kind": "brush",
+      "description": "Registry success notification. Light: approved Figma 81:156.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Green.10"
+        },
+        "Dark": {
+          "ref": "Palette.Green.90"
+        },
+        "HighContrast": {
+          "system": "Window",
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Success.Border",
+      "kind": "brush",
+      "description": "Paired notification border; High Contrast follows current Windows palette.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Green.50"
+        },
+        "Dark": {
+          "ref": "Palette.Green.30"
+        },
+        "HighContrast": {
+          "system": "WindowText",
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Success.Text",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Green.60"
+        },
+        "Dark": {
+          "ref": "Palette.Green.30"
+        },
+        "HighContrast": {
+          "system": "WindowText",
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Accent",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.65"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.40"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      },
+      "description": "Primary accent for available actions and interactive elements."
+    },
+    {
+      "key": "Phiale.Design.Brush.Accent.Strong",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.65"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.30"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      },
+      "description": "Stronger accent, including the background and border of the primary action on hover."
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Accent",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.65"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.40"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Default",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.50"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.65"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      },
+      "description": "Default control border, visibly subtler than the hover or focus border."
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Strong",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.60"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Subtle",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.12"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.80"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Danger.Border",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Red.40"
+        },
+        "Dark": {
+          "ref": "Palette.Red.30"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Danger.Fill",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Red.10"
+        },
+        "Dark": {
+          "ref": "Palette.Red.60"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      },
+      "description": "Subtle background for actions that discard or delete data; pair with Danger.Text."
+    },
+    {
+      "key": "Phiale.Design.Brush.Danger.Text",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Red.50"
+        },
+        "Dark": {
+          "ref": "Palette.Red.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Focus.Ring",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.65"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.30"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Input.Choice.HoverBorder",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.80"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.60"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Input.Segment.Hover",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.20"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Input.Choice.Halo",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.10"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Hover.Fill",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.11"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.80"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "ControlLight",
+            "WinUI": "ButtonFace"
+          },
+          "fallback": "#000000"
+        }
+      },
+      "description": "Background of a neutral control on hover; does not indicate selection."
+    },
+    {
+      "key": "Phiale.Design.Brush.Selection.Active.Fill",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.22"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Selection.Active.Text",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.85"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.15"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Base",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Page",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.30"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Secondary",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.8"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Tertiary",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.30"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.85"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Inverse",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Muted",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.70"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.60"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Primary",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.85"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Secondary",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.75"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.50"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Warning.Border",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.40"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.50"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.InlineAction.Margin",
+      "kind": "thickness",
+      "value": "0,0,12,8",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.AddressLink.Margin",
+      "kind": "thickness",
+      "value": "0,16,0,0",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.NavigatorHelp.Margin",
+      "kind": "thickness",
+      "value": "16,12",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.NavigatorSummary.Margin",
+      "kind": "thickness",
+      "value": "16",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Action.Margin",
+      "kind": "thickness",
+      "value": "0,0,12,0",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Section.Margin",
+      "kind": "thickness",
+      "value": "0,0,0,32",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Label.Margin",
+      "kind": "thickness",
+      "value": "0,0,0,8",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Heading.Margin",
+      "kind": "thickness",
+      "value": "0,0,0,16",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Help.Margin",
+      "kind": "thickness",
+      "value": "0,8,0,12",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Choice.Margin",
+      "kind": "thickness",
+      "value": "0,0,24,8",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Actions.Padding",
+      "kind": "thickness",
+      "value": "24,12",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Actions.Border",
+      "kind": "thickness",
+      "value": "0,1,0,0",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Size.Form.Fields.Gap",
+      "kind": "double",
+      "value": "16",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Size.Form.MinimumFieldWidth",
+      "kind": "double",
+      "value": "180",
+      "introduced": "2026-11-12"
+    },
+    {
+      "key": "Phiale.Design.Text.FormTitle.FontSize",
+      "kind": "double",
+      "value": "24",
+      "introduced": "2026-11-11"
+    },
+    {
+      "key": "Phiale.Design.Size.Form.FieldHeight",
+      "kind": "double",
+      "value": "44",
+      "introduced": "2026-11-11"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Form.Padding",
+      "kind": "thickness",
+      "value": "24",
+      "introduced": "2026-11-11"
+    },
+    {
+      "key": "Phiale.Design.Text.Default.FontFamily",
+      "kind": "fontFamily",
+      "value": "Inter",
+      "platformValues": {
+        "Wpf": "pack://application:,,,/Phiale.Design.Wpf;component/Assets/Fonts/Inter/#Inter",
+        "Avalonia": "avares://Phiale.Design.Avalonia/Assets/Fonts#Inter,Twemoji Mozilla",
+        "WinUI": "ms-appx:///Phiale.Design.WinUI/Assets/Fonts/Inter/Inter.ttc#Inter"
+      },
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Text.Icon.FontFamily",
+      "kind": "fontFamily",
+      "value": "Segoe MDL2 Assets"
+    },
+    {
+      "key": "Phiale.Design.Text.Body.FontFamily",
+      "kind": "fontFamily",
+      "reference": "Phiale.Design.Text.Default.FontFamily"
+    },
+    {
+      "key": "Phiale.Design.Thickness.InputPopup.Accept.Margin",
+      "kind": "thickness",
+      "value": "4"
+    },
+    {
+      "key": "Phiale.Design.Duration.Input.Switch",
+      "kind": "double",
+      "value": "120"
+    },
+    {
+      "key": "Phiale.Design.Duration.Cylinder.Snap",
+      "kind": "double",
+      "value": "170"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Wheel.Near",
+      "kind": "double",
+      "value": ".96"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Wheel.Edge",
+      "kind": "double",
+      "value": ".72"
+    },
+    {
+      "key": "Phiale.Design.Scale.Wheel.Near",
+      "kind": "double",
+      "value": ".99"
+    },
+    {
+      "key": "Phiale.Design.Scale.Wheel.Edge",
+      "kind": "double",
+      "value": ".95"
+    },
+    {
+      "key": "Phiale.Design.Scale.Wheel.EdgeY",
+      "kind": "double",
+      "value": ".9"
+    },
+    {
+      "key": "Phiale.Design.Size.Wheel.EdgeBlur",
+      "kind": "double",
+      "value": ".25"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Wheel.SoftSample",
+      "kind": "double",
+      "value": ".08"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Disabled",
+      "kind": "double",
+      "value": "0.6"
+    },
+    {
+      "key": "Phiale.Design.Radius.Segmented.First",
+      "kind": "cornerRadius",
+      "value": "5,0,0,5",
+      "platforms": [
+        "Wpf",
+        "Avalonia",
+        "WinUI"
+      ],
+      "introduced": "2026-11-13"
+    },
+    {
+      "key": "Phiale.Design.Radius.Segmented.Middle",
+      "kind": "cornerRadius",
+      "value": "0",
+      "platforms": [
+        "Wpf",
+        "Avalonia",
+        "WinUI"
+      ],
+      "introduced": "2026-11-13"
+    },
+    {
+      "key": "Phiale.Design.Radius.Segmented.Last",
+      "kind": "cornerRadius",
+      "value": "0,5,5,0",
+      "platforms": [
+        "Wpf",
+        "Avalonia",
+        "WinUI"
+      ],
+      "introduced": "2026-11-13"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Segmented.JoinedBorder",
+      "kind": "thickness",
+      "value": "0,1,1,1",
+      "platforms": [
+        "Wpf",
+        "Avalonia",
+        "WinUI"
+      ],
+      "introduced": "2026-11-13"
+    },
+    {
+      "key": "Phiale.Design.Radius.Medium",
+      "kind": "cornerRadius",
+      "value": "6",
+      "platformValues": {
+        "Wpf": "5",
+        "Avalonia": "5",
+        "WinUI": "5"
+      }
+    },
+    {
+      "key": "Phiale.Design.Size.Border.Stroke",
+      "kind": "double",
+      "value": "1"
+    },
+    {
+      "key": "Phiale.Design.Size.Focus.Stroke",
+      "kind": "double",
+      "value": "2"
+    },
+    {
+      "key": "Phiale.Design.Text.Body.FontSize",
+      "kind": "double",
+      "value": "14"
+    },
+    {
+      "key": "Phiale.Design.Text.Body.FontWeight",
+      "kind": "fontWeight",
+      "value": "Normal"
+    },
+    {
+      "key": "Phiale.Design.Text.Body.LineHeight",
+      "kind": "double",
+      "value": "20"
+    },
+    {
+      "key": "Phiale.Design.Text.BodySmall.FontSize",
+      "kind": "double",
+      "value": "13"
+    },
+    {
+      "key": "Phiale.Design.Text.Button.FontWeight",
+      "kind": "fontWeight",
+      "value": "SemiBold"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Border.Default",
+      "kind": "thickness",
+      "value": "1"
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Accent",
+      "kind": "brush",
+      "description": "Background of an accent header; pair with Text.Accent.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.15"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.TouchAction",
+      "kind": "brush",
+      "description": "Surface of a touch action next to editable content, distinct from keyboard focus.",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Sand.10"
+        },
+        "Dark": {
+          "ref": "Palette.Sand.90"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.TouchAction.Hover",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Sand.20"
+        },
+        "Dark": {
+          "ref": "Palette.Sand.75"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.TouchAction.Pressed",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Sand.30"
+        },
+        "Dark": {
+          "ref": "Palette.Sand.60"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.TouchAction",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Sand.10"
+        },
+        "Dark": {
+          "ref": "Palette.Sand.90"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.TouchAction.Disabled",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.62"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.62"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "GrayText",
+            "WinUI": "GrayText"
+          },
+          "fallback": "#A0A0A0"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.TouchAction.Disabled",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.40"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.80"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "GrayText",
+            "WinUI": "GrayText"
+          },
+          "fallback": "#777777"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.TouchAction",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Sand.80"
+        },
+        "Dark": {
+          "ref": "Palette.Sand.12"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.TouchAction.Active",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Sand.80"
+        },
+        "Dark": {
+          "ref": "Palette.Sand.12"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Accent.Subtle",
+      "kind": "brush",
+      "description": "Subtle background for a group or section; pair with Text.Accent.Secondary.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.12"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.85"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Active",
+      "kind": "brush",
+      "description": "Context of the current item or review card; distinct from selection.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.10"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Workspace",
+      "kind": "brush",
+      "description": "Continuous work area including its workspace header and docked panes; distinct from the empty host surface.",
+      "introduced": "2026-11-09",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Header",
+      "kind": "brush",
+      "description": "Background of a panel header or view organization area.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Inset",
+      "kind": "brush",
+      "description": "Background of an item with expanded child content.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.5"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Accent",
+      "kind": "brush",
+      "description": "Text on Surface.Accent; accented headers without an action meaning.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.75"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Accent.Secondary",
+      "kind": "brush",
+      "description": "Group or section header text on Surface.Accent.Subtle.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.72"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Active",
+      "kind": "brush",
+      "description": "Border of an active card or review context; does not replace the focus ring.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.30"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.40"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Summary.Fill",
+      "kind": "brush",
+      "description": "Background of aggregates and summary results; does not indicate a warning.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.10"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Summary.Header.Fill",
+      "kind": "brush",
+      "description": "Summary header background, stronger than the results area.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.30"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.68"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Summary.Border",
+      "kind": "brush",
+      "description": "Main border of the summary area.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.50"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.50"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Summary.Border.Subtle",
+      "kind": "brush",
+      "description": "Subtle internal divider within a summary.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.25"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.65"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Summary.Text",
+      "kind": "brush",
+      "description": "Measure labels and headers on Summary backgrounds.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.65"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.35"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Summary.Text.Strong",
+      "kind": "brush",
+      "description": "Aggregate values, more prominent than Summary.Text labels.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Amber.68"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.10"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Danger.Hover.Fill",
+      "kind": "brush",
+      "description": "Background of a destructive action on hover; pair with Danger.Text.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Red.15"
+        },
+        "Dark": {
+          "ref": "Palette.Red.60"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Danger.Hover.Border",
+      "kind": "brush",
+      "description": "Border of a destructive action on hover.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Red.45"
+        },
+        "Dark": {
+          "ref": "Palette.Red.30"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Disabled.Fill",
+      "kind": "brush",
+      "description": "Solid, opaque background color for a disabled action.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.17"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.90"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Disabled.Text",
+      "kind": "brush",
+      "description": "Text of a disabled action; the state is also exposed through IsEnabled.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.62"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.62"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "GrayText",
+            "WinUI": "GrayText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Disabled.Border",
+      "kind": "brush",
+      "description": "Border of a disabled action; use with Disabled.Fill without additional dimming.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.40"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.80"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "GrayText",
+            "WinUI": "GrayText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Scroll.Track",
+      "kind": "brush",
+      "description": "Background of the scroll track.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.20"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Scroll.Thumb",
+      "kind": "brush",
+      "description": "Scroll thumb in its default state.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.40"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Scroll.Thumb.Hover",
+      "kind": "brush",
+      "description": "Scroll thumb on hover or while dragging.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.60"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.65"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Contrast",
+      "kind": "brush",
+      "description": "Strongly contrasting section surface; pair with Text.OnContrast. Does not indicate selection or an error state.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.90"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.OnContrast",
+      "kind": "brush",
+      "description": "Text and symbols on Surface.Contrast; in high contrast, uses the inverted Window/WindowText pair independently of Highlight.",
+      "introduced": "2026-11-06",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Shadow",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Shadow.Light"
+        },
+        "Dark": {
+          "ref": "Palette.Shadow.Dark"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF",
+          "opacity": 0
+        }
+      },
+      "description": "Color of a decorative elevation shadow, including alpha. Product styles own blur and offset. HighContrast sets brush opacity to zero; this role is not a border or focus indicator.",
+      "introduced": "2026-11-07"
+    },
+    {
+      "key": "Phiale.Design.Radius.ToolCard.Surface",
+      "kind": "cornerRadius",
+      "value": "12",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Radius.ToolCard.Header",
+      "kind": "cornerRadius",
+      "value": "8",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Radius.ToolCard.ToggleButton",
+      "kind": "cornerRadius",
+      "value": "11",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.ColumnHeader.Height",
+      "kind": "double",
+      "value": "36",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.Playground.MinHeight",
+      "kind": "double",
+      "value": "38",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Workspace.Playground.Padding",
+      "kind": "thickness",
+      "value": "10,6",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Workspace.Playground",
+      "kind": "cornerRadius",
+      "value": "8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Summary.Chip.MinWidth",
+      "kind": "double",
+      "value": "128",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Summary.Chip.Padding",
+      "kind": "thickness",
+      "value": "12,7",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Summary.Chip.Margin",
+      "kind": "thickness",
+      "value": "0,0,10,6",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Summary.Chip.TypeMargin",
+      "kind": "thickness",
+      "value": "0,0,0,2",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Summary.Chip.ValueMargin",
+      "kind": "thickness",
+      "value": "8,0,0,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Brush.ToolCard.Close.Fill",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.95"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      },
+      "description": "Close button normal fill from the WPF secondary button."
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Footer.Status.Margin",
+      "kind": "thickness",
+      "value": "0,0,0,8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Workspace.Band.Top.Border",
+      "kind": "thickness",
+      "value": "1",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Workspace.Band.Padding",
+      "kind": "thickness",
+      "value": "10,6,8,6",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.Band.DragGrip",
+      "kind": "double",
+      "value": "28",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Footer.Padding",
+      "kind": "thickness",
+      "value": "10,8,10,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Footer.Progress.Width",
+      "kind": "double",
+      "value": "60",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Footer.Progress.Height",
+      "kind": "double",
+      "value": "4",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Footer.Progress.Segment",
+      "kind": "double",
+      "value": "18",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Footer.Progress.Margin",
+      "kind": "thickness",
+      "value": "0,0,8,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Footer.ReadStatus.Padding",
+      "kind": "thickness",
+      "value": "10,6,8,6",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.GroupSummary.Caption.FontSize",
+      "kind": "double",
+      "value": "11",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.GroupSummary.Content.Padding",
+      "kind": "thickness",
+      "value": "8,4",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.SortArrow.FontSize",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.SortBadge.FontSize",
+      "kind": "double",
+      "value": "11",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.SortArrow.Margin",
+      "kind": "thickness",
+      "value": "6,0,0,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.SortBadge.Margin",
+      "kind": "thickness",
+      "value": "4,0,0,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.SortBadge.Padding",
+      "kind": "thickness",
+      "value": "4,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.SortBadge",
+      "kind": "cornerRadius",
+      "value": "8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Brush.Grid.DeleteConfirmation.Overlay",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Shadow.Light"
+        },
+        "Dark": {
+          "ref": "Palette.Shadow.Dark"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.DeleteConfirmation.MaxWidth",
+      "kind": "double",
+      "value": "480",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.DeleteConfirmation.Margin",
+      "kind": "thickness",
+      "value": "20",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.DeleteConfirmation.Padding",
+      "kind": "thickness",
+      "value": "24",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.DeleteConfirmation",
+      "kind": "cornerRadius",
+      "value": "8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.DeleteConfirmation.Title.FontSize",
+      "kind": "double",
+      "value": "18",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.DeleteConfirmation.Message.Margin",
+      "kind": "thickness",
+      "value": "0,12,0,20",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.DeleteConfirmation.Action.Margin",
+      "kind": "thickness",
+      "value": "0,0,8,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.DeleteConfirmation.Glyph.Margin",
+      "kind": "thickness",
+      "value": "0,0,6,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ChoiceItem.Padding",
+      "kind": "thickness",
+      "value": "12,8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ChoiceItem.Margin",
+      "kind": "thickness",
+      "value": "0,1",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.ChoiceItem",
+      "kind": "cornerRadius",
+      "value": "6",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ChoiceEditor.Chrome.Padding",
+      "kind": "thickness",
+      "value": "6,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ChoiceEditor.Popup.Padding",
+      "kind": "thickness",
+      "value": "4",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.ChoiceEditor.Chrome",
+      "kind": "cornerRadius",
+      "value": "6",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Width",
+      "kind": "double",
+      "value": "332",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Height",
+      "kind": "double",
+      "value": "348",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Day.Margin",
+      "kind": "thickness",
+      "value": "2",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.Calendar.Day",
+      "kind": "cornerRadius",
+      "value": "10",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.Calendar.Day.FontSize",
+      "kind": "double",
+      "value": "15",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Navigation.Button",
+      "kind": "double",
+      "value": "38",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Navigation.Padding",
+      "kind": "thickness",
+      "value": "10",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.Calendar.Month.FontSize",
+      "kind": "double",
+      "value": "22",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.Calendar.Popup",
+      "kind": "cornerRadius",
+      "value": "14",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.ContextMenu.Item.MinHeight",
+      "kind": "double",
+      "value": "36",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ContextMenu.SubmenuGap",
+      "kind": "thickness",
+      "value": "10,0,0,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ContextMenu.IconGap",
+      "kind": "thickness",
+      "value": "0,0,10,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Days.Margin",
+      "kind": "thickness",
+      "value": "0,12,0,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Weekday.Margin",
+      "kind": "thickness",
+      "value": "0,0,0,14",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Footer.Height",
+      "kind": "double",
+      "value": "23",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.Calendar.Previous",
+      "kind": "geometry",
+      "value": "M 6.5 1 L 1.5 6 L 6.5 11",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Navigation.Stroke",
+      "kind": "double",
+      "value": "2.2",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Day.Width",
+      "kind": "double",
+      "value": "34",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Day.Height",
+      "kind": "double",
+      "value": "32",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.Calendar.Next",
+      "kind": "geometry",
+      "value": "M 1.5 1 L 6.5 6 L 1.5 11",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.SortUp",
+      "kind": "geometry",
+      "value": "M 9,12.25 L 11,12.25 L 11.29,12.31 L 11.53,12.47 L 11.69,12.71 L 11.75,13 L 11.69,13.29 L 11.53,13.53 L 11.29,13.69 L 11,13.75 L 9,13.75 L 8.71,13.69 L 8.47,13.53 L 8.31,13.29 L 8.25,13 L 8.31,12.71 L 8.47,12.47 L 8.71,12.31 L 9,12.25 Z M 9,8.25 L 13,8.25 L 13.29,8.31 L 13.53,8.47 L 13.69,8.71 L 13.75,9 L 13.69,9.29 L 13.53,9.53 L 13.29,9.69 L 13,9.75 L 9,9.75 L 8.71,9.69 L 8.47,9.53 L 8.31,9.29 L 8.25,9 L 8.31,8.71 L 8.47,8.47 L 8.71,8.31 L 9,8.25 Z M 9,4.25 L 15,4.25 L 15.29,4.31 L 15.53,4.47 L 15.69,4.71 L 15.75,5 L 15.69,5.29 L 15.53,5.53 L 15.29,5.69 L 15,5.75 L 9,5.75 L 8.71,5.69 L 8.47,5.53 L 8.31,5.29 L 8.25,5 L 8.31,4.71 L 8.47,4.47 L 8.71,4.31 L 9,4.25 Z M 4,1.25 L 4,1.25 L 4,1.25 L 4.28,1.3 L 4.29,1.31 L 4.29,1.31 L 4.53,1.47 L 7.53,4.47 L 7.7,4.72 L 7.75,5 L 7.7,5.28 L 7.53,5.53 L 7.28,5.7 L 7,5.75 L 6.72,5.7 L 6.47,5.53 L 4.75,3.81 L 4.75,14 L 4.69,14.29 L 4.53,14.53 L 4.29,14.69 L 4,14.75 L 3.71,14.69 L 3.47,14.53 L 3.31,14.29 L 3.25,14 L 3.25,3.81 L 1.53,5.53 L 1.28,5.7 L 1,5.75 L 0.72,5.7 L 0.47,5.53 L 0.3,5.28 L 0.25,5 L 0.3,4.72 L 0.47,4.47 L 3.47,1.47 L 3.71,1.31 L 3.71,1.31 L 3.72,1.3 L 4,1.25 L 4,1.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.SortDown",
+      "kind": "geometry",
+      "value": "M 9,10.25 L 15,10.25 L 15.29,10.31 L 15.53,10.47 L 15.69,10.71 L 15.75,11 L 15.69,11.29 L 15.53,11.53 L 15.29,11.69 L 15,11.75 L 9,11.75 L 8.71,11.69 L 8.47,11.53 L 8.31,11.29 L 8.25,11 L 8.31,10.71 L 8.47,10.47 L 8.71,10.31 L 9,10.25 Z M 9,6.25 L 13,6.25 L 13.29,6.31 L 13.53,6.47 L 13.69,6.71 L 13.75,7 L 13.69,7.29 L 13.53,7.53 L 13.29,7.69 L 13,7.75 L 9,7.75 L 8.71,7.69 L 8.47,7.53 L 8.31,7.29 L 8.25,7 L 8.31,6.71 L 8.47,6.47 L 8.71,6.31 L 9,6.25 Z M 9,2.25 L 11,2.25 L 11.29,2.31 L 11.53,2.47 L 11.69,2.71 L 11.75,3 L 11.69,3.29 L 11.53,3.53 L 11.29,3.69 L 11,3.75 L 9,3.75 L 8.71,3.69 L 8.47,3.53 L 8.31,3.29 L 8.25,3 L 8.31,2.71 L 8.47,2.47 L 8.71,2.31 L 9,2.25 Z M 4,1.25 L 4.29,1.31 L 4.53,1.47 L 4.69,1.71 L 4.75,2 L 4.75,12.19 L 6.47,10.47 L 6.72,10.3 L 7,10.25 L 7.28,10.3 L 7.53,10.47 L 7.7,10.72 L 7.75,11 L 7.7,11.28 L 7.53,11.53 L 4.53,14.53 L 4.53,14.53 L 4.29,14.69 L 4.29,14.69 L 4.28,14.7 L 4,14.75 L 4,14.75 L 4,14.75 L 3.72,14.7 L 3.71,14.69 L 3.71,14.69 L 3.47,14.53 L 3.47,14.53 L 0.47,11.53 L 0.3,11.28 L 0.25,11 L 0.3,10.72 L 0.47,10.47 L 0.72,10.3 L 1,10.25 L 1.28,10.3 L 1.53,10.47 L 3.25,12.19 L 3.25,2 L 3.31,1.71 L 3.47,1.47 L 3.71,1.31 L 4,1.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.Clear",
+      "kind": "geometry",
+      "value": "M 4,3.25 L 4.28,3.3 L 4.53,3.47 L 8,6.94 L 11.47,3.47 L 11.72,3.3 L 12,3.25 L 12.28,3.3 L 12.53,3.47 L 12.7,3.72 L 12.75,4 L 12.7,4.28 L 12.53,4.53 L 9.06,8 L 12.53,11.47 L 12.7,11.72 L 12.75,12 L 12.7,12.28 L 12.53,12.53 L 12.28,12.7 L 12,12.75 L 11.72,12.7 L 11.47,12.53 L 8,9.06 L 4.53,12.53 L 4.28,12.7 L 4,12.75 L 3.72,12.7 L 3.47,12.53 L 3.3,12.28 L 3.25,12 L 3.3,11.72 L 3.47,11.47 L 6.94,8 L 3.47,4.53 L 3.3,4.28 L 3.25,4 L 3.3,3.72 L 3.47,3.47 L 3.72,3.3 L 4,3.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.Group",
+      "kind": "geometry",
+      "value": "M 10.75,10.75 L 10.75,14.25 L 14.25,14.25 L 14.25,10.75 L 10.75,10.75 Z M 1.75,10.75 L 1.75,14.25 L 5.25,14.25 L 5.25,10.75 L 1.75,10.75 Z M 10,9.25 L 15,9.25 L 15.29,9.31 L 15.53,9.47 L 15.69,9.71 L 15.75,10 L 15.75,15 L 15.69,15.29 L 15.53,15.53 L 15.29,15.69 L 15,15.75 L 10,15.75 L 9.71,15.69 L 9.47,15.53 L 9.31,15.29 L 9.25,15 L 9.25,10 L 9.31,9.71 L 9.47,9.47 L 9.71,9.31 L 10,9.25 Z M 1,9.25 L 6,9.25 L 6.29,9.31 L 6.53,9.47 L 6.69,9.71 L 6.75,10 L 6.75,15 L 6.69,15.29 L 6.53,15.53 L 6.29,15.69 L 6,15.75 L 1,15.75 L 0.71,15.69 L 0.47,15.53 L 0.31,15.29 L 0.25,15 L 0.25,10 L 0.31,9.71 L 0.47,9.47 L 0.71,9.31 L 1,9.25 Z M 10.75,1.75 L 10.75,5.25 L 14.25,5.25 L 14.25,1.75 L 10.75,1.75 Z M 1.75,1.75 L 1.75,5.25 L 5.25,5.25 L 5.25,1.75 L 1.75,1.75 Z M 10,0.25 L 15,0.25 L 15.29,0.31 L 15.53,0.47 L 15.69,0.71 L 15.75,1 L 15.75,6 L 15.69,6.29 L 15.53,6.53 L 15.29,6.69 L 15,6.75 L 10,6.75 L 9.71,6.69 L 9.47,6.53 L 9.31,6.29 L 9.25,6 L 9.25,1 L 9.31,0.71 L 9.47,0.47 L 9.71,0.31 L 10,0.25 Z M 1,0.25 L 6,0.25 L 6.29,0.31 L 6.53,0.47 L 6.69,0.71 L 6.75,1 L 6.75,6 L 6.69,6.29 L 6.53,6.53 L 6.29,6.69 L 6,6.75 L 1,6.75 L 0.71,6.69 L 0.47,6.53 L 0.31,6.29 L 0.25,6 L 0.25,1 L 0.31,0.71 L 0.47,0.47 L 0.71,0.31 L 1,0.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.Filter",
+      "kind": "geometry",
+      "value": "M 2.6,2.75 L 6.58,7.52 L 6.75,8 L 6.75,11.54 L 9.25,12.79 L 9.25,8 L 9.42,7.52 L 13.4,2.75 L 2.6,2.75 Z M 1,1.25 L 15,1.25 L 15.4,1.37 L 15.68,1.68 L 15.74,2.1 L 15.58,2.48 L 10.75,8.27 L 10.75,14 L 10.66,14.37 L 10.39,14.64 L 10.03,14.75 L 9.66,14.67 L 5.66,12.67 L 5.36,12.39 L 5.25,12 L 5.25,8.27 L 0.42,2.48 L 0.26,2.1 L 0.32,1.68 L 0.6,1.37 L 1,1.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.MoveLeft",
+      "kind": "geometry",
+      "value": "M 6,2.25 L 6.28,2.3 L 6.53,2.47 L 6.7,2.72 L 6.75,3 L 6.7,3.28 L 6.53,3.53 L 2.81,7.25 L 14,7.25 L 14.29,7.31 L 14.53,7.47 L 14.69,7.71 L 14.75,8 L 14.69,8.29 L 14.53,8.53 L 14.29,8.69 L 14,8.75 L 2.81,8.75 L 6.53,12.47 L 6.7,12.72 L 6.75,13 L 6.7,13.28 L 6.53,13.53 L 6.28,13.7 L 6,13.75 L 5.72,13.7 L 5.47,13.53 L 0.47,8.53 L 0.3,8.28 L 0.25,8 L 0.3,7.72 L 0.47,7.47 L 5.47,2.47 L 5.72,2.3 L 6,2.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.MoveRight",
+      "kind": "geometry",
+      "value": "M 10,2.25 L 10.28,2.3 L 10.53,2.47 L 15.53,7.47 L 15.7,7.72 L 15.75,8 L 15.7,8.28 L 15.53,8.53 L 10.53,13.53 L 10.28,13.7 L 10,13.75 L 9.72,13.7 L 9.47,13.53 L 9.3,13.28 L 9.25,13 L 9.3,12.72 L 9.47,12.47 L 13.19,8.75 L 2,8.75 L 1.71,8.69 L 1.47,8.53 L 1.31,8.29 L 1.25,8 L 1.31,7.71 L 1.47,7.47 L 1.71,7.31 L 2,7.25 L 13.19,7.25 L 9.47,3.53 L 9.3,3.28 L 9.25,3 L 9.3,2.72 L 9.47,2.47 L 9.72,2.3 L 10,2.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.Fit",
+      "kind": "geometry",
+      "value": "M 7,4.25 L 7.28,4.3 L 7.53,4.47 L 7.7,4.72 L 7.75,5 L 7.7,5.28 L 7.53,5.53 L 5.81,7.25 L 10.19,7.25 L 8.47,5.53 L 8.3,5.28 L 8.25,5 L 8.3,4.72 L 8.47,4.47 L 8.72,4.3 L 9,4.25 L 9.28,4.3 L 9.53,4.47 L 12.53,7.47 L 12.53,7.47 L 12.69,7.71 L 12.69,7.71 L 12.7,7.72 L 12.75,8 L 12.75,8 L 12.75,8 L 12.7,8.28 L 12.69,8.29 L 12.69,8.29 L 12.53,8.53 L 12.53,8.53 L 9.53,11.53 L 9.28,11.7 L 9,11.75 L 8.72,11.7 L 8.47,11.53 L 8.3,11.28 L 8.25,11 L 8.3,10.72 L 8.47,10.47 L 10.19,8.75 L 5.81,8.75 L 7.53,10.47 L 7.7,10.72 L 7.75,11 L 7.7,11.28 L 7.53,11.53 L 7.28,11.7 L 7,11.75 L 6.72,11.7 L 6.47,11.53 L 3.47,8.53 L 3.47,8.53 L 3.31,8.29 L 3.31,8.29 L 3.3,8.28 L 3.25,8 L 3.25,8 L 3.25,8 L 3.25,8 L 3.3,7.72 L 3.31,7.71 L 3.31,7.71 L 3.47,7.47 L 3.47,7.47 L 6.47,4.47 L 6.72,4.3 L 7,4.25 Z M 15,1.25 L 15.29,1.31 L 15.53,1.47 L 15.69,1.71 L 15.75,2 L 15.75,14 L 15.69,14.29 L 15.53,14.53 L 15.29,14.69 L 15,14.75 L 14.71,14.69 L 14.47,14.53 L 14.31,14.29 L 14.25,14 L 14.25,2 L 14.31,1.71 L 14.47,1.47 L 14.71,1.31 L 15,1.25 Z M 1,1.25 L 1.29,1.31 L 1.53,1.47 L 1.69,1.71 L 1.75,2 L 1.75,14 L 1.69,14.29 L 1.53,14.53 L 1.29,14.69 L 1,14.75 L 0.71,14.69 L 0.47,14.53 L 0.31,14.29 L 0.25,14 L 0.25,2 L 0.31,1.71 L 0.47,1.47 L 0.71,1.31 L 1,1.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.Hidden",
+      "kind": "geometry",
+      "value": "M 4.3,5.36 L 3.63,5.84 L 2.89,6.54 L 2.24,7.37 L 1.87,8 L 2.24,8.63 L 2.89,9.46 L 3.63,10.16 L 4.42,10.74 L 5.27,11.18 L 6.16,11.5 L 7.07,11.69 L 8,11.75 L 8.93,11.69 L 9.84,11.5 L 10.28,11.34 L 4.3,5.36 Z M 8,4.25 L 7.07,4.31 L 6.16,4.5 L 5.72,4.66 L 11.7,10.64 L 12.37,10.16 L 13.11,9.46 L 13.76,8.63 L 14.13,8 L 13.76,7.37 L 13.11,6.54 L 12.37,5.84 L 11.58,5.26 L 10.73,4.82 L 9.84,4.5 L 8.93,4.31 L 8,4.25 Z M 2,1.25 L 2.28,1.3 L 2.53,1.47 L 4.56,3.5 L 4.67,3.45 L 5.75,3.06 L 6.87,2.83 L 8,2.75 L 9.13,2.83 L 10.25,3.06 L 11.33,3.45 L 12.36,3.99 L 13.33,4.68 L 14.21,5.53 L 15,6.52 L 15.67,7.66 L 15.75,8 L 15.67,8.34 L 15,9.48 L 14.21,10.47 L 13.33,11.32 L 12.78,11.72 L 14.53,13.47 L 14.7,13.72 L 14.75,14 L 14.7,14.28 L 14.53,14.53 L 14.28,14.7 L 14,14.75 L 13.72,14.7 L 13.47,14.53 L 11.44,12.5 L 11.33,12.55 L 10.25,12.94 L 9.13,13.17 L 8,13.25 L 6.87,13.17 L 5.75,12.94 L 4.67,12.55 L 3.64,12.01 L 2.67,11.32 L 1.79,10.47 L 1,9.48 L 0.33,8.34 L 0.32,8.29 L 0.29,8.24 L 0.28,8.14 L 0.25,8.05 L 0.26,8 L 0.25,7.95 L 0.28,7.86 L 0.29,7.76 L 0.32,7.71 L 0.33,7.66 L 1,6.52 L 1.79,5.53 L 2.67,4.68 L 3.22,4.28 L 1.47,2.53 L 1.3,2.28 L 1.25,2 L 1.3,1.72 L 1.47,1.47 L 1.72,1.3 L 2,1.25 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ColumnMenu.Pin",
+      "kind": "geometry",
+      "value": "M 5.7,2.2 L 5.7,6 L 5.55,6.44 L 4.46,7.8 L 7,7.8 L 9.54,7.8 L 8.45,6.44 L 8.3,6 L 8.3,2.2 L 5.7,2.2 Z M 4,0.8 L 5,0.8 L 9,0.8 L 10,0.8 L 10.27,0.86 L 10.49,1.01 L 10.64,1.23 L 10.7,1.5 L 10.64,1.77 L 10.49,1.99 L 10.27,2.14 L 10,2.2 L 9.7,2.2 L 9.7,5.75 L 11.55,8.06 L 11.7,8.42 L 11.63,8.8 L 11.37,9.09 L 11,9.2 L 7.7,9.2 L 7.7,12.5 L 7.64,12.77 L 7.49,12.99 L 7.27,13.14 L 7,13.2 L 6.73,13.14 L 6.51,12.99 L 6.36,12.77 L 6.3,12.5 L 6.3,9.2 L 3,9.2 L 2.63,9.09 L 2.37,8.8 L 2.3,8.42 L 2.45,8.06 L 4.3,5.75 L 4.3,2.2 L 4,2.2 L 3.73,2.14 L 3.51,1.99 L 3.36,1.77 L 3.3,1.5 L 3.36,1.23 L 3.51,1.01 L 3.73,0.86 L 4,0.8 Z",
+      "introduced": "2026-11-26"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.ContextMenu.Submenu",
+      "kind": "geometry",
+      "value": "M 2 2 L 6 6 L 2 10",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Footer.Margin",
+      "kind": "thickness",
+      "value": "0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Day.NativeItem.Margin",
+      "kind": "thickness",
+      "value": "6,1,6,1",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Popup.ShadowMargin",
+      "kind": "thickness",
+      "value": "20,16,20,28",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Popup.ShadowBlur",
+      "kind": "double",
+      "value": "24",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Calendar.Popup.ShadowDepth",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Grid.Calendar.Popup.Shadow",
+      "kind": "double",
+      "value": "0.18",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Angle.Grid.Calendar.Popup.Shadow",
+      "kind": "double",
+      "value": "315",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Calendar.Popup.Padding",
+      "kind": "thickness",
+      "value": "12",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.CommandButton.Padding",
+      "kind": "thickness",
+      "value": "14,8",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ColumnHeader.Border",
+      "kind": "thickness",
+      "value": "0,0,1,2",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.CellEditor.Height",
+      "kind": "double",
+      "value": "20",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.CellEditor.Border",
+      "kind": "thickness",
+      "value": "1.25",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.CellEditor.Padding",
+      "kind": "thickness",
+      "value": "10,0",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.CheckBox.Editor",
+      "kind": "double",
+      "value": "20",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.CheckBox.Mark",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.CheckBox.Mark.Stroke",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.Filter.Host",
+      "kind": "thickness",
+      "value": "0,0,1,2",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.Filter",
+      "kind": "geometry",
+      "value": "M0,1 L12,1 L7.2,6.2 L7.2,10.6 L4.8,9.2 L4.8,6.2 Z",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.Filter.Glyph",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.CheckBox.Mark",
+      "kind": "geometry",
+      "value": "M2,6 L5,9 L10,3",
+      "introduced": "2026-11-25"
+    },
+    {
+      "key": "Phiale.Design.Size.ToolCard.Header.Height",
+      "kind": "double",
+      "value": "34",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ToolCard.ActionButton",
+      "kind": "double",
+      "value": "28",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ToolCard.ToggleButton",
+      "kind": "double",
+      "value": "22",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Text.ToolCard.Title.FontSize",
+      "kind": "double",
+      "value": "13",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Text.ToolCard.Toggle.FontSize",
+      "kind": "double",
+      "value": "11",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Text.ToolCard.DragGrip.FontSize",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ToolCard.Header.Padding",
+      "kind": "thickness",
+      "value": "8,0,8,0",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ToolCard.ActionButton.Padding",
+      "kind": "thickness",
+      "value": "6,2",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ToolCard.ActionButton.Margin",
+      "kind": "thickness",
+      "value": "8,0,6,0",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ToolCard.ToggleButton.Margin",
+      "kind": "thickness",
+      "value": "0,0,8,0",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ToolCard.DragGrip.Margin",
+      "kind": "thickness",
+      "value": "0,0,8,0",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ToolCard.MinWidth",
+      "kind": "double",
+      "value": "200",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ToolCard.Splitter.Width",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ChevronButton",
+      "kind": "double",
+      "value": "28",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ChevronIcon",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.ChevronStroke",
+      "kind": "double",
+      "value": "1.5",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Radius.Panel.Surface",
+      "kind": "cornerRadius",
+      "value": "5",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Radius.Panel.Header",
+      "kind": "cornerRadius",
+      "value": "5,5,0,0",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Size.Panel.Gap",
+      "kind": "double",
+      "value": "4",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Size.Panel.SplitterIndicator",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Size.ComboBox.DisclosureWidth",
+      "kind": "double",
+      "value": "24",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ComboBox.Content.Margin",
+      "kind": "thickness",
+      "value": "0,0,6,0",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Size.DisclosureGlyph",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Thickness.ComboBox.Item.Padding",
+      "kind": "thickness",
+      "value": "10,7",
+      "introduced": "2026-11-10"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.DockedGap",
+      "kind": "double",
+      "value": "0",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.SplitterHitWidth",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.DrawerInset",
+      "kind": "double",
+      "value": "6",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.TabGap",
+      "kind": "double",
+      "value": "4",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.HeaderGap",
+      "kind": "double",
+      "value": "0",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.Workspace.Gap",
+      "kind": "double",
+      "value": "6",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Workspace.Content.Padding",
+      "kind": "thickness",
+      "value": "8",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Size.CheckBox",
+      "kind": "double",
+      "value": "16",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Radius.CheckBox",
+      "kind": "cornerRadius",
+      "value": "3",
+      "introduced": "2026-11-09"
+    },
+    {
+      "key": "Phiale.Design.Brush.Action.Primary.Fill",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.66"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.40"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Action.Primary.Text",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Status.Complete.Fill",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Green.55"
+        },
+        "Dark": {
+          "ref": "Palette.Green.30"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Status.Complete.Text",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Status.Error.Fill",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Red.42"
+        },
+        "Dark": {
+          "ref": "Palette.Red.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Status.Error.Text",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Status.Current.Fill",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Blue.67"
+        },
+        "Dark": {
+          "ref": "Palette.Blue.40"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Status.Current.Text",
+      "kind": "brush",
+      "description": "Semantic action/status pair; Figma P01 (54:2), localized WPF review 2026-11-12.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.10"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.100"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Height.Compact",
+      "kind": "double",
+      "value": "28",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Height.Normal",
+      "kind": "double",
+      "value": "32",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Height.Comfortable",
+      "kind": "double",
+      "value": "44",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.FontSize.Compact",
+      "kind": "double",
+      "value": "13",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.FontSize.Normal",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.FontSize.Comfortable",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.LabelGap.Compact",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.LabelGap.Normal",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.LabelGap.Comfortable",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.IconTarget.Compact",
+      "kind": "double",
+      "value": "24",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.IconTarget.Normal",
+      "kind": "double",
+      "value": "24",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.IconTarget.Comfortable",
+      "kind": "double",
+      "value": "32",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Padding.Start.Compact",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Padding.Start.Normal",
+      "kind": "double",
+      "value": "10",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Padding.Start.Comfortable",
+      "kind": "double",
+      "value": "10",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Padding.End",
+      "kind": "double",
+      "value": "3",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.MessageRow.Height",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.MessageGap",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Floating.MessageGap",
+      "kind": "double",
+      "value": "6",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Field.Floating.TextInset",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.LineHeight.Compact",
+      "kind": "double",
+      "value": "18",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.LineHeight.Normal",
+      "kind": "double",
+      "value": "20",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.LineHeight.Comfortable",
+      "kind": "double",
+      "value": "20",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Caption.FontSize",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Touch.Field.MinHeight",
+      "kind": "double",
+      "value": "44",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Touch.Field.LabelGap",
+      "kind": "double",
+      "value": "6",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Touch.Field.Padding.End",
+      "kind": "double",
+      "value": "1",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Touch.Target.Min",
+      "kind": "double",
+      "value": "40",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Touch.Target.Gap",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Input",
+      "kind": "brush",
+      "description": "Resting border of input fields, at least 3:1 on field and panel surfaces (WCAG 1.4.11). Proposal from Phiale.Inputs specification v2.3.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.65"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.65"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Warning",
+      "kind": "brush",
+      "description": "Warning border of input fields; existing Warning.Border is below 3:1 in Light. Proposal from Phiale.Inputs specification v2.3.",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Orange.60"
+        },
+        "Dark": {
+          "ref": "Palette.Amber.50"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Text.BodySmall.LineHeight",
+      "kind": "double",
+      "value": "16",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Text.Caption.LineHeight",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Field.FocusGutter",
+      "kind": "thickness",
+      "value": "1",
+      "introduced": "2026-11-19"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.TextArea.ScrollBar",
+      "kind": "double",
+      "value": "14"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Icon",
+      "kind": "double",
+      "value": "16",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Icon.Stroke",
+      "kind": "double",
+      "value": "1.4",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Numeric.SignStroke",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.FocusStroke",
+      "kind": "double",
+      "value": "1",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Label.LeftGap",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Clear.Gap",
+      "kind": "double",
+      "value": "6",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Internal.LabelInset",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Dashed.Radius",
+      "kind": "double",
+      "value": "4.5",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Popup.MaxHeight",
+      "kind": "double",
+      "value": "320",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.LabelColumnWidth",
+      "kind": "double",
+      "value": "128",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Cylinder.FadeHeight",
+      "kind": "double",
+      "value": "88",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.Cylinder.RowHeight",
+      "kind": "double",
+      "value": "44",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Text.Cylinder.FontSize",
+      "kind": "double",
+      "value": "18",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Cylinder.Unselected",
+      "kind": "double",
+      "value": "0.72",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Opacity.Cylinder.Selected",
+      "kind": "double",
+      "value": "0.72",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Ratio.Cylinder.Fade.TopOpaque",
+      "kind": "double",
+      "value": "0.16",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Ratio.Cylinder.Fade.TopClear",
+      "kind": "double",
+      "value": "0.7",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Ratio.Cylinder.Fade.BottomClear",
+      "kind": "double",
+      "value": "0.3",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Ratio.Cylinder.Fade.BottomOpaque",
+      "kind": "double",
+      "value": "0.84",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Required.Margin",
+      "kind": "thickness",
+      "value": "3,0,0,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Prefix.Margin",
+      "kind": "thickness",
+      "value": "0,0,8,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Suffix.Margin",
+      "kind": "thickness",
+      "value": "8,0,0,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Lock.Margin",
+      "kind": "thickness",
+      "value": "6,0,6,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Dashed.Inset",
+      "kind": "thickness",
+      "value": ".5",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Message.Margin",
+      "kind": "thickness",
+      "value": "0,2,0,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.MessageIcon.Margin",
+      "kind": "thickness",
+      "value": "0,0,4,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Popup.Status.Margin",
+      "kind": "thickness",
+      "value": "6,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Group.Margin",
+      "kind": "thickness",
+      "value": "0,0,6,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Currency.Padding",
+      "kind": "thickness",
+      "value": "4,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Popup.Padding",
+      "kind": "thickness",
+      "value": "2",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Option.Padding",
+      "kind": "thickness",
+      "value": "8,4",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Cylinder.Selection.Margin",
+      "kind": "thickness",
+      "value": "2,0",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Radius.Input.Chrome",
+      "kind": "cornerRadius",
+      "value": "4",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Stepper",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.8"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.90"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Window",
+            "WinUI": "Window"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Stepper.Hover",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.12"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.80"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Surface.Stepper.Pressed",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.50"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.75"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "Highlight",
+            "WinUI": "Highlight"
+          },
+          "fallback": "#FFFF00"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Text.Stepper.Active",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Slate.85"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.20"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "HighlightText",
+            "WinUI": "HighlightText"
+          },
+          "fallback": "#000000"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Brush.Border.Stepper",
+      "kind": "brush",
+      "introduced": "2026-11-22",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.50"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.70"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      }
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Stepper.TouchWidth",
+      "kind": "double",
+      "introduced": "2026-11-22",
+      "value": "44"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Stepper.PillHeight",
+      "kind": "double",
+      "introduced": "2026-11-22",
+      "value": "34"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Stepper.FeedbackHeight",
+      "kind": "double",
+      "introduced": "2026-11-22",
+      "value": "30"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Stepper.FeedbackInset",
+      "kind": "thickness",
+      "introduced": "2026-11-22",
+      "value": "2,0,2,0"
+    },
+    {
+      "key": "Phiale.Design.Radius.Input.Stepper.Pair",
+      "kind": "cornerRadius",
+      "introduced": "2026-11-22",
+      "value": "17"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Stepper.PairMargin",
+      "kind": "thickness",
+      "introduced": "2026-11-22",
+      "value": "0,0,5,0"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Stepper.DividerHeight",
+      "kind": "double",
+      "introduced": "2026-11-22",
+      "value": "16"
+    },
+    {
+      "key": "Phiale.Design.Radius.Input.Stepper.Button",
+      "kind": "cornerRadius",
+      "value": "8",
+      "introduced": "2026-11-22"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.Stepper.ButtonInset",
+      "kind": "thickness",
+      "value": "0,6,0,6",
+      "introduced": "2026-11-22",
+      "description": "Vertical breathing room for the side buttons of a numeric field. The sides stay flush with the field frame."
+    },
+    {
+      "key": "Phiale.Design.Radius.Input.Option",
+      "kind": "cornerRadius",
+      "value": "3",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Radius.Cylinder.Selection",
+      "kind": "cornerRadius",
+      "value": "6",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Text.Cylinder.FontWeight",
+      "kind": "fontWeight",
+      "value": "SemiBold",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Plus",
+      "kind": "geometry",
+      "value": "M3,8 H13 M8,3 V13",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Minus",
+      "kind": "geometry",
+      "value": "M3,8 H13",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.ChevronDown",
+      "kind": "geometry",
+      "value": "M4,6 L8,10 L12,6",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.ChevronUp",
+      "kind": "geometry",
+      "value": "M4,10 L8,6 L12,10",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Paperclip",
+      "kind": "geometry",
+      "value": "M10,4 L5,9 C2,12 6,15 8.5,12.5 L14,7 C18,3 13,-1 10,2 L4.5,7.5 C3,9 5,11 6.5,9.5 L11.5,4.5",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Clear",
+      "kind": "geometry",
+      "value": "M4,4 L12,12 M12,4 L4,12",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Image",
+      "kind": "geometry",
+      "value": "M2,3 L14,3 L14,13 L2,13 Z M2,11 L5.5,7.5 L8,10 L10,8 L14,12 M10.5,6 L11.5,6",
+      "introduced": "2026-11-22"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Rating.Glyph",
+      "kind": "double",
+      "value": "18",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Rating.Target.Classic",
+      "kind": "double",
+      "value": "24",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Rating.Target.Touch",
+      "kind": "double",
+      "value": "44",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Rating.Focus",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Size.Input.Rating.Radius",
+      "kind": "double",
+      "value": "4",
+      "introduced": "2026-11-23"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Star",
+      "kind": "geometry",
+      "value": "M8,1 L10.2,5.55 L15.2,6.3 L11.6,9.85 L12.45,14.85 L8,12.5 L3.55,14.85 L4.4,9.85 L0.8,6.3 L5.8,5.55 Z",
+      "introduced": "2026-11-22"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Clock",
+      "kind": "geometry",
+      "value": "M8,2 A6,6 0 1 1 8,14 A6,6 0 1 1 8,2 M8,4.5 V8 L10.5,9.5",
+      "introduced": "2026-11-22"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Calendar",
+      "kind": "geometry",
+      "value": "M3,4.5 H13 V13 H3 Z M3,7 H13 M5.5,3 V5.5 M10.5,3 V5.5",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Eye",
+      "kind": "geometry",
+      "value": "M1,8 Q4,3.5 8,3.5 Q12,3.5 15,8 Q12,12.5 8,12.5 Q4,12.5 1,8 Z M10,8 A2,2 0 1 1 6,8 A2,2 0 1 1 10,8",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.EyeOff",
+      "kind": "geometry",
+      "value": "M1,8 Q4,3.5 8,3.5 Q12,3.5 15,8 Q12,12.5 8,12.5 Q4,12.5 1,8 Z M10,8 A2,2 0 1 1 6,8 A2,2 0 1 1 10,8 M2,2 L14,14",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Lock",
+      "kind": "geometry",
+      "value": "M4,7 H12 V13 H4 Z M6,7 V5 A2,2 0 0 1 10,5 V7",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Check",
+      "kind": "geometry",
+      "value": "M1,4 L3.5,6.5 L8,2",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Mixed",
+      "kind": "geometry",
+      "value": "M1,4 H9",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Input.Search",
+      "kind": "geometry",
+      "value": "M10,7 A3.5,3.5 0 1 1 3,7 A3.5,3.5 0 1 1 10,7 M9,9.5 L13,13",
+      "introduced": "2026-11-21"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Input.List.ContentInset",
+      "kind": "thickness",
+      "value": "1",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.Label.FontWeight",
+      "kind": "fontWeight",
+      "value": "SemiBold",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.Message.Emphasis.FontWeight",
+      "kind": "fontWeight",
+      "value": "SemiBold",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Text.Field.Message.Normal.FontWeight",
+      "kind": "fontWeight",
+      "value": "Normal",
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Brush.Cylinder.Text",
+      "kind": "brush",
+      "variants": {
+        "Light": {
+          "ref": "Palette.Neutral.75"
+        },
+        "Dark": {
+          "ref": "Palette.Neutral.50"
+        },
+        "HighContrast": {
+          "system": {
+            "Wpf": "WindowText",
+            "WinUI": "WindowText"
+          },
+          "fallback": "#FFFFFF"
+        }
+      },
+      "introduced": "2026-11-20"
+    },
+    {
+      "key": "Phiale.Design.Size.ScrollBar.Thickness",
+      "kind": "double",
+      "value": "14",
+      "introduced": "2026-11-27"
+    },
+    {
+      "key": "Phiale.Design.Geometry.CheckBox.Mark",
+      "kind": "geometry",
+      "value": "M 2,6 L 5,9 L 10,3",
+      "introduced": "2026-11-27"
+    },
+    {
+      "key": "Phiale.Design.Size.CheckBox.Mark",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-27"
+    },
+    {
+      "key": "Phiale.Design.Size.CheckBox.Mark.Stroke",
+      "kind": "double",
+      "value": "2",
+      "introduced": "2026-11-27"
+    },
+    {
+      "key": "Phiale.Design.Size.Radio.Outer",
+      "kind": "double",
+      "value": "16",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Size.Radio.Inner",
+      "kind": "double",
+      "value": "8",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.ChangeGlyph",
+      "kind": "double",
+      "value": "12",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.ChangeGlyph.Stroke",
+      "kind": "double",
+      "value": "1.3",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.Change.Edit",
+      "kind": "geometry",
+      "value": "M 1 8 L 8 1 L 11 4 L 4 11 L 1 11 Z M 6 3 L 9 6",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.Change.Navigate",
+      "kind": "geometry",
+      "value": "M 1 6 H 11 M 7 2 L 11 6 L 7 10",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Geometry.Grid.Change.Undo",
+      "kind": "geometry",
+      "value": "M 5 2 L 1 5 L 5 8 M 1 5 H 7 C 12 5 12 11 7 11",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Text.Grid.Status.LineHeight",
+      "kind": "double",
+      "value": "18.62",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Thickness.Grid.ChangeCard.Padding",
+      "kind": "thickness",
+      "value": "8,4",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Radius.Grid.ChangeCard",
+      "kind": "cornerRadius",
+      "value": "8",
+      "introduced": "2026-11-28"
+    },
+    {
+      "key": "Phiale.Design.Size.Grid.ChangeCard.ChevronSlot",
+      "kind": "double",
+      "value": "18",
+      "introduced": "2026-11-28"
+    }
+  ]
+}

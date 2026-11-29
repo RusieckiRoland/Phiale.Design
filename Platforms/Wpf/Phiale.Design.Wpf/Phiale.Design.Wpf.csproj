@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net48;net8.0-windows10.0.19041.0</TargetFrameworks>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultPageItems>false</EnableDefaultPageItems>
+    <Nullable>enable</Nullable>
+    <PackageId>Phiale.Design.Wpf</PackageId>
+    <Version>0.1.0-preview.54</Version>
+    <Version Condition="'$(PhialeDesignWpfLocalVersion)' != ''">$(PhialeDesignWpfLocalVersion)</Version>
+    <PackageReleaseNotes>Shared Inter typography and input resources. The WPF package includes opt-in color emoji for participating editors.</PackageReleaseNotes>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+    <Authors>Roland Rusiecki</Authors>
+    <Description>Design tokens, Light, Dark, and HighContrast themes, and explicitly selected control styles for WPF.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../../Common/Phiale.Design.Common/Phiale.Design.Common.csproj" />
+    <None Include="../../../LICENSE.md" Pack="true" PackagePath="/" />
+    <Page Include="Themes/Palette.xaml" />
+    <Page Include="Themes/HighContrastBlack.xaml" />
+    <Page Include="Themes/Controls.xaml" />
+    <Page Include="Themes/ToolCards.xaml" />
+    <Page Include="Themes/Forms.xaml" />
+    <Page Include="Themes/SegmentedChoices.xaml" />
+    <Page Include="Themes/Panels.xaml" />
+    <Page Include="Themes/Chevrons.xaml" />
+    <Page Include="Themes/DisclosureGlyphs.xaml" />
+    <Page Include="Themes/OptionsGlyphs.xaml" />
+    <Page Include="Themes/ActionGlyphs.xaml" />
+    <Page Include="Themes/CheckBoxes.xaml" />
+    <Page Include="Themes/Inputs.xaml" />
+  </ItemGroup>
+  <Target Name="GenerateDesignPalette"
+          BeforeTargets="DispatchToInnerBuilds;BeforeBuild"
+          Inputs="$(MSBuildThisFileDirectory)../../../Tokens/design.candidate.json;$(MSBuildThisFileDirectory)../../../tools/Phiale.Design.Generator/Program.cs"
+          Outputs="$(MSBuildThisFileDirectory)Themes/Palette.xaml;$(MSBuildThisFileDirectory)Themes/HighContrastBlack.xaml">
+    <Exec Command="dotnet build &quot;$(MSBuildThisFileDirectory)../../../tools/Phiale.Design.Generator/Phiale.Design.Generator.csproj&quot; --configuration Release -p:BaseIntermediateOutputPath=obj/Wpf/ -p:BaseOutputPath=bin/Wpf/ --nologo -v:q" />
+    <Exec Command="dotnet &quot;$(MSBuildThisFileDirectory)../../../tools/Phiale.Design.Generator/bin/Wpf/Release/net8.0/Phiale.Design.Generator.dll&quot; Wpf &quot;$(MSBuildThisFileDirectory)../../../Tokens/design.candidate.json&quot; &quot;$(MSBuildThisFileDirectory)Themes/Palette.xaml&quot;" />
+    <Touch Files="$(MSBuildThisFileDirectory)Themes/Palette.xaml;$(MSBuildThisFileDirectory)Themes/HighContrastBlack.xaml" />
+  </Target>
+  <ItemGroup><Resource Include="../../../Assets/Fonts/Inter/*.ttf" Link="Assets/Fonts/Inter/%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><None Include="../../../Assets/Fonts/Inter/OFL.txt" Pack="true" PackagePath="licenses/Inter/OFL.txt" /><None Include="../../../Assets/Fonts/Inter/NOTICE.txt" Pack="true" PackagePath="licenses/Inter/NOTICE.txt" /></ItemGroup>
+  <ItemGroup>
+    <Resource Include="../../../Assets/Fonts/Twemoji/TwemojiMozilla.ttf;../../../Assets/Fonts/Twemoji/sequences.tsv" Link="Assets/Fonts/Twemoji/%(Filename)%(Extension)" />
+    <None Include="../../../Assets/Fonts/Twemoji/*.md;../../../Assets/Fonts/Twemoji/*LICENSE.txt" Pack="true" PackagePath="licenses/Twemoji/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:design="clr-namespace:Phiale.Design.Avalonia;assembly=Phiale.Design.Avalonia">
+    <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Light">
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Notification.Warning.Fill" Color="#FFF2E5" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Notification.Warning.Border" Color="#BA5C30" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Fill" Color="#E8F7ED" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Border" Color="#408752" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Text" Color="#18794E" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Accent" Color="#1E5799" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Accent.Strong" Color="#1E5799" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Accent" Color="#1E5799" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Default" Color="#D3D9E1" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Strong" Color="#A9B5C8" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Subtle" Color="#DDE3EA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Border" Color="#DC2626" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Fill" Color="#FEECEC" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Text" Color="#8B1D1D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Focus.Ring" Color="#1E5799" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Choice.HoverBorder" Color="#343C4B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Segment.Hover" Color="#D7E8FF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Choice.Halo" Color="#EFF6FF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Hover.Fill" Color="#EAF2FF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Selection.Active.Fill" Color="#E5EFFB" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Selection.Active.Text" Color="#243247" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Base" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Page" Color="#F0F3F7" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Secondary" Color="#ECEFF3" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Tertiary" Color="#F0F3F7" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Inverse" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Muted" Color="#5B6572" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Primary" Color="#243247" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Secondary" Color="#4B5563" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Warning.Border" Color="#F59E0B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Accent" Color="#DDECFB" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction" Color="#EEE3D5" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction.Hover" Color="#E7D7C1" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction.Pressed" Color="#DECAAD" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.TouchAction" Color="#EEE3D5" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction.Disabled" Color="#A3A3A3" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.TouchAction.Disabled" Color="#E4E7EC" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction" Color="#533C2B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction.Active" Color="#533C2B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Accent.Subtle" Color="#E9F1FB" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Active" Color="#EFF6FF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Workspace" Color="#EAF0F7" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Header" Color="#EAF0F7" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Inset" Color="#F3F6F9" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Accent" Color="#183B63" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Accent.Secondary" Color="#24496F" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Active" Color="#93C5FD" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Fill" Color="#FFF8E8" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Header.Fill" Color="#F2DFB7" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Border" Color="#B68C42" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Border.Subtle" Color="#E9D8B6" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Text" Color="#765019" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Text.Strong" Color="#44351F" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Hover.Fill" Color="#FBD5D5" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Hover.Border" Color="#B91C1C" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Fill" Color="#F5F6F8" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Text" Color="#A3A3A3" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Border" Color="#E4E7EC" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Track" Color="#E9EEF5" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Thumb" Color="#BCC8D9" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Thumb.Hover" Color="#94A6BE" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Contrast" Color="#1F2937" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.OnContrast" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Shadow" Color="#140F172A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.ToolCard.Close.Fill" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Grid.DeleteConfirmation.Overlay" Color="#140F172A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Action.Primary.Fill" Color="#2866A7" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Action.Primary.Text" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Complete.Fill" Color="#2E9468" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Complete.Text" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Error.Fill" Color="#C74747" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Error.Text" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Current.Fill" Color="#2C6DB1" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Current.Text" Color="#FFFFFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Input" Color="#61779A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Warning" Color="#BA5C30" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper" Color="#ECEFF3" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper.Hover" Color="#DDE3EA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper.Pressed" Color="#D3D9E1" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Stepper.Active" Color="#243247" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Stepper" Color="#D3D9E1" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Cylinder.Text" Color="#4B5563" />
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Dark">
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Notification.Warning.Fill" Color="#3B2A1C" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Notification.Warning.Border" Color="#B68C42" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Fill" Color="#17382C" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Border" Color="#73D6A0" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Text" Color="#73D6A0" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Accent" Color="#5D9FFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Accent.Strong" Color="#93C5FD" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Accent" Color="#5D9FFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Default" Color="#61779A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Strong" Color="#5B6572" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Subtle" Color="#343C4B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Border" Color="#DD6B74" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Fill" Color="#4A2528" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Text" Color="#FFD9DC" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Focus.Ring" Color="#93C5FD" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Choice.HoverBorder" Color="#A9B5C8" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Segment.Hover" Color="#274E7A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Choice.Halo" Color="#274E7A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Hover.Fill" Color="#1E2D45" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Selection.Active.Fill" Color="#274E7A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Selection.Active.Text" Color="#F8FAFC" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Base" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Page" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Secondary" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Tertiary" Color="#242B36" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Inverse" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Muted" Color="#A9B5C8" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Primary" Color="#F4F6FA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Secondary" Color="#D3D9E1" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Warning.Border" Color="#B68C42" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Accent" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction" Color="#493930" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction.Hover" Color="#5A4536" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction.Pressed" Color="#6A5240" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.TouchAction" Color="#493930" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction.Disabled" Color="#A3A3A3" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.TouchAction.Disabled" Color="#343C4B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction" Color="#F2E3D0" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction.Active" Color="#F2E3D0" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Accent.Subtle" Color="#242B36" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Active" Color="#274E7A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Workspace" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Header" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Inset" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Accent" Color="#F4F6FA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Accent.Secondary" Color="#F4F6FA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Active" Color="#5D9FFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Fill" Color="#3B3221" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Header.Fill" Color="#44351F" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Border" Color="#B68C42" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Border.Subtle" Color="#765019" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Text" Color="#F4C979" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Text.Strong" Color="#FFF8E8" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Hover.Fill" Color="#4A2528" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Hover.Border" Color="#DD6B74" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Fill" Color="#1F2937" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Text" Color="#A3A3A3" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Border" Color="#343C4B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Track" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Thumb" Color="#5B6572" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Thumb.Hover" Color="#61779A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Contrast" Color="#F4F6FA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.OnContrast" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Shadow" Color="#40000000" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.ToolCard.Close.Fill" Color="#1E232D" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Grid.DeleteConfirmation.Overlay" Color="#40000000" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Action.Primary.Fill" Color="#5D9FFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Action.Primary.Text" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Complete.Fill" Color="#73D6A0" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Complete.Text" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Error.Fill" Color="#FFD9DC" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Error.Text" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Current.Fill" Color="#5D9FFF" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Current.Text" Color="#171C25" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Input" Color="#61779A" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Warning" Color="#B68C42" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper" Color="#1F2937" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper.Hover" Color="#343C4B" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper.Pressed" Color="#4B5563" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Stepper.Active" Color="#F4F6FA" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Stepper" Color="#5B6572" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Cylinder.Text" Color="#D3D9E1" />
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="{x:Static design:DesignThemeVariants.HighContrast}">
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Notification.Warning.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Notification.Warning.Border" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Border" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Success.Text" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Accent" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Accent.Strong" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Accent" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Default" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Strong" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Subtle" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Border" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Text" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Focus.Ring" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Choice.HoverBorder" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Segment.Hover" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Input.Choice.Halo" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Hover.Fill" Color="{design:SystemColor Role=ControlLight, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Selection.Active.Fill" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Selection.Active.Text" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Base" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Page" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Secondary" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Tertiary" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Inverse" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Muted" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Primary" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Secondary" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Warning.Border" Color="{design:SystemColor Role=WindowText, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Accent" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction.Hover" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.TouchAction.Pressed" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.TouchAction" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction.Disabled" Color="{design:SystemColor Role=GrayText, Fallback=#A0A0A0}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.TouchAction.Disabled" Color="{design:SystemColor Role=GrayText, Fallback=#777777}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.TouchAction.Active" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Accent.Subtle" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Active" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Workspace" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Header" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Inset" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Accent" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Accent.Secondary" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Active" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Header.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Border" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Border.Subtle" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Text" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Summary.Text.Strong" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Hover.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Danger.Hover.Border" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Text" Color="{design:SystemColor Role=GrayText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Disabled.Border" Color="{design:SystemColor Role=GrayText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Track" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Thumb" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Scroll.Thumb.Hover" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Contrast" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.OnContrast" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Shadow" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" Opacity="0" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.ToolCard.Close.Fill" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Grid.DeleteConfirmation.Overlay" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Action.Primary.Fill" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Action.Primary.Text" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Complete.Fill" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Complete.Text" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Error.Fill" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Error.Text" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Current.Fill" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Status.Current.Text" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Input" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Warning" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper" Color="{design:SystemColor Role=Window, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper.Hover" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Surface.Stepper.Pressed" Color="{design:SystemColor Role=Highlight, Fallback=#FFFF00}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Text.Stepper.Active" Color="{design:SystemColor Role=HighlightText, Fallback=#000000}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Border.Stepper" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Brush.Cylinder.Text" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+        </ResourceDictionary>
+    </ResourceDictionary.ThemeDictionaries>
+    <Color x:Key="Phiale.Design.Palette.Amber.10">#FFF8E8</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.20">#FDF6E3</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.25">#E9D8B6</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.30">#F2DFB7</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.32">#FFD882</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.35">#F4C979</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.38">#E7B04A</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.40">#F59E0B</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.50">#B68C42</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.60">#92400E</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.65">#765019</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.68">#44351F</Color>
+    <Color x:Key="Phiale.Design.Palette.Amber.70">#3B3221</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.10">#EFF6FF</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.100">#07101F</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.11">#EAF2FF</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.12">#E9F1FB</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.15">#DDECFB</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.20">#D7E8FF</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.22">#E5EFFB</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.30">#93C5FD</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.40">#5D9FFF</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.45">#5E8FC7</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.50">#2F80ED</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.52">#447DB4</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.55">#53779F</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.60">#1D4ED8</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.65">#1E5799</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.66">#2866A7</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.67">#2C6DB1</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.70">#274E7A</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.72">#24496F</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.75">#183B63</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.80">#1E2D45</Color>
+    <Color x:Key="Phiale.Design.Palette.Blue.90">#10253F</Color>
+    <Color x:Key="Phiale.Design.Palette.Green.10">#E8F7ED</Color>
+    <Color x:Key="Phiale.Design.Palette.Green.30">#73D6A0</Color>
+    <Color x:Key="Phiale.Design.Palette.Green.50">#408752</Color>
+    <Color x:Key="Phiale.Design.Palette.Green.55">#2E9468</Color>
+    <Color x:Key="Phiale.Design.Palette.Green.60">#18794E</Color>
+    <Color x:Key="Phiale.Design.Palette.Green.90">#17382C</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.10">#FFFFFF</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.100">#171C25</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.110">#000000</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.15">#F8FAFC</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.17">#F5F6F8</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.20">#F4F6FA</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.30">#F0F3F7</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.40">#E4E7EC</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.42">#E1E1E1</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.50">#D3D9E1</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.60">#A9B5C8</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.62">#A3A3A3</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.65">#61779A</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.70">#5B6572</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.75">#4B5563</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.80">#343C4B</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.85">#242B36</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.90">#1F2937</Color>
+    <Color x:Key="Phiale.Design.Palette.Neutral.95">#1E232D</Color>
+    <Color x:Key="Phiale.Design.Palette.Orange.10">#FFF2E5</Color>
+    <Color x:Key="Phiale.Design.Palette.Orange.60">#BA5C30</Color>
+    <Color x:Key="Phiale.Design.Palette.Orange.90">#3B2A1C</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.10">#FEECEC</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.15">#FBD5D5</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.20">#FFD9DC</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.25">#F08B95</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.30">#DD6B74</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.40">#DC2626</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.42">#C74747</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.45">#B91C1C</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.50">#8B1D1D</Color>
+    <Color x:Key="Phiale.Design.Palette.Red.60">#4A2528</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.10">#EEE3D5</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.12">#F2E3D0</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.20">#E7D7C1</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.30">#DECAAD</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.60">#6A5240</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.75">#5A4536</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.80">#533C2B</Color>
+    <Color x:Key="Phiale.Design.Palette.Sand.90">#493930</Color>
+    <Color x:Key="Phiale.Design.Palette.Shadow.Dark">#40000000</Color>
+    <Color x:Key="Phiale.Design.Palette.Shadow.Light">#140F172A</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.10">#EAF0F7</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.12">#DDE3EA</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.20">#E9EEF5</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.40">#BCC8D9</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.5">#F3F6F9</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.60">#94A6BE</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.8">#ECEFF3</Color>
+    <Color x:Key="Phiale.Design.Palette.Slate.85">#243247</Color>
+    <Color x:Key="Phiale.Design.Palette.Teal.10">#B8DDD7</Color>
+    <Color x:Key="Phiale.Design.Palette.Teal.20">#0F766E</Color>
+    <Color x:Key="Phiale.Design.Palette.Teal.30">#0A655E</Color>
+    <Color x:Key="Phiale.Design.Palette.Teal.40">#095A54</Color>
+    <Thickness x:Key="Phiale.Design.Thickness.Notification.Padding">16,12</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.InlineAction.Margin">0,0,12,8</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.AddressLink.Margin">0,16,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.NavigatorHelp.Margin">16,12</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.NavigatorSummary.Margin">16</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Action.Margin">0,0,12,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Section.Margin">0,0,0,32</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Label.Margin">0,0,0,8</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Heading.Margin">0,0,0,16</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Help.Margin">0,8,0,12</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Choice.Margin">0,0,24,8</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Actions.Padding">24,12</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Actions.Border">0,1,0,0</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Form.Fields.Gap">16</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Form.MinimumFieldWidth">180</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.FormTitle.FontSize">24</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Form.FieldHeight">44</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Form.Padding">24</Thickness>
+    <FontFamily x:Key="Phiale.Design.Text.Default.FontFamily">avares://Phiale.Design.Avalonia/Assets/Fonts#Inter,Twemoji Mozilla</FontFamily>
+    <FontFamily x:Key="Phiale.Design.Text.Icon.FontFamily">Segoe MDL2 Assets</FontFamily>
+    <FontFamily x:Key="Phiale.Design.Text.Body.FontFamily">avares://Phiale.Design.Avalonia/Assets/Fonts#Inter,Twemoji Mozilla</FontFamily>
+    <Thickness x:Key="Phiale.Design.Thickness.InputPopup.Accept.Margin">4</Thickness>
+    <x:Double x:Key="Phiale.Design.Duration.Input.Switch">120</x:Double>
+    <x:Double x:Key="Phiale.Design.Duration.Cylinder.Snap">170</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Wheel.Near">.96</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Wheel.Edge">.72</x:Double>
+    <x:Double x:Key="Phiale.Design.Scale.Wheel.Near">.99</x:Double>
+    <x:Double x:Key="Phiale.Design.Scale.Wheel.Edge">.95</x:Double>
+    <x:Double x:Key="Phiale.Design.Scale.Wheel.EdgeY">.9</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Wheel.EdgeBlur">.25</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Wheel.SoftSample">.08</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Disabled">0.6</x:Double>
+    <CornerRadius x:Key="Phiale.Design.Radius.Segmented.First">5,0,0,5</CornerRadius>
+    <CornerRadius x:Key="Phiale.Design.Radius.Segmented.Middle">0</CornerRadius>
+    <CornerRadius x:Key="Phiale.Design.Radius.Segmented.Last">0,5,5,0</CornerRadius>
+    <Thickness x:Key="Phiale.Design.Thickness.Segmented.JoinedBorder">0,1,1,1</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Medium">5</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Border.Stroke">1</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Focus.Stroke">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Body.FontSize">14</x:Double>
+    <FontWeight x:Key="Phiale.Design.Text.Body.FontWeight">Normal</FontWeight>
+    <x:Double x:Key="Phiale.Design.Text.Body.LineHeight">20</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.BodySmall.FontSize">13</x:Double>
+    <FontWeight x:Key="Phiale.Design.Text.Button.FontWeight">SemiBold</FontWeight>
+    <Thickness x:Key="Phiale.Design.Thickness.Border.Default">1</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.ToolCard.Surface">12</CornerRadius>
+    <CornerRadius x:Key="Phiale.Design.Radius.ToolCard.Header">8</CornerRadius>
+    <CornerRadius x:Key="Phiale.Design.Radius.ToolCard.ToggleButton">11</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Grid.ColumnHeader.Height">36</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.Playground.MinHeight">38</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Workspace.Playground.Padding">10,6</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Workspace.Playground">8</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Summary.Chip.MinWidth">128</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Summary.Chip.Padding">12,7</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Summary.Chip.Margin">0,0,10,6</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Summary.Chip.TypeMargin">0,0,0,2</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Summary.Chip.ValueMargin">8,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Footer.Status.Margin">0,0,0,8</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Workspace.Band.Top.Border">1</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Workspace.Band.Padding">10,6,8,6</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.Band.DragGrip">28</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Footer.Padding">10,8,10,0</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Footer.Progress.Width">60</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Footer.Progress.Height">4</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Footer.Progress.Segment">18</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Footer.Progress.Margin">0,0,8,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Footer.ReadStatus.Padding">10,6,8,6</Thickness>
+    <x:Double x:Key="Phiale.Design.Text.Grid.GroupSummary.Caption.FontSize">11</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.GroupSummary.Content.Padding">8,4</Thickness>
+    <x:Double x:Key="Phiale.Design.Text.Grid.SortArrow.FontSize">14</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Grid.SortBadge.FontSize">11</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.SortArrow.Margin">6,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.SortBadge.Margin">4,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.SortBadge.Padding">4,0</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.SortBadge">8</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Grid.DeleteConfirmation.MaxWidth">480</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.DeleteConfirmation.Margin">20</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.DeleteConfirmation.Padding">24</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.DeleteConfirmation">8</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Text.Grid.DeleteConfirmation.Title.FontSize">18</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.DeleteConfirmation.Message.Margin">0,12,0,20</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.DeleteConfirmation.Action.Margin">0,0,8,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.DeleteConfirmation.Glyph.Margin">0,0,6,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ChoiceItem.Padding">12,8</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ChoiceItem.Margin">0,1</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.ChoiceItem">6</CornerRadius>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ChoiceEditor.Chrome.Padding">6,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ChoiceEditor.Popup.Padding">4</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.ChoiceEditor.Chrome">6</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Width">332</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Height">348</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Day.Margin">2</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.Calendar.Day">10</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Text.Grid.Calendar.Day.FontSize">15</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Navigation.Button">38</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Navigation.Padding">10</Thickness>
+    <x:Double x:Key="Phiale.Design.Text.Grid.Calendar.Month.FontSize">22</x:Double>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.Calendar.Popup">14</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Grid.ContextMenu.Item.MinHeight">36</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ContextMenu.SubmenuGap">10,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ContextMenu.IconGap">0,0,10,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Days.Margin">0,12,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Weekday.Margin">0,0,0,14</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Footer.Height">23</x:Double>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.Calendar.Previous" Figures="M 6.5 1 L 1.5 6 L 6.5 11" />
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Navigation.Stroke">2.2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Day.Width">34</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Day.Height">32</x:Double>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.Calendar.Next" Figures="M 1.5 1 L 6.5 6 L 1.5 11" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.SortUp" Figures="M 9,12.25 L 11,12.25 L 11.29,12.31 L 11.53,12.47 L 11.69,12.71 L 11.75,13 L 11.69,13.29 L 11.53,13.53 L 11.29,13.69 L 11,13.75 L 9,13.75 L 8.71,13.69 L 8.47,13.53 L 8.31,13.29 L 8.25,13 L 8.31,12.71 L 8.47,12.47 L 8.71,12.31 L 9,12.25 Z M 9,8.25 L 13,8.25 L 13.29,8.31 L 13.53,8.47 L 13.69,8.71 L 13.75,9 L 13.69,9.29 L 13.53,9.53 L 13.29,9.69 L 13,9.75 L 9,9.75 L 8.71,9.69 L 8.47,9.53 L 8.31,9.29 L 8.25,9 L 8.31,8.71 L 8.47,8.47 L 8.71,8.31 L 9,8.25 Z M 9,4.25 L 15,4.25 L 15.29,4.31 L 15.53,4.47 L 15.69,4.71 L 15.75,5 L 15.69,5.29 L 15.53,5.53 L 15.29,5.69 L 15,5.75 L 9,5.75 L 8.71,5.69 L 8.47,5.53 L 8.31,5.29 L 8.25,5 L 8.31,4.71 L 8.47,4.47 L 8.71,4.31 L 9,4.25 Z M 4,1.25 L 4,1.25 L 4,1.25 L 4.28,1.3 L 4.29,1.31 L 4.29,1.31 L 4.53,1.47 L 7.53,4.47 L 7.7,4.72 L 7.75,5 L 7.7,5.28 L 7.53,5.53 L 7.28,5.7 L 7,5.75 L 6.72,5.7 L 6.47,5.53 L 4.75,3.81 L 4.75,14 L 4.69,14.29 L 4.53,14.53 L 4.29,14.69 L 4,14.75 L 3.71,14.69 L 3.47,14.53 L 3.31,14.29 L 3.25,14 L 3.25,3.81 L 1.53,5.53 L 1.28,5.7 L 1,5.75 L 0.72,5.7 L 0.47,5.53 L 0.3,5.28 L 0.25,5 L 0.3,4.72 L 0.47,4.47 L 3.47,1.47 L 3.71,1.31 L 3.71,1.31 L 3.72,1.3 L 4,1.25 L 4,1.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.SortDown" Figures="M 9,10.25 L 15,10.25 L 15.29,10.31 L 15.53,10.47 L 15.69,10.71 L 15.75,11 L 15.69,11.29 L 15.53,11.53 L 15.29,11.69 L 15,11.75 L 9,11.75 L 8.71,11.69 L 8.47,11.53 L 8.31,11.29 L 8.25,11 L 8.31,10.71 L 8.47,10.47 L 8.71,10.31 L 9,10.25 Z M 9,6.25 L 13,6.25 L 13.29,6.31 L 13.53,6.47 L 13.69,6.71 L 13.75,7 L 13.69,7.29 L 13.53,7.53 L 13.29,7.69 L 13,7.75 L 9,7.75 L 8.71,7.69 L 8.47,7.53 L 8.31,7.29 L 8.25,7 L 8.31,6.71 L 8.47,6.47 L 8.71,6.31 L 9,6.25 Z M 9,2.25 L 11,2.25 L 11.29,2.31 L 11.53,2.47 L 11.69,2.71 L 11.75,3 L 11.69,3.29 L 11.53,3.53 L 11.29,3.69 L 11,3.75 L 9,3.75 L 8.71,3.69 L 8.47,3.53 L 8.31,3.29 L 8.25,3 L 8.31,2.71 L 8.47,2.47 L 8.71,2.31 L 9,2.25 Z M 4,1.25 L 4.29,1.31 L 4.53,1.47 L 4.69,1.71 L 4.75,2 L 4.75,12.19 L 6.47,10.47 L 6.72,10.3 L 7,10.25 L 7.28,10.3 L 7.53,10.47 L 7.7,10.72 L 7.75,11 L 7.7,11.28 L 7.53,11.53 L 4.53,14.53 L 4.53,14.53 L 4.29,14.69 L 4.29,14.69 L 4.28,14.7 L 4,14.75 L 4,14.75 L 4,14.75 L 3.72,14.7 L 3.71,14.69 L 3.71,14.69 L 3.47,14.53 L 3.47,14.53 L 0.47,11.53 L 0.3,11.28 L 0.25,11 L 0.3,10.72 L 0.47,10.47 L 0.72,10.3 L 1,10.25 L 1.28,10.3 L 1.53,10.47 L 3.25,12.19 L 3.25,2 L 3.31,1.71 L 3.47,1.47 L 3.71,1.31 L 4,1.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.Clear" Figures="M 4,3.25 L 4.28,3.3 L 4.53,3.47 L 8,6.94 L 11.47,3.47 L 11.72,3.3 L 12,3.25 L 12.28,3.3 L 12.53,3.47 L 12.7,3.72 L 12.75,4 L 12.7,4.28 L 12.53,4.53 L 9.06,8 L 12.53,11.47 L 12.7,11.72 L 12.75,12 L 12.7,12.28 L 12.53,12.53 L 12.28,12.7 L 12,12.75 L 11.72,12.7 L 11.47,12.53 L 8,9.06 L 4.53,12.53 L 4.28,12.7 L 4,12.75 L 3.72,12.7 L 3.47,12.53 L 3.3,12.28 L 3.25,12 L 3.3,11.72 L 3.47,11.47 L 6.94,8 L 3.47,4.53 L 3.3,4.28 L 3.25,4 L 3.3,3.72 L 3.47,3.47 L 3.72,3.3 L 4,3.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.Group" Figures="M 10.75,10.75 L 10.75,14.25 L 14.25,14.25 L 14.25,10.75 L 10.75,10.75 Z M 1.75,10.75 L 1.75,14.25 L 5.25,14.25 L 5.25,10.75 L 1.75,10.75 Z M 10,9.25 L 15,9.25 L 15.29,9.31 L 15.53,9.47 L 15.69,9.71 L 15.75,10 L 15.75,15 L 15.69,15.29 L 15.53,15.53 L 15.29,15.69 L 15,15.75 L 10,15.75 L 9.71,15.69 L 9.47,15.53 L 9.31,15.29 L 9.25,15 L 9.25,10 L 9.31,9.71 L 9.47,9.47 L 9.71,9.31 L 10,9.25 Z M 1,9.25 L 6,9.25 L 6.29,9.31 L 6.53,9.47 L 6.69,9.71 L 6.75,10 L 6.75,15 L 6.69,15.29 L 6.53,15.53 L 6.29,15.69 L 6,15.75 L 1,15.75 L 0.71,15.69 L 0.47,15.53 L 0.31,15.29 L 0.25,15 L 0.25,10 L 0.31,9.71 L 0.47,9.47 L 0.71,9.31 L 1,9.25 Z M 10.75,1.75 L 10.75,5.25 L 14.25,5.25 L 14.25,1.75 L 10.75,1.75 Z M 1.75,1.75 L 1.75,5.25 L 5.25,5.25 L 5.25,1.75 L 1.75,1.75 Z M 10,0.25 L 15,0.25 L 15.29,0.31 L 15.53,0.47 L 15.69,0.71 L 15.75,1 L 15.75,6 L 15.69,6.29 L 15.53,6.53 L 15.29,6.69 L 15,6.75 L 10,6.75 L 9.71,6.69 L 9.47,6.53 L 9.31,6.29 L 9.25,6 L 9.25,1 L 9.31,0.71 L 9.47,0.47 L 9.71,0.31 L 10,0.25 Z M 1,0.25 L 6,0.25 L 6.29,0.31 L 6.53,0.47 L 6.69,0.71 L 6.75,1 L 6.75,6 L 6.69,6.29 L 6.53,6.53 L 6.29,6.69 L 6,6.75 L 1,6.75 L 0.71,6.69 L 0.47,6.53 L 0.31,6.29 L 0.25,6 L 0.25,1 L 0.31,0.71 L 0.47,0.47 L 0.71,0.31 L 1,0.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.Filter" Figures="M 2.6,2.75 L 6.58,7.52 L 6.75,8 L 6.75,11.54 L 9.25,12.79 L 9.25,8 L 9.42,7.52 L 13.4,2.75 L 2.6,2.75 Z M 1,1.25 L 15,1.25 L 15.4,1.37 L 15.68,1.68 L 15.74,2.1 L 15.58,2.48 L 10.75,8.27 L 10.75,14 L 10.66,14.37 L 10.39,14.64 L 10.03,14.75 L 9.66,14.67 L 5.66,12.67 L 5.36,12.39 L 5.25,12 L 5.25,8.27 L 0.42,2.48 L 0.26,2.1 L 0.32,1.68 L 0.6,1.37 L 1,1.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.MoveLeft" Figures="M 6,2.25 L 6.28,2.3 L 6.53,2.47 L 6.7,2.72 L 6.75,3 L 6.7,3.28 L 6.53,3.53 L 2.81,7.25 L 14,7.25 L 14.29,7.31 L 14.53,7.47 L 14.69,7.71 L 14.75,8 L 14.69,8.29 L 14.53,8.53 L 14.29,8.69 L 14,8.75 L 2.81,8.75 L 6.53,12.47 L 6.7,12.72 L 6.75,13 L 6.7,13.28 L 6.53,13.53 L 6.28,13.7 L 6,13.75 L 5.72,13.7 L 5.47,13.53 L 0.47,8.53 L 0.3,8.28 L 0.25,8 L 0.3,7.72 L 0.47,7.47 L 5.47,2.47 L 5.72,2.3 L 6,2.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.MoveRight" Figures="M 10,2.25 L 10.28,2.3 L 10.53,2.47 L 15.53,7.47 L 15.7,7.72 L 15.75,8 L 15.7,8.28 L 15.53,8.53 L 10.53,13.53 L 10.28,13.7 L 10,13.75 L 9.72,13.7 L 9.47,13.53 L 9.3,13.28 L 9.25,13 L 9.3,12.72 L 9.47,12.47 L 13.19,8.75 L 2,8.75 L 1.71,8.69 L 1.47,8.53 L 1.31,8.29 L 1.25,8 L 1.31,7.71 L 1.47,7.47 L 1.71,7.31 L 2,7.25 L 13.19,7.25 L 9.47,3.53 L 9.3,3.28 L 9.25,3 L 9.3,2.72 L 9.47,2.47 L 9.72,2.3 L 10,2.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.Fit" Figures="M 7,4.25 L 7.28,4.3 L 7.53,4.47 L 7.7,4.72 L 7.75,5 L 7.7,5.28 L 7.53,5.53 L 5.81,7.25 L 10.19,7.25 L 8.47,5.53 L 8.3,5.28 L 8.25,5 L 8.3,4.72 L 8.47,4.47 L 8.72,4.3 L 9,4.25 L 9.28,4.3 L 9.53,4.47 L 12.53,7.47 L 12.53,7.47 L 12.69,7.71 L 12.69,7.71 L 12.7,7.72 L 12.75,8 L 12.75,8 L 12.75,8 L 12.7,8.28 L 12.69,8.29 L 12.69,8.29 L 12.53,8.53 L 12.53,8.53 L 9.53,11.53 L 9.28,11.7 L 9,11.75 L 8.72,11.7 L 8.47,11.53 L 8.3,11.28 L 8.25,11 L 8.3,10.72 L 8.47,10.47 L 10.19,8.75 L 5.81,8.75 L 7.53,10.47 L 7.7,10.72 L 7.75,11 L 7.7,11.28 L 7.53,11.53 L 7.28,11.7 L 7,11.75 L 6.72,11.7 L 6.47,11.53 L 3.47,8.53 L 3.47,8.53 L 3.31,8.29 L 3.31,8.29 L 3.3,8.28 L 3.25,8 L 3.25,8 L 3.25,8 L 3.25,8 L 3.3,7.72 L 3.31,7.71 L 3.31,7.71 L 3.47,7.47 L 3.47,7.47 L 6.47,4.47 L 6.72,4.3 L 7,4.25 Z M 15,1.25 L 15.29,1.31 L 15.53,1.47 L 15.69,1.71 L 15.75,2 L 15.75,14 L 15.69,14.29 L 15.53,14.53 L 15.29,14.69 L 15,14.75 L 14.71,14.69 L 14.47,14.53 L 14.31,14.29 L 14.25,14 L 14.25,2 L 14.31,1.71 L 14.47,1.47 L 14.71,1.31 L 15,1.25 Z M 1,1.25 L 1.29,1.31 L 1.53,1.47 L 1.69,1.71 L 1.75,2 L 1.75,14 L 1.69,14.29 L 1.53,14.53 L 1.29,14.69 L 1,14.75 L 0.71,14.69 L 0.47,14.53 L 0.31,14.29 L 0.25,14 L 0.25,2 L 0.31,1.71 L 0.47,1.47 L 0.71,1.31 L 1,1.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.Hidden" Figures="M 4.3,5.36 L 3.63,5.84 L 2.89,6.54 L 2.24,7.37 L 1.87,8 L 2.24,8.63 L 2.89,9.46 L 3.63,10.16 L 4.42,10.74 L 5.27,11.18 L 6.16,11.5 L 7.07,11.69 L 8,11.75 L 8.93,11.69 L 9.84,11.5 L 10.28,11.34 L 4.3,5.36 Z M 8,4.25 L 7.07,4.31 L 6.16,4.5 L 5.72,4.66 L 11.7,10.64 L 12.37,10.16 L 13.11,9.46 L 13.76,8.63 L 14.13,8 L 13.76,7.37 L 13.11,6.54 L 12.37,5.84 L 11.58,5.26 L 10.73,4.82 L 9.84,4.5 L 8.93,4.31 L 8,4.25 Z M 2,1.25 L 2.28,1.3 L 2.53,1.47 L 4.56,3.5 L 4.67,3.45 L 5.75,3.06 L 6.87,2.83 L 8,2.75 L 9.13,2.83 L 10.25,3.06 L 11.33,3.45 L 12.36,3.99 L 13.33,4.68 L 14.21,5.53 L 15,6.52 L 15.67,7.66 L 15.75,8 L 15.67,8.34 L 15,9.48 L 14.21,10.47 L 13.33,11.32 L 12.78,11.72 L 14.53,13.47 L 14.7,13.72 L 14.75,14 L 14.7,14.28 L 14.53,14.53 L 14.28,14.7 L 14,14.75 L 13.72,14.7 L 13.47,14.53 L 11.44,12.5 L 11.33,12.55 L 10.25,12.94 L 9.13,13.17 L 8,13.25 L 6.87,13.17 L 5.75,12.94 L 4.67,12.55 L 3.64,12.01 L 2.67,11.32 L 1.79,10.47 L 1,9.48 L 0.33,8.34 L 0.32,8.29 L 0.29,8.24 L 0.28,8.14 L 0.25,8.05 L 0.26,8 L 0.25,7.95 L 0.28,7.86 L 0.29,7.76 L 0.32,7.71 L 0.33,7.66 L 1,6.52 L 1.79,5.53 L 2.67,4.68 L 3.22,4.28 L 1.47,2.53 L 1.3,2.28 L 1.25,2 L 1.3,1.72 L 1.47,1.47 L 1.72,1.3 L 2,1.25 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ColumnMenu.Pin" Figures="M 5.7,2.2 L 5.7,6 L 5.55,6.44 L 4.46,7.8 L 7,7.8 L 9.54,7.8 L 8.45,6.44 L 8.3,6 L 8.3,2.2 L 5.7,2.2 Z M 4,0.8 L 5,0.8 L 9,0.8 L 10,0.8 L 10.27,0.86 L 10.49,1.01 L 10.64,1.23 L 10.7,1.5 L 10.64,1.77 L 10.49,1.99 L 10.27,2.14 L 10,2.2 L 9.7,2.2 L 9.7,5.75 L 11.55,8.06 L 11.7,8.42 L 11.63,8.8 L 11.37,9.09 L 11,9.2 L 7.7,9.2 L 7.7,12.5 L 7.64,12.77 L 7.49,12.99 L 7.27,13.14 L 7,13.2 L 6.73,13.14 L 6.51,12.99 L 6.36,12.77 L 6.3,12.5 L 6.3,9.2 L 3,9.2 L 2.63,9.09 L 2.37,8.8 L 2.3,8.42 L 2.45,8.06 L 4.3,5.75 L 4.3,2.2 L 4,2.2 L 3.73,2.14 L 3.51,1.99 L 3.36,1.77 L 3.3,1.5 L 3.36,1.23 L 3.51,1.01 L 3.73,0.86 L 4,0.8 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.ContextMenu.Submenu" Figures="M 2 2 L 6 6 L 2 10" />
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Footer.Margin">0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Day.NativeItem.Margin">6,1,6,1</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Popup.ShadowMargin">20,16,20,28</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Popup.ShadowBlur">24</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.Calendar.Popup.ShadowDepth">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Grid.Calendar.Popup.Shadow">0.18</x:Double>
+    <x:Double x:Key="Phiale.Design.Angle.Grid.Calendar.Popup.Shadow">315</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Calendar.Popup.Padding">12</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.CommandButton.Padding">14,8</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ColumnHeader.Border">0,0,1,2</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Grid.CellEditor.Height">20</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.CellEditor.Border">1.25</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.CellEditor.Padding">10,0</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Grid.CheckBox.Editor">20</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.CheckBox.Mark">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.CheckBox.Mark.Stroke">2</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.Filter.Host">0,0,1,2</Thickness>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.Filter" Figures="M0,1 L12,1 L7.2,6.2 L7.2,10.6 L4.8,9.2 L4.8,6.2 Z" />
+    <x:Double x:Key="Phiale.Design.Size.Grid.Filter.Glyph">12</x:Double>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.CheckBox.Mark" Figures="M2,6 L5,9 L10,3" />
+    <x:Double x:Key="Phiale.Design.Size.ToolCard.Header.Height">34</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ToolCard.ActionButton">28</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ToolCard.ToggleButton">22</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.ToolCard.Title.FontSize">13</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.ToolCard.Toggle.FontSize">11</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.ToolCard.DragGrip.FontSize">12</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.ToolCard.Header.Padding">8,0,8,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.ToolCard.ActionButton.Padding">6,2</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.ToolCard.ActionButton.Margin">8,0,6,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.ToolCard.ToggleButton.Margin">0,0,8,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.ToolCard.DragGrip.Margin">0,0,8,0</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.ToolCard.MinWidth">200</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ToolCard.Splitter.Width">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ChevronButton">28</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ChevronIcon">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ChevronStroke">1.5</x:Double>
+    <CornerRadius x:Key="Phiale.Design.Radius.Panel.Surface">5</CornerRadius>
+    <CornerRadius x:Key="Phiale.Design.Radius.Panel.Header">5,5,0,0</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Panel.Gap">4</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Panel.SplitterIndicator">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.ComboBox.DisclosureWidth">24</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.ComboBox.Content.Margin">0,0,6,0</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.DisclosureGlyph">14</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.ComboBox.Item.Padding">10,7</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.DockedGap">0</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.SplitterHitWidth">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.DrawerInset">6</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.TabGap">4</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.HeaderGap">0</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Workspace.Gap">6</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Workspace.Content.Padding">8</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.CheckBox">16</x:Double>
+    <CornerRadius x:Key="Phiale.Design.Radius.CheckBox">3</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Field.Height.Compact">28</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Height.Normal">32</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Height.Comfortable">44</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Field.FontSize.Compact">13</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Field.FontSize.Normal">14</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Field.FontSize.Comfortable">14</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.LabelGap.Compact">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.LabelGap.Normal">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.LabelGap.Comfortable">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.IconTarget.Compact">24</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.IconTarget.Normal">24</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.IconTarget.Comfortable">32</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Padding.Start.Compact">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Padding.Start.Normal">10</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Padding.Start.Comfortable">10</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Padding.End">3</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.MessageRow.Height">14</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.MessageGap">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Floating.MessageGap">6</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Field.Floating.TextInset">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Field.LineHeight.Compact">18</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Field.LineHeight.Normal">20</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Field.LineHeight.Comfortable">20</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Caption.FontSize">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Touch.Field.MinHeight">44</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Touch.Field.LabelGap">6</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Touch.Field.Padding.End">1</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Touch.Target.Min">40</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Touch.Target.Gap">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.BodySmall.LineHeight">16</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Caption.LineHeight">14</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Field.FocusGutter">1</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Input.TextArea.ScrollBar">14</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Icon">16</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Icon.Stroke">1.4</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Numeric.SignStroke">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.FocusStroke">1</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Label.LeftGap">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Clear.Gap">6</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Internal.LabelInset">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Dashed.Radius">4.5</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Popup.MaxHeight">320</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.LabelColumnWidth">128</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Cylinder.FadeHeight">88</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Cylinder.RowHeight">44</x:Double>
+    <x:Double x:Key="Phiale.Design.Text.Cylinder.FontSize">18</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Cylinder.Unselected">0.72</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Cylinder.Selected">0.72</x:Double>
+    <x:Double x:Key="Phiale.Design.Ratio.Cylinder.Fade.TopOpaque">0.16</x:Double>
+    <x:Double x:Key="Phiale.Design.Ratio.Cylinder.Fade.TopClear">0.7</x:Double>
+    <x:Double x:Key="Phiale.Design.Ratio.Cylinder.Fade.BottomClear">0.3</x:Double>
+    <x:Double x:Key="Phiale.Design.Ratio.Cylinder.Fade.BottomOpaque">0.84</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Required.Margin">3,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Prefix.Margin">0,0,8,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Suffix.Margin">8,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Lock.Margin">6,0,6,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Dashed.Inset">.5</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Message.Margin">0,2,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.MessageIcon.Margin">0,0,4,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Popup.Status.Margin">6,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Group.Margin">0,0,6,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Currency.Padding">4,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Popup.Padding">2</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Option.Padding">8,4</Thickness>
+    <Thickness x:Key="Phiale.Design.Thickness.Cylinder.Selection.Margin">2,0</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Input.Chrome">4</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Input.Stepper.TouchWidth">44</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Stepper.PillHeight">34</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Stepper.FeedbackHeight">30</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Stepper.FeedbackInset">2,0,2,0</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Input.Stepper.Pair">17</CornerRadius>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Stepper.PairMargin">0,0,5,0</Thickness>
+    <x:Double x:Key="Phiale.Design.Size.Input.Stepper.DividerHeight">16</x:Double>
+    <CornerRadius x:Key="Phiale.Design.Radius.Input.Stepper.Button">8</CornerRadius>
+    <Thickness x:Key="Phiale.Design.Thickness.Input.Stepper.ButtonInset">0,6,0,6</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Input.Option">3</CornerRadius>
+    <CornerRadius x:Key="Phiale.Design.Radius.Cylinder.Selection">6</CornerRadius>
+    <FontWeight x:Key="Phiale.Design.Text.Cylinder.FontWeight">SemiBold</FontWeight>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Plus" Figures="M3,8 H13 M8,3 V13" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Minus" Figures="M3,8 H13" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.ChevronDown" Figures="M4,6 L8,10 L12,6" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.ChevronUp" Figures="M4,10 L8,6 L12,10" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Paperclip" Figures="M10,4 L5,9 C2,12 6,15 8.5,12.5 L14,7 C18,3 13,-1 10,2 L4.5,7.5 C3,9 5,11 6.5,9.5 L11.5,4.5" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Clear" Figures="M4,4 L12,12 M12,4 L4,12" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Image" Figures="M2,3 L14,3 L14,13 L2,13 Z M2,11 L5.5,7.5 L8,10 L10,8 L14,12 M10.5,6 L11.5,6" />
+    <x:Double x:Key="Phiale.Design.Size.Input.Rating.Glyph">18</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Rating.Target.Classic">24</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Rating.Target.Touch">44</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Rating.Focus">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Input.Rating.Radius">4</x:Double>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Star" Figures="M8,1 L10.2,5.55 L15.2,6.3 L11.6,9.85 L12.45,14.85 L8,12.5 L3.55,14.85 L4.4,9.85 L0.8,6.3 L5.8,5.55 Z" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Clock" Figures="M8,2 A6,6 0 1 1 8,14 A6,6 0 1 1 8,2 M8,4.5 V8 L10.5,9.5" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Calendar" Figures="M3,4.5 H13 V13 H3 Z M3,7 H13 M5.5,3 V5.5 M10.5,3 V5.5" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Eye" Figures="M1,8 Q4,3.5 8,3.5 Q12,3.5 15,8 Q12,12.5 8,12.5 Q4,12.5 1,8 Z M10,8 A2,2 0 1 1 6,8 A2,2 0 1 1 10,8" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.EyeOff" Figures="M1,8 Q4,3.5 8,3.5 Q12,3.5 15,8 Q12,12.5 8,12.5 Q4,12.5 1,8 Z M10,8 A2,2 0 1 1 6,8 A2,2 0 1 1 10,8 M2,2 L14,14" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Lock" Figures="M4,7 H12 V13 H4 Z M6,7 V5 A2,2 0 0 1 10,5 V7" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Check" Figures="M1,4 L3.5,6.5 L8,2" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Mixed" Figures="M1,4 H9" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Input.Search" Figures="M10,7 A3.5,3.5 0 1 1 3,7 A3.5,3.5 0 1 1 10,7 M9,9.5 L13,13" />
+    <Thickness x:Key="Phiale.Design.Thickness.Input.List.ContentInset">1</Thickness>
+    <FontWeight x:Key="Phiale.Design.Text.Field.Label.FontWeight">SemiBold</FontWeight>
+    <FontWeight x:Key="Phiale.Design.Text.Field.Message.Emphasis.FontWeight">SemiBold</FontWeight>
+    <FontWeight x:Key="Phiale.Design.Text.Field.Message.Normal.FontWeight">Normal</FontWeight>
+    <x:Double x:Key="Phiale.Design.Size.ScrollBar.Thickness">14</x:Double>
+    <PathGeometry x:Key="Phiale.Design.Geometry.CheckBox.Mark" Figures="M 2,6 L 5,9 L 10,3" />
+    <x:Double x:Key="Phiale.Design.Size.CheckBox.Mark">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.CheckBox.Mark.Stroke">2</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Radio.Outer">16</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Radio.Inner">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.ChangeGlyph">12</x:Double>
+    <x:Double x:Key="Phiale.Design.Size.Grid.ChangeGlyph.Stroke">1.3</x:Double>
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.Change.Edit" Figures="M 1 8 L 8 1 L 11 4 L 4 11 L 1 11 Z M 6 3 L 9 6" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.Change.Navigate" Figures="M 1 6 H 11 M 7 2 L 11 6 L 7 10" />
+    <PathGeometry x:Key="Phiale.Design.Geometry.Grid.Change.Undo" Figures="M 5 2 L 1 5 L 5 8 M 1 5 H 7 C 12 5 12 11 7 11" />
+    <x:Double x:Key="Phiale.Design.Text.Grid.Status.LineHeight">18.62</x:Double>
+    <Thickness x:Key="Phiale.Design.Thickness.Grid.ChangeCard.Padding">8,4</Thickness>
+    <CornerRadius x:Key="Phiale.Design.Radius.Grid.ChangeCard">8</CornerRadius>
+    <x:Double x:Key="Phiale.Design.Size.Grid.ChangeCard.ChevronSlot">18</x:Double>
+    <x:Double x:Key="Phiale.Design.Internal.Size.Control.MinHeight">32</x:Double>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.Button.Padding">12,6</Thickness>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.TextInput.Padding">10,6</Thickness>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.Card.Padding">18</Thickness>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.Badge.Padding">8,3</Thickness>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.ScrollBar.Thumb.Padding">2</Thickness>
+    <x:Double x:Key="Phiale.Design.Internal.Size.ScrollBar.Thumb.Minimum">8</x:Double>
+    <x:Double x:Key="Phiale.Design.Internal.Opacity.Pressed">0.94</x:Double>
+    <x:Double x:Key="Phiale.Design.Internal.Size.CheckBox.Glyph">16</x:Double>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.CheckBox.Content.Margin">8,0,0,0</Thickness>
+    <Thickness x:Key="Phiale.Design.Internal.Thickness.Calendar.Cell.Margin">2</Thickness>
+</ResourceDictionary>

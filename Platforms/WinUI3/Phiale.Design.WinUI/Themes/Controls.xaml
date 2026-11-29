@@ -1,0 +1,1714 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:design="using:Phiale.Design.WinUI" xmlns:primitives="using:Microsoft.UI.Xaml.Controls.Primitives">
+  <!-- Explicit styles. Platform templates remain responsible for native editing and selection. -->
+  <Style x:Key="Phiale.Design.Style.Text.Body" TargetType="TextBlock">
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="FontWeight" Value="{ThemeResource Phiale.Design.Text.Body.FontWeight}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Text.Secondary" TargetType="TextBlock">
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Secondary}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Text.Muted" TargetType="TextBlock">
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Muted}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Text.Caption" TargetType="TextBlock">
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Secondary}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Surface.Panel" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Surface.Card" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Card.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Neutral" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Neutral.Text" TargetType="TextBlock">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Accent" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Accent}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Accent.Text" TargetType="TextBlock">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Danger" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Danger.Fill}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Danger.Border}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Danger.Text" TargetType="TextBlock">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Danger.Text}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Warning" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Warning.Border}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Badge.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Badge.Warning.Text" TargetType="TextBlock">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Button.Secondary" TargetType="Button">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="FontWeight" Value="{ThemeResource Phiale.Design.Text.Button.FontWeight}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="UseSystemFocusVisuals" Value="True" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Opacity" Value="{ThemeResource Phiale.Design.Internal.Opacity.Pressed}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Button.Primary" TargetType="Button">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Fill}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Fill}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Text}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="FontWeight" Value="{ThemeResource Phiale.Design.Text.Button.FontWeight}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="UseSystemFocusVisuals" Value="True" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Accent.Strong}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Opacity" Value="{ThemeResource Phiale.Design.Internal.Opacity.Pressed}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Button.Danger" TargetType="Button">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Danger.Fill}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Danger.Border}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Danger.Text}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="FontWeight" Value="{ThemeResource Phiale.Design.Text.Button.FontWeight}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="UseSystemFocusVisuals" Value="True" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Danger.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Opacity" Value="{ThemeResource Phiale.Design.Internal.Opacity.Pressed}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Button.Tertiary" TargetType="Button">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="FontWeight" Value="{ThemeResource Phiale.Design.Text.Button.FontWeight}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="UseSystemFocusVisuals" Value="True" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Opacity" Value="{ThemeResource Phiale.Design.Internal.Opacity.Pressed}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToggleButton" TargetType="ToggleButton">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Button.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="UseSystemFocusVisuals" Value="True" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ToggleButton">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Opacity" Value="{ThemeResource Phiale.Design.Internal.Opacity.Pressed}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Checked">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CheckedPointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CheckedPressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CheckedDisabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.TextBox" TargetType="TextBox">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.TextInput.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="TextBox">
+          <Grid>
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="InputSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                    <Setter Target="ContentElement.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="FocusStates">
+                <VisualState x:Name="Unfocused" />
+                <VisualState x:Name="Focused">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="ValidationStates">
+                <VisualState x:Name="ValidationValid" />
+                <VisualState x:Name="ValidationInvalid">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Status.Error.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Border x:Name="InputSurface" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}">
+              <Grid>
+                <ScrollViewer x:Name="ContentElement" Margin="{TemplateBinding Padding}" IsTabStop="False" HorizontalScrollMode="Auto" VerticalScrollMode="Auto" HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Hidden" Foreground="{TemplateBinding Foreground}" />
+                <TextBlock x:Name="PlaceholderTextContentPresenter" Text="{TemplateBinding PlaceholderText}" Foreground="{ThemeResource Phiale.Design.Brush.Text.Muted}" Margin="{TemplateBinding Padding}" IsHitTestVisible="False" />
+              </Grid>
+            </Border>
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Internal.ComboBoxItem" TargetType="ComboBoxItem">
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Thickness.ComboBox.Item.Padding}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ComboBoxItem">
+          <ContentPresenter x:Name="ItemSurface" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" Padding="{TemplateBinding Padding}" Foreground="{TemplateBinding Foreground}" CornerRadius="{TemplateBinding CornerRadius}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="ItemSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed" />
+                <VisualState x:Name="Disabled" />
+              </VisualStateGroup>
+              <VisualStateGroup>
+                <VisualState>
+                  <VisualState.StateTriggers>
+                    <StateTrigger IsActive="{Binding IsSelected,RelativeSource={RelativeSource TemplatedParent}}" />
+                  </VisualState.StateTriggers>
+                  <VisualState.Setters>
+                    <Setter Target="ItemSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+                    <Setter Target="ItemSurface.Foreground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Grid.ChoiceItem" TargetType="ComboBoxItem" BasedOn="{StaticResource Phiale.Design.Internal.ComboBoxItem}">
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Thickness.Grid.ChoiceItem.Padding}" />
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Grid.ChoiceItem.Margin}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Grid.ChoiceItem}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ComboBox" TargetType="ComboBox">
+    <Setter Property="ItemContainerStyle" Value="{StaticResource Phiale.Design.Internal.ComboBoxItem}" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.TextInput.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Internal.Size.Control.MinHeight}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ComboBox">
+          <Grid>
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="ComboSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed" />
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="ComboSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="ComboSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                    <Setter Target="ContentPresenter.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chevron.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="FocusStates">
+                <VisualState x:Name="Unfocused" />
+                <VisualState x:Name="Focused">
+                  <VisualState.Setters>
+                    <Setter Target="ComboSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="FocusedPressed" />
+                <VisualState x:Name="FocusedDropDown" />
+              </VisualStateGroup>
+              <VisualStateGroup>
+                <VisualState>
+                  <VisualState.StateTriggers>
+                    <StateTrigger IsActive="{Binding IsDropDownOpen,RelativeSource={RelativeSource TemplatedParent}}" />
+                  </VisualState.StateTriggers>
+                  <VisualState.Setters>
+                    <Setter Target="ChevronTurn.Angle" Value="180" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="ValidationStates">
+                <VisualState x:Name="ValidationValid" />
+                <VisualState x:Name="ValidationInvalid">
+                  <VisualState.Setters>
+                    <Setter Target="ComboSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Status.Error.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Border x:Name="ComboSurface" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}">
+              <Grid ColumnDefinitions="*,Auto">
+                <ContentPresenter x:Name="ContentPresenter" Content="{TemplateBinding SelectionBoxItem}" ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}" Margin="{TemplateBinding Padding}" VerticalAlignment="Center" Foreground="{TemplateBinding Foreground}" />
+                <ContentControl x:Name="Chevron" Grid.Column="1" Width="{ThemeResource Phiale.Design.Size.ComboBox.DisclosureWidth}" Style="{ThemeResource Phiale.Design.Style.ChevronGlyph}" Foreground="{TemplateBinding Foreground}" VerticalAlignment="Center" RenderTransformOrigin="0.5,0.5">
+                  <ContentControl.RenderTransform>
+                    <RotateTransform x:Name="ChevronTurn" />
+                  </ContentControl.RenderTransform>
+                </ContentControl>
+              </Grid>
+            </Border>
+            <Popup x:Name="Popup" IsOpen="{TemplateBinding IsDropDownOpen}" IsLightDismissEnabled="True">
+              <Border x:Name="PopupBorder" Padding="{Binding Path=(design:ComboPopup.Padding), RelativeSource={RelativeSource TemplatedParent}}" Background="{ThemeResource Phiale.Design.Brush.Surface.Base}" BorderBrush="{ThemeResource Phiale.Design.Brush.Border.Default}" BorderThickness="{ThemeResource Phiale.Design.Thickness.Border.Default}" CornerRadius="{ThemeResource Phiale.Design.Radius.Medium}" MinWidth="{Binding ActualWidth,RelativeSource={RelativeSource TemplatedParent}}">
+                <ScrollViewer MaxHeight="{TemplateBinding MaxDropDownHeight}" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+                  <ItemsPresenter x:Name="ItemsPresenter" />
+                </ScrollViewer>
+              </Border>
+            </Popup>
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ScrollBar" TargetType="ScrollBar">
+    <Setter Property="design:ScrollBarChrome.Enabled" Value="True" />
+    <Setter Property="design:ScrollBarChrome.MinimumThumbLength" Value="{ThemeResource Phiale.Design.Internal.Size.ScrollBar.Thumb.Minimum}" />
+    <Setter Property="IsTabStop" Value="False" />
+    <Setter Property="AllowFocusOnInteraction" Value="False" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.ScrollBar.Thumb.Padding}" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Scroll.Track}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Scroll.Thumb}" />
+    <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ScrollBar">
+      <Border Background="{TemplateBinding Background}" CornerRadius="{ThemeResource Phiale.Design.Radius.Medium}">
+        <Canvas x:Name="PART_DesignTrack" Background="Transparent" MinWidth="{ThemeResource Phiale.Design.Size.ScrollBar.Thickness}" MinHeight="{ThemeResource Phiale.Design.Size.ScrollBar.Thickness}">
+          <Thumb x:Name="PART_DesignThumb" IsTabStop="False" AllowFocusOnInteraction="False" Background="{TemplateBinding Foreground}">
+            <Thumb.Template><ControlTemplate TargetType="Thumb">
+              <Border x:Name="ThumbChrome" Background="{TemplateBinding Background}" CornerRadius="{ThemeResource Phiale.Design.Radius.Medium}">
+                <VisualStateManager.VisualStateGroups><VisualStateGroup x:Name="CommonStates">
+                  <VisualState x:Name="Normal" />
+                  <VisualState x:Name="PointerOver"><VisualState.Setters><Setter Target="ThumbChrome.Background" Value="{ThemeResource Phiale.Design.Brush.Scroll.Thumb.Hover}"/></VisualState.Setters></VisualState>
+                  <VisualState x:Name="Pressed"><VisualState.Setters><Setter Target="ThumbChrome.Background" Value="{ThemeResource Phiale.Design.Brush.Scroll.Thumb.Hover}"/></VisualState.Setters></VisualState>
+                </VisualStateGroup></VisualStateManager.VisualStateGroups>
+              </Border>
+            </ControlTemplate></Thumb.Template>
+          </Thumb>
+        </Canvas>
+      </Border>
+    </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Button.DangerOnHover" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Danger.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Danger.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Danger.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Danger.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Danger.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Danger.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.Surface" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.ToolCard.Surface}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.Header" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Header}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.ToolCard.Header}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Thickness.ToolCard.Header.Padding}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Size.ToolCard.Header.Height}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.HeaderLayout" TargetType="Grid">
+    <Setter Property="VerticalAlignment" Value="Center" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.Title" TargetType="TextBlock" BasedOn="{StaticResource Phiale.Design.Style.Text.Body}">
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.ToolCard.Title.FontSize}" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.DragGrip" TargetType="TextBlock" BasedOn="{StaticResource Phiale.Design.Style.Text.Body}">
+    <Setter Property="Text" Value="⋮⋮" />
+    <Setter Property="FontWeight" Value="Bold" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.ToolCard.DragGrip.FontSize}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Muted}" />
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.ToolCard.DragGrip.Margin}" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.ActionButton" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.Button.Secondary}">
+    <Setter Property="MinWidth" Value="{ThemeResource Phiale.Design.Size.ToolCard.ActionButton}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.ToolCard.ActionButton}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Thickness.ToolCard.ActionButton.Padding}" />
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.ToolCard.ActionButton.Margin}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.CloseButton" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.ToolCard.ActionButton}">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.ToolCard.Close.Fill}" />
+    <Setter Property="Content" Value="×" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.ToolCard.Title.FontSize}" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.ToggleButton" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.ToolCard.ActionButton}">
+    <Setter Property="Width" Value="{ThemeResource Phiale.Design.Size.ToolCard.ToggleButton}" />
+    <Setter Property="MinWidth" Value="{ThemeResource Phiale.Design.Size.ToolCard.ToggleButton}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.ToolCard.ToggleButton}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.ToolCard.ToggleButton}" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.ToolCard.ToggleButton.Margin}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Panel.Surface" TargetType="Border" BasedOn="{StaticResource Phiale.Design.Style.Surface.Card}">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Workspace}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Panel.Surface}" />
+    <Setter Property="Padding" Value="0" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Panel.Header" TargetType="Border" BasedOn="{StaticResource Phiale.Design.Style.ToolCard.Header}">
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Panel.Header}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+    <Setter Property="BorderThickness" Value="0,0,0,1" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.SegmentedChoice" TargetType="ToggleButton" BasedOn="{StaticResource Phiale.Design.Style.ToggleButton}">
+    <Setter Property="Margin" Value="0" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ToggleButton">
+          <ContentPresenter x:Name="Chrome" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}" Padding="{TemplateBinding Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" Foreground="{TemplateBinding Foreground}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Opacity" Value="{ThemeResource Phiale.Design.Internal.Opacity.Pressed}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Checked">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CheckedPointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CheckedPressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="CheckedDisabled">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Action.Primary.Text}" />
+                    <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Chrome.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </ContentPresenter>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Notification.Success" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Success.Fill}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Success.Border}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Card.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Notification.Warning" TargetType="Border">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Notification.Warning.Fill}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Notification.Warning.Border}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.Card.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.Section" TargetType="StackPanel">
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Form.Section.Margin}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.SectionTitle" TargetType="TextBlock" BasedOn="{StaticResource Phiale.Design.Style.Text.Body}">
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Form.Heading.Margin}" />
+    <Setter Property="TextWrapping" Value="Wrap" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.Label" TargetType="TextBlock" BasedOn="{StaticResource Phiale.Design.Style.Text.Body}">
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Form.Label.Margin}" />
+    <Setter Property="TextWrapping" Value="Wrap" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.Help" TargetType="TextBlock" BasedOn="{StaticResource Phiale.Design.Style.Text.Secondary}">
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Form.Help.Margin}" />
+    <Setter Property="TextWrapping" Value="Wrap" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.ComboBox" TargetType="ComboBox" BasedOn="{StaticResource Phiale.Design.Style.ComboBox}">
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Size.Form.FieldHeight}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.PasswordBox" TargetType="PasswordBox">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.TextInput.Padding}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="PasswordBox">
+          <Grid>
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="InputSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                    <Setter Target="ContentElement.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="FocusStates">
+                <VisualState x:Name="Unfocused" />
+                <VisualState x:Name="Focused">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="ValidationStates">
+                <VisualState x:Name="ValidationValid" />
+                <VisualState x:Name="ValidationInvalid">
+                  <VisualState.Setters>
+                    <Setter Target="InputSurface.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Status.Error.Fill}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Border x:Name="InputSurface" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{TemplateBinding CornerRadius}">
+              <Grid>
+                <ScrollViewer x:Name="ContentElement" Margin="{TemplateBinding Padding}" IsTabStop="False" HorizontalScrollMode="Auto" VerticalScrollMode="Auto" HorizontalScrollBarVisibility="Hidden" VerticalScrollBarVisibility="Hidden" Foreground="{TemplateBinding Foreground}" />
+                <TextBlock x:Name="PlaceholderTextContentPresenter" Text="{TemplateBinding PlaceholderText}" Foreground="{ThemeResource Phiale.Design.Brush.Text.Muted}" Margin="{TemplateBinding Padding}" IsHitTestVisible="False" />
+              </Grid>
+            </Border>
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.PasswordBox" TargetType="PasswordBox">
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Size.Form.FieldHeight}" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Internal.Thickness.TextInput.Padding}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.Choice" TargetType="ToggleButton" BasedOn="{StaticResource Phiale.Design.Style.SegmentedChoice}">
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.Actions" TargetType="Border">
+    <Setter Property="Padding" Value="{ThemeResource Phiale.Design.Thickness.Form.Actions.Padding}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Form.Actions.Border}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Form.ValidationSummary" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Danger.Fill}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Danger.Text}" />
+    <Setter Property="HorizontalContentAlignment" Value="Left" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ToolCard.Splitter" TargetType="Thumb">
+    <Setter Property="IsTabStop" Value="True" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Muted}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Thumb" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+          <Grid Background="Transparent">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Indicator.Background" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Indicator.Background" Value="{ThemeResource Phiale.Design.Brush.Accent.Strong}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Border x:Name="Indicator" Width="{ThemeResource Phiale.Design.Size.Panel.SplitterIndicator}" Background="{TemplateBinding BorderBrush}" HorizontalAlignment="Center" />
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+              <Ellipse Width="2" Height="2" Margin="0,2" Fill="{TemplateBinding Foreground}" />
+              <Ellipse Width="2" Height="2" Margin="0,2" Fill="{TemplateBinding Foreground}" />
+              <Ellipse Width="2" Height="2" Margin="0,2" Fill="{TemplateBinding Foreground}" />
+            </StackPanel>
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ChevronGlyph" TargetType="ContentControl">
+    <Setter Property="Width" Value="{ThemeResource Phiale.Design.Size.ChevronIcon}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.ChevronIcon}" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+          <Path Data="M 1,3 L 6,8 L 11,3" Stretch="Uniform" Stroke="{TemplateBinding Foreground}" StrokeThickness="{ThemeResource Phiale.Design.Size.ChevronStroke}" StrokeStartLineCap="Round" StrokeEndLineCap="Round" HorizontalAlignment="Center" VerticalAlignment="Center" Width="{ThemeResource Phiale.Design.Size.ChevronIcon}" Height="{ThemeResource Phiale.Design.Size.ChevronIcon}" />
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.DirectionalChevron" TargetType="design:DirectionalChevron">
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="design:DirectionalChevron">
+          <Grid>
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="DirectionStates">
+                <VisualState x:Name="Right" />
+                <VisualState x:Name="Down"><VisualState.Setters><Setter Target="Turn.Angle" Value="90" /></VisualState.Setters></VisualState>
+                <VisualState x:Name="Left"><VisualState.Setters><Setter Target="Turn.Angle" Value="180" /></VisualState.Setters></VisualState>
+                <VisualState x:Name="Up"><VisualState.Setters><Setter Target="Turn.Angle" Value="270" /></VisualState.Setters></VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Viewbox Width="{ThemeResource Phiale.Design.Size.ChevronIcon}" Height="{ThemeResource Phiale.Design.Size.ChevronIcon}">
+              <Canvas Width="12" Height="12">
+                <Canvas.RenderTransform><RotateTransform x:Name="Turn" CenterX="6" CenterY="6" /></Canvas.RenderTransform>
+                <Path x:Name="Chevron" Data="M 4,2 L 8,6 4,10" Stroke="{TemplateBinding Foreground}"
+                      StrokeThickness="{ThemeResource Phiale.Design.Size.ChevronStroke}"
+                      StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+              </Canvas>
+            </Viewbox>
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ChevronButton" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Width" Value="{ThemeResource Phiale.Design.Size.ChevronButton}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.ChevronButton}" />
+    <Setter Property="MinWidth" Value="0" />
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="ContentTemplate">
+      <Setter.Value>
+        <DataTemplate>
+          <design:DirectionalChevron Direction="{Binding}" Style="{StaticResource Phiale.Design.Style.DirectionalChevron}" />
+        </DataTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.OptionsGlyph" TargetType="ContentControl">
+    <Setter Property="Width" Value="{ThemeResource Phiale.Design.Size.ChevronIcon}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.ChevronIcon}" />
+    <Setter xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <Grid Width="{ThemeResource Phiale.Design.Size.ChevronIcon}" ColumnDefinitions="*,*,*" VerticalAlignment="Center">
+            <Ellipse Width="2" Height="2" Fill="{TemplateBinding Foreground}" />
+            <Ellipse Grid.Column="1" Width="2" Height="2" Fill="{TemplateBinding Foreground}" />
+            <Ellipse Grid.Column="2" Width="2" Height="2" Fill="{TemplateBinding Foreground}" />
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Panel.Splitter" TargetType="Thumb" BasedOn="{StaticResource Phiale.Design.Style.ToolCard.Splitter}">
+  </Style>
+  <Style x:Key="Phiale.Design.Style.SegmentedChoice.First" TargetType="ToggleButton" BasedOn="{StaticResource Phiale.Design.Style.SegmentedChoice}">
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Segmented.First}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.SegmentedChoice.Middle" TargetType="ToggleButton" BasedOn="{StaticResource Phiale.Design.Style.SegmentedChoice}">
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Segmented.Middle}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.SegmentedChoice.Last" TargetType="ToggleButton" BasedOn="{StaticResource Phiale.Design.Style.SegmentedChoice}">
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Segmented.Last}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.CheckBox" TargetType="CheckBox">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Strong}" />
+    <Setter Property="UseSystemFocusVisuals" Value="True" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="CheckBox">
+          <Grid Background="Transparent" ColumnDefinitions="Auto,*">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup>
+                <VisualState>
+                  <VisualState.StateTriggers>
+                    <StateTrigger IsActive="{Binding IsChecked,RelativeSource={RelativeSource TemplatedParent}}" />
+                  </VisualState.StateTriggers>
+                  <VisualState.Setters>
+                    <Setter Target="Box.Background" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+                    <Setter Target="Box.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                    <Setter Target="Check.Visibility" Value="Visible" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Box.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed" />
+                <VisualState x:Name="Disabled">
+                  <VisualState.Setters>
+                    <Setter Target="Box.Background" Value="{ThemeResource Phiale.Design.Brush.Disabled.Fill}" />
+                    <Setter Target="Box.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Disabled.Border}" />
+                    <Setter Target="Label.Foreground" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                    <Setter Target="Check.Stroke" Value="{ThemeResource Phiale.Design.Brush.Disabled.Text}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Border x:Name="Box" Width="{ThemeResource Phiale.Design.Size.CheckBox}" Height="{ThemeResource Phiale.Design.Size.CheckBox}" CornerRadius="{ThemeResource Phiale.Design.Radius.CheckBox}" BorderThickness="{ThemeResource Phiale.Design.Thickness.Border.Default}" Background="{ThemeResource Phiale.Design.Brush.Surface.Base}" BorderBrush="{ThemeResource Phiale.Design.Brush.Border.Strong}" VerticalAlignment="Center">
+              <Path x:Name="Check" Data="M 1,5 L 4,8 L 10,1" Width="11" Height="9" Stretch="Uniform" Stroke="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" StrokeThickness="{ThemeResource Phiale.Design.Size.ChevronStroke}" StrokeStartLineCap="Round" StrokeEndLineCap="Round" VerticalAlignment="Center" HorizontalAlignment="Center" Visibility="Collapsed" />
+            </Border>
+            <ContentPresenter x:Name="Label" Grid.Column="1" Margin="{ThemeResource Phiale.Design.Thickness.Workspace.Content.Padding}" Content="{TemplateBinding Content}" ContentTemplate="{TemplateBinding ContentTemplate}" Foreground="{TemplateBinding Foreground}" VerticalAlignment="Center" />
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.ScrollViewer" TargetType="ScrollViewer">
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="HorizontalScrollBarVisibility" Value="Disabled" />
+    <Setter Property="VerticalScrollBarVisibility" Value="Auto" />
+  </Style>
+
+  <Style x:Key="Phiale.Design.Style.Input.Stepper.Button" TargetType="RepeatButton">
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="MinWidth" Value="0" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="BorderThickness" Value="1" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Template">
+      <Setter.Value>
+      <ControlTemplate TargetType="RepeatButton">
+        <Grid Background="Transparent">
+          <VisualStateManager.VisualStateGroups>
+            <VisualStateGroup x:Name="CommonStates">
+              <VisualState x:Name="Normal" />
+              <VisualState x:Name="PointerOver"><VisualState.Setters>
+                <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Stepper.Hover}" />
+                <Setter Target="Glyph.Stroke" Value="{ThemeResource Phiale.Design.Brush.Text.Stepper.Active}" />
+              </VisualState.Setters></VisualState>
+              <VisualState x:Name="Pressed"><VisualState.Setters>
+                <Setter Target="Chrome.Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Stepper.Pressed}" />
+                <Setter Target="Glyph.Stroke" Value="{ThemeResource Phiale.Design.Brush.Text.Stepper.Active}" />
+              </VisualState.Setters></VisualState>
+              <VisualState x:Name="Disabled"><VisualState.Setters>
+                <Setter Target="Glyph.Stroke" Value="{ThemeResource Phiale.Design.Brush.Text.TouchAction.Disabled}" />
+              </VisualState.Setters></VisualState>
+            </VisualStateGroup>
+            <VisualStateGroup x:Name="FocusStates">
+              <VisualState x:Name="Unfocused" />
+              <VisualState x:Name="PointerFocused" />
+              <VisualState x:Name="Focused"><VisualState.Setters><Setter Target="Chrome.BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Accent}" /></VisualState.Setters></VisualState>
+            </VisualStateGroup>
+          </VisualStateManager.VisualStateGroups>
+          <Border x:Name="Chrome" Height="{ThemeResource Phiale.Design.Size.Input.Stepper.FeedbackHeight}" VerticalAlignment="Center" Margin="{ThemeResource Phiale.Design.Thickness.Input.Stepper.FeedbackInset}" CornerRadius="{ThemeResource Phiale.Design.Radius.Input.Stepper.Pair}" Background="{TemplateBinding Background}"
+                  BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}">
+            <Path x:Name="Glyph" design:InputGlyph.Key="{Binding Tag, RelativeSource={RelativeSource TemplatedParent}}" Width="{ThemeResource Phiale.Design.Size.Input.Icon}" Height="{ThemeResource Phiale.Design.Size.Input.Icon}" Stroke="{ThemeResource Phiale.Design.Brush.Text.Primary}" StrokeThickness="{ThemeResource Phiale.Design.Size.Input.Icon.Stroke}" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" />
+          </Border>
+        </Grid>
+      </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Input.PickerFlyout" TargetType="FlyoutPresenter">
+    <Setter Property="MaxWidth" Value="1600" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="CornerRadius" Value="0" />
+    <Setter Property="MinWidth" Value="0" />
+    <Setter Property="MinHeight" Value="0" />
+  </Style>
+
+  <design:CalendarWeekdayConverter x:Key="Phiale.Design.Grid.Calendar.WeekdayConverter" />
+  <Style x:Key="Phiale.Design.Style.Grid.CalendarWeekday" TargetType="TextBlock">
+    <Setter Property="HorizontalAlignment" Value="Center" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Grid.Calendar.Day.FontSize}" />
+    <Setter Property="FontWeight" Value="{ThemeResource Phiale.Design.Text.Button.FontWeight}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Weekday.Margin}" />
+    <Setter Property="Opacity" Value="0.88" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Grid.CalendarNavigation" TargetType="Button"
+         BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Width" Value="{ThemeResource Phiale.Design.Size.Grid.Calendar.Navigation.Button}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.Grid.Calendar.Navigation.Button}" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Grid.Calendar.Day}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Accent.Strong}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Grid.CalendarViewport" TargetType="ScrollViewer">
+    <Setter Property="HorizontalScrollMode" Value="Disabled" />
+    <Setter Property="HorizontalScrollBarVisibility" Value="Disabled" />
+    <Setter Property="VerticalScrollBarVisibility" Value="Hidden" />
+    <Setter Property="IsTabStop" Value="False" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Grid.CalendarDay" TargetType="CalendarViewDayItem">
+    <Setter Property="MinWidth" Value="{ThemeResource Phiale.Design.Size.Grid.Calendar.Day.Width}" />
+    <Setter Property="MinHeight" Value="{ThemeResource Phiale.Design.Size.Grid.Calendar.Day.Height}" />
+    <Setter Property="Margin" Value="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Day.NativeItem.Margin}" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="CalendarViewDayItem">
+          <Border IsHitTestVisible="False" AutomationProperties.AccessibilityView="Raw"
+                  BorderThickness="{ThemeResource Phiale.Design.Thickness.Border.Default}"
+                  CornerRadius="{ThemeResource Phiale.Design.Radius.Grid.Calendar.Day}"
+                  BorderBrush="{Binding Path=(design:CalendarSelectionFill.TodayBorder), RelativeSource={RelativeSource TemplatedParent}}" />
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Grid.Calendar" TargetType="CalendarView">
+    <Setter Property="CalendarViewDayItemStyle" Value="{StaticResource Phiale.Design.Style.Grid.CalendarDay}" />
+    <!-- Phiale layout with the native CalendarView parts for keyboard, selection and month paging. -->
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="CalendarView">
+          <Grid RowDefinitions="Auto,*,Auto" Background="{TemplateBinding Background}">
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="DisplayModeStates">
+                <VisualState x:Name="Month" />
+                <VisualState x:Name="Year">
+                  <VisualState.Setters>
+                    <Setter Target="MonthView.Visibility" Value="Collapsed" />
+                    <Setter Target="YearViewScrollViewer.Visibility" Value="Visible" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Decade">
+                  <VisualState.Setters>
+                    <Setter Target="MonthView.Visibility" Value="Collapsed" />
+                    <Setter Target="DecadeViewScrollViewer.Visibility" Value="Visible" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Border Padding="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Navigation.Padding}"
+                    BorderThickness="{ThemeResource Phiale.Design.Thickness.Border.Default}"
+                    BorderBrush="{ThemeResource Phiale.Design.Brush.Border.Default}"
+                    Background="{ThemeResource Phiale.Design.Brush.Surface.Secondary}"
+                    CornerRadius="{ThemeResource Phiale.Design.Radius.Grid.Calendar.Day}">
+              <Grid ColumnDefinitions="Auto,*,Auto">
+                <Button x:Name="PreviousButton" Style="{StaticResource Phiale.Design.Style.Grid.CalendarNavigation}"
+                        IsEnabled="{Binding TemplateSettings.HasMoreContentBefore, RelativeSource={RelativeSource TemplatedParent}}">
+                  <Path design:InputGlyph.Key="Phiale.Design.Geometry.Grid.Calendar.Previous" Stretch="None"
+                        Width="11" Height="15"
+                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                        Stroke="{ThemeResource Phiale.Design.Brush.Accent.Strong}" StrokeThickness="{ThemeResource Phiale.Design.Size.Grid.Calendar.Navigation.Stroke}" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round">
+                  </Path>
+                </Button>
+                <Button x:Name="HeaderButton" Grid.Column="1" HorizontalAlignment="Stretch"
+                        HorizontalContentAlignment="Center" Background="Transparent" BorderThickness="0"
+                        FontFamily="{ThemeResource Phiale.Design.Text.Default.FontFamily}"
+                        FontSize="{ThemeResource Phiale.Design.Text.Grid.Calendar.Month.FontSize}" Foreground="{ThemeResource Phiale.Design.Brush.Text.Primary}"
+                        FontWeight="{ThemeResource Phiale.Design.Text.Button.FontWeight}"
+                        Content="{Binding TemplateSettings.HeaderText, RelativeSource={RelativeSource TemplatedParent}}"
+                        IsEnabled="{Binding TemplateSettings.HasMoreViews, RelativeSource={RelativeSource TemplatedParent}}" />
+                <Button x:Name="NextButton" Grid.Column="2" Style="{StaticResource Phiale.Design.Style.Grid.CalendarNavigation}"
+                        IsEnabled="{Binding TemplateSettings.HasMoreContentAfter, RelativeSource={RelativeSource TemplatedParent}}">
+                  <Path design:InputGlyph.Key="Phiale.Design.Geometry.Grid.Calendar.Next" Stretch="None"
+                        Width="11" Height="15"
+                        HorizontalAlignment="Center" VerticalAlignment="Center"
+                        Stroke="{ThemeResource Phiale.Design.Brush.Accent.Strong}" StrokeThickness="{ThemeResource Phiale.Design.Size.Grid.Calendar.Navigation.Stroke}" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round">
+                  </Path>
+                </Button>
+              </Grid>
+            </Border>
+            <Grid Grid.Row="1" Margin="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Days.Margin}">
+              <Grid x:Name="MonthView" RowDefinitions="Auto,*">
+                <Grid x:Name="WeekDayNames" ColumnDefinitions="*,*,*,*,*,*,*">
+                  <TextBlock x:Name="WeekDay1" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=0}" />
+                  <TextBlock x:Name="WeekDay2" Grid.Column="1" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=1}" />
+                  <TextBlock x:Name="WeekDay3" Grid.Column="2" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=2}" />
+                  <TextBlock x:Name="WeekDay4" Grid.Column="3" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=3}" />
+                  <TextBlock x:Name="WeekDay5" Grid.Column="4" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=4}" />
+                  <TextBlock x:Name="WeekDay6" Grid.Column="5" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=5}" />
+                  <TextBlock x:Name="WeekDay7" Grid.Column="6" Style="{StaticResource Phiale.Design.Style.Grid.CalendarWeekday}" Text="{Binding Language, RelativeSource={RelativeSource TemplatedParent}, Converter={StaticResource Phiale.Design.Grid.Calendar.WeekdayConverter}, ConverterParameter=6}" />
+                </Grid>
+                <ScrollViewer x:Name="MonthViewScrollViewer" Grid.Row="1" Style="{StaticResource Phiale.Design.Style.Grid.CalendarViewport}">
+                  <primitives:CalendarPanel x:Name="MonthViewPanel" />
+                </ScrollViewer>
+              </Grid>
+              <ScrollViewer x:Name="YearViewScrollViewer" Visibility="Collapsed" Style="{StaticResource Phiale.Design.Style.Grid.CalendarViewport}">
+                <primitives:CalendarPanel x:Name="YearViewPanel" />
+              </ScrollViewer>
+              <ScrollViewer x:Name="DecadeViewScrollViewer" Visibility="Collapsed" Style="{StaticResource Phiale.Design.Style.Grid.CalendarViewport}">
+                <primitives:CalendarPanel x:Name="DecadeViewPanel" />
+              </ScrollViewer>
+            </Grid>
+
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+    <Setter Property="Width" Value="{ThemeResource Phiale.Design.Size.Grid.Calendar.Width}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.Grid.Calendar.Height}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="CalendarItemForeground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="CalendarItemBackground" Value="Transparent" />
+    <Setter Property="CalendarItemBorderBrush" Value="Transparent" />
+    <Setter Property="CalendarItemBorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CalendarItemCornerRadius" Value="{ThemeResource Phiale.Design.Radius.Grid.Calendar.Day}" />
+    <Setter Property="CalendarItemHoverBackground" Value="{ThemeResource Phiale.Design.Brush.Hover.Fill}" />
+    <Setter Property="HoverBorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Subtle}" />
+    <Setter Property="DayItemFontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="DayItemFontSize" Value="{ThemeResource Phiale.Design.Text.Grid.Calendar.Day.FontSize}" />
+    <Setter Property="DayItemFontWeight" Value="{ThemeResource Phiale.Design.Text.Button.FontWeight}" />
+    <Setter Property="DayItemMargin" Value="{ThemeResource Phiale.Design.Thickness.Grid.Calendar.Day.Margin}" />
+    <Setter Property="OutOfScopeForeground" Value="{ThemeResource Phiale.Design.Brush.Text.Muted}" />
+    <Setter Property="TodayBackground" Value="Transparent" />
+    <Setter Property="TodayForeground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="TodaySelectedInnerBorderBrush" Value="{ThemeResource Phiale.Design.Brush.Accent.Strong}" />
+    <Setter Property="SelectedForeground" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Text}" />
+    <Setter Property="SelectedBorderBrush" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+    <Setter Property="design:CalendarSelectionFill.Brush" Value="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}" />
+    <Setter Property="design:CalendarSelectionFill.TodayBorder" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+    <Setter Property="NumberOfWeeksInView" Value="6" />
+    <Setter Property="IsOutOfScopeEnabled" Value="True" />
+  </Style>
+
+
+
+  <DataTemplate x:Key="Phiale.Design.Template.Grid.DateTimeEditor">
+    <Border design:CalendarPopup.PrepareOnFocus="True" Background="{ThemeResource Phiale.Design.Brush.Surface.Base}"
+            BorderBrush="{ThemeResource Phiale.Design.Brush.Border.Default}"
+            BorderThickness="{ThemeResource Phiale.Design.Thickness.Border.Default}"
+            CornerRadius="{ThemeResource Phiale.Design.Radius.Input.Chrome}">
+      <Grid ColumnDefinitions="*,Auto">
+        <TextBox x:Name="PART_CellDateTimeText" Style="{StaticResource Phiale.Design.Style.TextBox}"
+                 MinWidth="0" MinHeight="0" Padding="8,0" VerticalContentAlignment="Center"
+                 BorderThickness="0" FontSize="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Button x:Name="PART_CellDateTimeCalendarButton" Grid.Column="1" IsTabStop="False"
+                Style="{StaticResource Phiale.Design.Style.Button.Tertiary}"
+                Width="{ThemeResource Phiale.Design.Size.Field.IconTarget.Normal}"
+                MinWidth="0" MinHeight="0" VerticalAlignment="Stretch" Padding="0"
+                BorderThickness="0" Background="Transparent" AutomationProperties.Name="Calendar">
+          <Path design:InputGlyph.Key="Phiale.Design.Geometry.Input.Calendar" Stretch="Uniform"
+                Width="{ThemeResource Phiale.Design.Size.Input.Icon}"
+                Height="{ThemeResource Phiale.Design.Size.Input.Icon}"
+                Stroke="{ThemeResource Phiale.Design.Brush.Text.Primary}"
+                StrokeThickness="{ThemeResource Phiale.Design.Size.Input.Icon.Stroke}"
+                StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+          <FlyoutBase.AttachedFlyout>
+            <Flyout Placement="BottomEdgeAlignedLeft">
+              <CalendarView x:Name="PART_CellDateTimeCalendar" SelectionMode="Single"
+                            Style="{ThemeResource Phiale.Design.Style.Grid.Calendar}" />
+            </Flyout>
+          </FlyoutBase.AttachedFlyout>
+        </Button>
+      </Grid>
+    </Border>
+  </DataTemplate>
+
+  <Style x:Key="Phiale.Design.Style.Input.RangeThumb" TargetType="ContentControl">
+    <Setter Property="Width" Value="24" />
+    <Setter Property="Height" Value="24" />
+    <Setter Property="UseSystemFocusVisuals" Value="False" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <Grid Background="Transparent" UseLayoutRounding="True">
+            <Ellipse x:Name="FocusRing" Width="24" Height="24" Stroke="{TemplateBinding Foreground}" StrokeThickness="2" Visibility="Collapsed" />
+            <Ellipse x:Name="HoverInk" Width="23" Height="23" Fill="{TemplateBinding BorderBrush}" Opacity="0.18" Visibility="Collapsed" />
+            <Border x:Name="ThumbBody" Width="17" Height="17" CornerRadius="9" Background="{TemplateBinding Background}"
+                    BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1.5">
+              <Border x:Name="ThumbDot" Width="9" Height="9" CornerRadius="5" Background="{TemplateBinding BorderBrush}"
+                      HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+          </Grid>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+
+  <Style x:Key="Phiale.Design.Style.Input.RangeValueBadge" TargetType="ContentControl">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Caption.FontSize}" />
+    <Setter Property="Padding" Value="5,1" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <ContentPresenter Content="{TemplateBinding Content}" Foreground="{TemplateBinding Foreground}"
+                            Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}" CornerRadius="3" />
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+
+  <Style x:Key="Phiale.Design.Style.Input.RadioOption" TargetType="RadioButton">
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="Padding" Value="6,4" />
+    <Setter Property="HorizontalContentAlignment" Value="Left" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+    <Setter Property="UseSystemFocusVisuals" Value="False" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="RadioButton">
+          <Border x:Name="RadioChrome" CornerRadius="{ThemeResource Phiale.Design.Radius.Medium}"
+                  BorderBrush="Transparent" BorderThickness="2" Padding="{TemplateBinding Padding}" Background="Transparent">
+            <VisualStateManager.VisualStateGroups>
+                <VisualStateGroup x:Name="CheckStates">
+                  <VisualState x:Name="Unchecked" />
+                  <VisualState x:Name="Checked">
+                    <VisualState.Setters>
+                      <Setter Target="RadioDot.Visibility" Value="Visible" />
+                    </VisualState.Setters>
+                  </VisualState>
+                  <VisualState x:Name="Indeterminate" />
+                </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+            <Grid ColumnSpacing="8">
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="16"/>
+                <ColumnDefinition Width="*"/>
+              </Grid.ColumnDefinitions>
+              <Grid HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Ellipse x:Name="RadioHalo" Width="24" Height="24" Fill="{ThemeResource Phiale.Design.Brush.Hover.Fill}" Visibility="Collapsed" />
+                <Ellipse x:Name="RadioOutline" Width="{ThemeResource Phiale.Design.Size.Radio.Outer}" Height="{ThemeResource Phiale.Design.Size.Radio.Outer}" Stroke="{ThemeResource Phiale.Design.Brush.Border.Input}" StrokeThickness="1"/>
+                <Ellipse x:Name="RadioDot" Width="{ThemeResource Phiale.Design.Size.Radio.Inner}" Height="{ThemeResource Phiale.Design.Size.Radio.Inner}" Fill="{ThemeResource Phiale.Design.Brush.Border.Accent}" Visibility="Collapsed"/>
+              </Grid>
+              <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="6" VerticalAlignment="Center">
+                <ContentPresenter x:Name="RadioCaption" Foreground="{TemplateBinding Foreground}"
+                                  Content="{TemplateBinding Content}" VerticalAlignment="Center" />
+                <Path x:Name="RadioLock" Width="12" Height="12" Stretch="Uniform" StrokeThickness="1"
+                      Stroke="{ThemeResource Phiale.Design.Brush.Text.Secondary}" Visibility="Collapsed"
+                      design:InputGlyph.Key="Phiale.Design.Geometry.Input.Lock" />
+              </StackPanel>
+            </Grid>
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+
+  <Style x:Key="Phiale.Design.Style.Input.SwitchGroupOption" TargetType="Border">
+    <Setter Property="BorderThickness" Value="2" />
+    <Setter Property="Padding" Value="1" />
+    <Setter Property="BorderBrush" Value="Transparent" />
+    <Setter Property="CornerRadius" Value="{ThemeResource Phiale.Design.Radius.Medium}" />
+  </Style>
+
+  <Style x:Key="Phiale.Design.Style.Input.CompactToggleSwitch" TargetType="ToggleSwitch">
+    <Setter Property="MinWidth" Value="0" />
+    <Setter Property="Padding" Value="2" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.Body.FontSize}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="FocusVisualPrimaryBrush" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="FocusVisualSecondaryThickness" Value="0" />
+  </Style>
+
+                                <DataTemplate x:Key="Phiale.Design.Template.ToolCard.Header">
+                                    <Border Style="{StaticResource Phiale.Design.Style.ToolCard.Header}">
+                                        <Grid Style="{StaticResource Phiale.Design.Style.ToolCard.HeaderLayout}" ColumnDefinitions="Auto,Auto,*,Auto,Auto">
+                                            <TextBlock Style="{StaticResource Phiale.Design.Style.ToolCard.DragGrip}" />
+                                            <Button x:Name="Collapse" Grid.Column="1" Style="{StaticResource Phiale.Design.Style.ChevronButton}" />
+                                            <TextBlock x:Name="Title" Grid.Column="2" Style="{StaticResource Phiale.Design.Style.ToolCard.Title}" />
+                                            <Button x:Name="Dock" Grid.Column="3" Style="{StaticResource Phiale.Design.Style.ToolCard.ActionButton}">
+                                                <ContentControl Style="{StaticResource Phiale.Design.Style.OptionsGlyph}" />
+                                            </Button>
+                                            <Button x:Name="Close" Grid.Column="4" Style="{StaticResource Phiale.Design.Style.ToolCard.CloseButton}" />
+                                        </Grid>
+                                    </Border>
+                                </DataTemplate>
+  <Style x:Key="Phiale.Design.Style.Workspace.Band" TargetType="ContentControl">
+      <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+      <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+      <Setter Property="Template">
+          <Setter.Value>
+              <ControlTemplate TargetType="ContentControl">
+                  <Border Style="{StaticResource Phiale.Design.Style.ToolCard.Surface}"
+                          BorderThickness="{TemplateBinding BorderThickness}"
+                          Padding="{ThemeResource Phiale.Design.Thickness.Workspace.Band.Padding}">
+                      <Grid ColumnSpacing="8">
+                          <Grid.ColumnDefinitions>
+                              <ColumnDefinition Width="Auto" />
+                              <ColumnDefinition Width="*" />
+                              <ColumnDefinition Width="Auto" />
+                          </Grid.ColumnDefinitions>
+                          <Border x:Name="PART_DragGrip" Background="Transparent"
+                                  Width="{ThemeResource Phiale.Design.Size.Workspace.Band.DragGrip}"
+                                  VerticalAlignment="Stretch">
+                              <TextBlock Margin="0" Style="{StaticResource Phiale.Design.Style.ToolCard.DragGrip}" />
+                          </Border>
+                          <ContentPresenter Grid.Column="1" VerticalAlignment="Center"
+                                            Content="{TemplateBinding Content}"
+                                            ContentTemplate="{TemplateBinding ContentTemplate}" />
+                          <Button x:Name="PART_BandClose" Grid.Column="2"
+                                  Command="{Binding CloseCommand, RelativeSource={RelativeSource TemplatedParent}}"
+                                  VerticalAlignment="Center"
+                                  Style="{StaticResource Phiale.Design.Style.ToolCard.CloseButton}" />
+                      </Grid>
+                  </Border>
+              </ControlTemplate>
+          </Setter.Value>
+      </Setter>
+  </Style>
+  <ControlTemplate x:Key="Phiale.Design.Template.Workspace.BandDockPreview" TargetType="ContentControl">
+    <Border Background="{ThemeResource Phiale.Design.Brush.Surface.Accent.Subtle}"
+            BorderBrush="{ThemeResource Phiale.Design.Brush.Border.Accent}"
+            BorderThickness="{ThemeResource Phiale.Design.Thickness.Border.Default}"
+            CornerRadius="{ThemeResource Phiale.Design.Radius.Medium}">
+      <design:DirectionalChevron Direction="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}" HorizontalAlignment="Center"
+          VerticalAlignment="Center" Foreground="{ThemeResource Phiale.Design.Brush.Text.Accent}"
+          Style="{StaticResource Phiale.Design.Style.DirectionalChevron}" />
+    </Border>
+  </ControlTemplate>
+  <Style x:Key="Phiale.Design.Style.Workspace.BandDockPreview" TargetType="ContentControl">
+    <Setter Property="Template" Value="{StaticResource Phiale.Design.Template.Workspace.BandDockPreview}" />
+    <Setter Property="Height" Value="{ThemeResource Phiale.Design.Size.ToolCard.ActionButton}" />
+    <Setter Property="IsHitTestVisible" Value="False" />
+    <Setter Property="Visibility" Value="Collapsed" />
+  </Style>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Add"><PathGeometry.Figures>
+      <PathFigure StartPoint="7,1" IsClosed="False" IsFilled="False"><LineSegment Point="7,13" /></PathFigure>
+      <PathFigure StartPoint="1,7" IsClosed="False" IsFilled="False"><LineSegment Point="13,7" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Remove"><PathGeometry.Figures>
+      <PathFigure StartPoint="2,3" IsClosed="False" IsFilled="False"><LineSegment Point="12,3" /></PathFigure>
+      <PathFigure StartPoint="5,1" IsClosed="False" IsFilled="False"><LineSegment Point="9,1" /></PathFigure>
+      <PathFigure StartPoint="3,3" IsClosed="False" IsFilled="False"><LineSegment Point="4,13" /><LineSegment Point="10,13" /><LineSegment Point="11,3" /></PathFigure>
+      <PathFigure StartPoint="6,5" IsClosed="False" IsFilled="False"><LineSegment Point="6,11" /></PathFigure>
+      <PathFigure StartPoint="8,5" IsClosed="False" IsFilled="False"><LineSegment Point="8,11" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Edit"><PathGeometry.Figures>
+      <PathFigure StartPoint="2,9" IsClosed="True" IsFilled="False"><LineSegment Point="2,12" /><LineSegment Point="5,12" /><LineSegment Point="12,5" /><LineSegment Point="9,2" /></PathFigure>
+      <PathFigure StartPoint="8,3" IsClosed="False" IsFilled="False"><LineSegment Point="11,6" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Apply"><PathGeometry.Figures>
+      <PathFigure StartPoint="2,7" IsClosed="False" IsFilled="False"><LineSegment Point="6,11" /><LineSegment Point="12,2" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Cancel"><PathGeometry.Figures>
+      <PathFigure StartPoint="3,3" IsClosed="False" IsFilled="False"><LineSegment Point="11,11" /></PathFigure>
+      <PathFigure StartPoint="11,3" IsClosed="False" IsFilled="False"><LineSegment Point="3,11" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Save"><PathGeometry.Figures>
+      <PathFigure StartPoint="2,1" IsClosed="True" IsFilled="False"><LineSegment Point="10,1" /><LineSegment Point="13,4" /><LineSegment Point="13,13" /><LineSegment Point="1,13" /><LineSegment Point="1,1" /></PathFigure>
+      <PathFigure StartPoint="4,1" IsClosed="False" IsFilled="False"><LineSegment Point="4,5" /><LineSegment Point="10,5" /><LineSegment Point="10,1" /></PathFigure>
+      <PathFigure StartPoint="4,13" IsClosed="False" IsFilled="False"><LineSegment Point="4,8" /><LineSegment Point="10,8" /><LineSegment Point="10,13" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Discard"><PathGeometry.Figures>
+      <PathFigure StartPoint="5,2" IsClosed="False" IsFilled="False"><LineSegment Point="1,6" /><LineSegment Point="5,10" /></PathFigure>
+      <PathFigure StartPoint="1,6" IsClosed="False" IsFilled="False"><LineSegment Point="8,6" /><BezierSegment Point1="14,6" Point2="14,13" Point3="8,13" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Changes"><PathGeometry.Figures>
+      <PathFigure StartPoint="4,2" IsClosed="False" IsFilled="False"><LineSegment Point="13,2" /></PathFigure>
+      <PathFigure StartPoint="4,7" IsClosed="False" IsFilled="False"><LineSegment Point="13,7" /></PathFigure>
+      <PathFigure StartPoint="4,12" IsClosed="False" IsFilled="False"><LineSegment Point="13,12" /></PathFigure>
+      <PathFigure StartPoint="1,2" IsClosed="False" IsFilled="False"><LineSegment Point="2,2" /></PathFigure>
+      <PathFigure StartPoint="1,7" IsClosed="False" IsFilled="False"><LineSegment Point="2,7" /></PathFigure>
+      <PathFigure StartPoint="1,12" IsClosed="False" IsFilled="False"><LineSegment Point="2,12" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <PathGeometry x:Key="Phiale.Design.Geometry.Action.Validation"><PathGeometry.Figures>
+      <PathFigure StartPoint="7,1" IsClosed="True" IsFilled="False"><LineSegment Point="13,13" /><LineSegment Point="1,13" /></PathFigure>
+      <PathFigure StartPoint="7,5" IsClosed="False" IsFilled="False"><LineSegment Point="7,9" /></PathFigure>
+      <PathFigure StartPoint="7,11" IsClosed="False" IsFilled="False"><LineSegment Point="7,12" /></PathFigure>
+    </PathGeometry.Figures></PathGeometry>
+  <Style x:Key="Phiale.Design.Style.Workspace.CommandGlyph" TargetType="ContentControl">
+    <Setter Property="Width" Value="14" />
+    <Setter Property="Height" Value="14" />
+    <Setter Property="Margin" Value="0,0,6,0" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="IsHitTestVisible" Value="False" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <Canvas Width="14" Height="14">
+            <Path StrokeThickness="1.4" StrokeStartLineCap="Round"
+                  StrokeEndLineCap="Round" StrokeLineJoin="Round" Stroke="{TemplateBinding Foreground}"
+                  design:InputGlyph.Key="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}" />
+          </Canvas>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupLabel" TargetType="TextBlock"
+         BasedOn="{StaticResource Phiale.Design.Style.Text.Secondary}">
+    <Setter Property="FontSize" Value="13" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="Margin" Value="0,0,8,0" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupPrompt" TargetType="TextBlock"
+         BasedOn="{StaticResource Phiale.Design.Style.Text.Secondary}">
+    <Setter Property="FontSize" Value="12" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Muted}" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="Margin" Value="0,0,10,0" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupDrop" TargetType="Border">
+    <Setter Property="MinHeight" Value="38" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Header}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="8" />
+    <Setter Property="Padding" Value="10,6" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupDropHighlight" TargetType="Border">
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+    <Setter Property="BorderThickness" Value="2" />
+    <Setter Property="CornerRadius" Value="8" />
+    <Setter Property="IsHitTestVisible" Value="False" />
+    <Setter Property="Visibility" Value="Collapsed" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupActions" TargetType="StackPanel">
+    <Setter Property="Margin" Value="8,0,0,0" />
+    <Setter Property="Spacing" Value="8" />
+    <Setter Property="Orientation" Value="Horizontal" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupChip" TargetType="Border">
+    <Setter Property="Padding" Value="8,3" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="BorderThickness" Value="{ThemeResource Phiale.Design.Thickness.Border.Default}" />
+    <Setter Property="CornerRadius" Value="8" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupChipAction" TargetType="Button"
+         BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Width" Value="18" />
+    <Setter Property="Height" Value="18" />
+    <Setter Property="MinWidth" Value="18" />
+    <Setter Property="MinHeight" Value="18" />
+    <Setter Property="Margin" Value="8,0,0,0" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="Background" Value="Transparent" />
+    <Setter Property="BorderThickness" Value="0" />
+    <Setter Property="CornerRadius" Value="9" />
+    <Setter Property="FontSize" Value="11" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Muted}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupChipText" TargetType="TextBlock"
+         BasedOn="{StaticResource Phiale.Design.Style.Text.Secondary}">
+    <Setter Property="FontSize" Value="11" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.GroupConnector" TargetType="ContentControl">
+    <Setter Property="Width" Value="48" />
+    <Setter Property="Height" Value="18" />
+    <Setter Property="Margin" Value="10,0" />
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <Viewbox>
+            <Path x:Name="GroupingConnectorPath"
+                  Data="M 0 8 H 16 C 24 8 24 12 32 12 H 40 M 36 8 L 40 12 L 36 16"
+                  Stroke="{ThemeResource Phiale.Design.Brush.Text.Muted}" StrokeThickness="1.6"
+                  StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" />
+          </Viewbox>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.ColumnDragPreview" TargetType="ContentControl">
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Secondary}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Primary}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="Tag" Value="{ThemeResource Phiale.Design.Brush.Focus.Ring}" />
+    <Setter Property="BorderThickness" Value="2" />
+    <Setter Property="Padding" Value="8,0,4,0" />
+    <Setter Property="FontFamily" Value="{ThemeResource Phiale.Design.Text.Default.FontFamily}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="Opacity" Value="0.96" />
+    <Setter Property="Visibility" Value="Collapsed" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                  BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}"
+                  CornerRadius="{ThemeResource Phiale.Design.Radius.Medium}">
+            <TextBlock Text="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}"
+                       FontFamily="{TemplateBinding FontFamily}" FontSize="{TemplateBinding FontSize}"
+                       Foreground="{TemplateBinding Foreground}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <x:Double x:Key="Phiale.Design.Opacity.Workspace.VerticalBandDockIdle">0.24</x:Double>
+  <x:Double x:Key="Phiale.Design.Opacity.Workspace.VerticalBandDockActive">0.62</x:Double>
+  <Style x:Key="Phiale.Design.Style.Workspace.VerticalBandDockPreview" TargetType="ContentControl">
+    <Setter Property="Height" Value="42" />
+    <Setter Property="Margin" Value="14" />
+    <Setter Property="Opacity" Value="{StaticResource Phiale.Design.Opacity.Workspace.VerticalBandDockIdle}" />
+    <Setter Property="Tag" Value="{StaticResource Phiale.Design.Opacity.Workspace.VerticalBandDockActive}" />
+    <Setter Property="IsHitTestVisible" Value="False" />
+    <Setter Property="Visibility" Value="Collapsed" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="ContentControl">
+          <Border Background="{ThemeResource Phiale.Design.Brush.Selection.Active.Fill}"
+                  BorderBrush="{ThemeResource Phiale.Design.Brush.Border.Accent}"
+                  BorderThickness="2" CornerRadius="12">
+            <TextBlock Text="{Binding Content, RelativeSource={RelativeSource TemplatedParent}}"
+                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                       FontSize="24" FontWeight="Bold"
+                       Foreground="{ThemeResource Phiale.Design.Brush.Border.Accent}" />
+          </Border>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.PanelRail" TargetType="Border">
+    <Setter Property="Width" Value="44" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.PanelRailChrome" TargetType="Border"
+         BasedOn="{StaticResource Phiale.Design.Style.ToolCard.Surface}">
+    <Setter Property="Margin" Value="8,0,0,0" />
+    <Setter Property="Padding" Value="0,8" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.PanelRailToggle" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.ChevronButton}">
+    <Setter Property="HorizontalAlignment" Value="Center" />
+    <Setter Property="Margin" Value="0,10,0,0" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.PanelRailTabs" TargetType="ScrollViewer">
+    <Setter Property="VerticalAlignment" Value="Center" />
+    <Setter Property="HorizontalAlignment" Value="Left" />
+    <Setter Property="VerticalScrollBarVisibility" Value="Hidden" />
+    <Setter Property="HorizontalScrollMode" Value="Disabled" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.Workspace.PanelRailTab" TargetType="Button" BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Width" Value="28" />
+    <Setter Property="MinWidth" Value="0" />
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="Padding" Value="0,11" />
+    <Setter Property="Margin" Value="0,-1,0,0" />
+    <Setter Property="Background" Value="{ThemeResource Phiale.Design.Brush.Surface.Base}" />
+    <Setter Property="BorderBrush" Value="{ThemeResource Phiale.Design.Brush.Border.Default}" />
+    <Setter Property="Foreground" Value="{ThemeResource Phiale.Design.Brush.Text.Secondary}" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="Template">
+      <Setter.Value>
+        <ControlTemplate TargetType="Button">
+          <design:RailTabChromePanel Background="Transparent">
+            <Path x:Name="Chrome" IsHitTestVisible="False"
+                    Data="M 0.5,0.5 L 16.5,5.5 Q 23.5,7.5 23.5,14.5 L 23.5,85.5 Q 23.5,92.5 16.5,94.5 L 0.5,99.5 Z"
+                    Stretch="Fill" Fill="{TemplateBinding Background}" Stroke="{TemplateBinding BorderBrush}" StrokeThickness="1" />
+            <ContentPresenter x:Name="Title" Content="{TemplateBinding Content}"
+                              Margin="{TemplateBinding Padding}" HorizontalAlignment="Center" VerticalAlignment="Center"
+                              Foreground="{TemplateBinding Foreground}" FontFamily="{TemplateBinding FontFamily}"
+                              FontSize="{TemplateBinding FontSize}" FontWeight="{TemplateBinding FontWeight}" />
+            <VisualStateManager.VisualStateGroups>
+              <VisualStateGroup x:Name="CommonStates">
+                <VisualState x:Name="Normal" />
+                <VisualState x:Name="PointerOver">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Stroke" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                    <Setter Target="Title.Foreground" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Pressed">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Stroke" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                    <Setter Target="Title.Foreground" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                  </VisualState.Setters>
+                </VisualState>
+                <VisualState x:Name="Disabled" />
+              </VisualStateGroup>
+              <VisualStateGroup x:Name="FocusStates">
+                <VisualState x:Name="Unfocused" />
+                <VisualState x:Name="PointerFocused" />
+                <VisualState x:Name="Focused">
+                  <VisualState.Setters>
+                    <Setter Target="Chrome.Stroke" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                    <Setter Target="Title.Foreground" Value="{ThemeResource Phiale.Design.Brush.Accent}" />
+                  </VisualState.Setters>
+                </VisualState>
+              </VisualStateGroup>
+            </VisualStateManager.VisualStateGroups>
+          </design:RailTabChromePanel>
+        </ControlTemplate>
+      </Setter.Value>
+    </Setter>
+  </Style>
+  <DataTemplate x:Key="Phiale.Design.Template.ToolCard.Header.CloseOnly">
+    <Border Style="{StaticResource Phiale.Design.Style.ToolCard.Header}">
+      <Grid Style="{StaticResource Phiale.Design.Style.ToolCard.HeaderLayout}" ColumnDefinitions="Auto,*,Auto">
+        <TextBlock Style="{StaticResource Phiale.Design.Style.ToolCard.DragGrip}" />
+        <TextBlock x:Name="Title" Grid.Column="1" Style="{StaticResource Phiale.Design.Style.ToolCard.Title}" />
+        <Button x:Name="Close" Grid.Column="2" Style="{StaticResource Phiale.Design.Style.ToolCard.CloseButton}" />
+      </Grid>
+    </Border>
+  </DataTemplate>
+
+  <Style x:Key="Phiale.Design.Style.GridOptions.Label" TargetType="TextBlock"
+         BasedOn="{StaticResource Phiale.Design.Style.Text.Secondary}">
+    <Setter Property="FontWeight" Value="SemiBold" />
+    <Setter Property="FontSize" Value="15" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Section" TargetType="TextBlock"
+         BasedOn="{StaticResource Phiale.Design.Style.GridOptions.Label}">
+    <Setter Property="Margin" Value="0,16,0,0" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Hint" TargetType="TextBlock"
+         BasedOn="{StaticResource Phiale.Design.Style.Text.Secondary}">
+    <Setter Property="TextWrapping" Value="Wrap" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Combo" TargetType="ComboBox"
+         BasedOn="{StaticResource Phiale.Design.Style.ComboBox}">
+    <Setter Property="HorizontalAlignment" Value="Stretch" />
+    <Setter Property="MinHeight" Value="32" />
+    <Setter Property="Padding" Value="10,5" />
+    <Setter Property="Margin" Value="0,6,0,0" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Number" TargetType="TextBox"
+         BasedOn="{StaticResource Phiale.Design.Style.TextBox}">
+    <Setter Property="MinHeight" Value="30" />
+    <Setter Property="Padding" Value="10,4" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Check" TargetType="CheckBox"
+         BasedOn="{StaticResource Phiale.Design.Style.CheckBox}">
+    <Setter Property="Margin" Value="0,4,0,0" />
+    <Setter Property="Padding" Value="8,7" />
+    <Setter Property="MinHeight" Value="32" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Radio" TargetType="RadioButton"
+         BasedOn="{StaticResource Phiale.Design.Style.Input.RadioOption}">
+    <Setter Property="Margin" Value="16,4,0,0" />
+    <Setter Property="Padding" Value="8,7" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+  </Style>
+  <Style x:Key="Phiale.Design.Style.GridOptions.Link" TargetType="Button"
+         BasedOn="{StaticResource Phiale.Design.Style.Button.Tertiary}">
+    <Setter Property="Margin" Value="0,4,0,0" />
+    <Setter Property="HorizontalAlignment" Value="Stretch" />
+    <Setter Property="HorizontalContentAlignment" Value="Left" />
+    <Setter Property="Padding" Value="8,7" />
+    <Setter Property="FontSize" Value="{ThemeResource Phiale.Design.Text.BodySmall.FontSize}" />
+    <Setter Property="FontWeight" Value="Normal" />
+  </Style>
+</ResourceDictionary>
