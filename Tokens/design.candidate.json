@@ -865,6 +865,11 @@
       "value": "170"
     },
     {
+      "key": "Phiale.Design.Opacity.Panel.Floating",
+      "kind": "double",
+      "value": "0.94"
+    },
+    {
       "key": "Phiale.Design.Opacity.Wheel.Near",
       "kind": "double",
       "value": ".96"
