@@ -1,7 +1,7 @@
 <ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
- xmlns:design="clr-namespace:Phiale.Design.Wpf">
-    <ResourceDictionary.MergedDictionaries><ResourceDictionary Source="DisclosureGlyphs.xaml"/><ResourceDictionary Source="OptionsGlyphs.xaml"/><ResourceDictionary Source="ActionGlyphs.xaml"/></ResourceDictionary.MergedDictionaries>
+ xmlns:design="clr-namespace:Phiale.Design.Wpf" xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <ResourceDictionary.MergedDictionaries><ResourceDictionary Source="DisclosureGlyphs.xaml"/><ResourceDictionary Source="OptionsGlyphs.xaml"/><ResourceDictionary Source="ActionGlyphs.xaml"/><ResourceDictionary Source="OptionsCard.xaml"/></ResourceDictionary.MergedDictionaries>
     <design:RoundedContentClipConverter x:Key="Phiale.Design.Internal.RoundedContentClip"/>
     <!-- Explicit styles only. The host imports Palette.xaml separately so overrides keep their scope. -->
     <Style x:Key="Phiale.Design.Internal.ComboBoxItem" TargetType="{x:Type ComboBoxItem}">

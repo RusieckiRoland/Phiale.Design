@@ -52,3 +52,15 @@ Add the Design dictionaries after `XamlControlsResources`.
 ```
 
 See [LICENSE.md](LICENSE.md) for the license terms.
+
+## Compact icon button
+
+Use `Phiale.Design.Style.Button.CompactIcon` for compact buttons whose content is an icon. The WPF style and Avalonia theme use a 34 × 30 DIP surface with centered content. They inherit the keyboard-focus and interaction states of the secondary button. Provide an accessible name and tooltip at the call site.
+
+Use `Phiale.Design.Style.Button.InlineAction` for compact secondary actions in a toolbar or dialog header. Its surface and outline are transparent at rest and when disabled. Hover, press and keyboard focus use the existing Design interaction states.
+
+The platform dictionaries live in Themes/CompactIconButton.xaml and Themes/CompactIconButton.axaml. Phiale.Design.ActionStyles packages the same dictionaries as source assets for applications that use a pinned Phiale.Design runtime.
+
+## Text button
+
+Use `Phiale.Design.Style.Button.Text` for text actions that should sit below the main action in the visual hierarchy, such as cancelling a draft. The resting state has a transparent background and border. Hover, pressed, disabled and keyboard-focus states follow the secondary button. The WPF and Avalonia dictionaries are also included in Phiale.Design.ActionStyles.

@@ -1,5 +1,5 @@
 <ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:p="using:Avalonia.Controls.Primitives" xmlns:design="using:Phiale.Design.Avalonia" xmlns:converters="using:Avalonia.Data.Converters">
-    <ResourceDictionary.MergedDictionaries><ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/ActionGlyphs.axaml"/></ResourceDictionary.MergedDictionaries>
+    <ResourceDictionary.MergedDictionaries><ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/ActionGlyphs.axaml"/><ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/GetStarted.axaml"/></ResourceDictionary.MergedDictionaries>
 <!-- A high-contrast separator remains visible without hover or keyboard focus. -->
 <ResourceDictionary.ThemeDictionaries>
   <ResourceDictionary x:Key="Light"><x:Double x:Key="Phiale.Design.Internal.Panel.Splitter.IdleOpacity">0</x:Double></ResourceDictionary>
@@ -90,6 +90,8 @@
         <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
     </ControlTheme>
     <ControlTheme x:Key="Phiale.Design.Style.Button.Secondary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="HorizontalContentAlignment" Value="Center" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
         <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
         <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Border.Default}" />
         <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
@@ -130,6 +132,8 @@
         </Style>
     </ControlTheme>
     <ControlTheme x:Key="Phiale.Design.Style.Button.Primary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="HorizontalContentAlignment" Value="Center" />
+        <Setter Property="VerticalContentAlignment" Value="Center" />
         <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" />
         <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" />
         <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Action.Primary.Text}" />

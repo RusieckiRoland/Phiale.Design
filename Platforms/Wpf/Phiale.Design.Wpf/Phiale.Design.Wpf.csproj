@@ -20,10 +20,17 @@
     <Page Include="Themes/Palette.xaml" />
     <Page Include="Themes/HighContrastBlack.xaml" />
     <Page Include="Themes/Controls.xaml" />
+    <Page Include="Themes/ApplicationScrollBars.xaml" />
+    <Page Include="$(IntermediateOutputPath)Themes/OptionsCard.xaml" Link="Themes/OptionsCard.xaml" />
+    <Page Include="Themes/CompactIconButton.xaml" />
+    <Page Include="$(IntermediateOutputPath)Themes/GuidedDialog.xaml" Link="Themes/GuidedDialog.xaml" />
+    <Page Include="$(IntermediateOutputPath)Themes/PopupMenu.xaml" Link="Themes/PopupMenu.xaml" />
     <Page Include="Themes/ToolCards.xaml" />
     <Page Include="Themes/Forms.xaml" />
     <Page Include="Themes/SegmentedChoices.xaml" />
     <Page Include="Themes/Panels.xaml" />
+    <Page Include="Themes/WorkspaceGlyphs.xaml" />
+    <Page Include="$(IntermediateOutputPath)Themes/DragGrip.xaml" Link="Themes/DragGrip.xaml" />
     <Page Include="Themes/Chevrons.xaml" />
     <Page Include="Themes/DisclosureGlyphs.xaml" />
     <Page Include="Themes/OptionsGlyphs.xaml" />
@@ -45,4 +52,30 @@
     <Resource Include="../../../Assets/Fonts/Twemoji/TwemojiMozilla.ttf;../../../Assets/Fonts/Twemoji/sequences.tsv" Link="Assets/Fonts/Twemoji/%(Filename)%(Extension)" />
     <None Include="../../../Assets/Fonts/Twemoji/*.md;../../../Assets/Fonts/Twemoji/*LICENSE.txt" Pack="true" PackagePath="licenses/Twemoji/%(Filename)%(Extension)" />
   </ItemGroup>
+  <Target Name="PrepareOptionsCardDictionary" BeforeTargets="MarkupCompilePass1">
+    <ReadLinesFromFile File="$(MSBuildProjectDirectory)/Themes/GuidedDialog.xaml">
+      <Output TaskParameter="Lines" ItemName="_GuidedDialogLines" />
+    </ReadLinesFromFile>
+    <WriteLinesToFile File="$(IntermediateOutputPath)Themes/GuidedDialog.xaml"
+                      Lines="@(_GuidedDialogLines->Replace('%3Bassembly=Phiale.Design.Wpf', ''))"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ReadLinesFromFile File="$(MSBuildProjectDirectory)/Themes/OptionsCard.xaml">
+      <Output TaskParameter="Lines" ItemName="_OptionsCardLines" />
+    </ReadLinesFromFile>
+    <WriteLinesToFile File="$(IntermediateOutputPath)Themes/OptionsCard.xaml"
+                      Lines="@(_OptionsCardLines->Replace('%3Bassembly=Phiale.Design.Wpf', ''))"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ReadLinesFromFile File="$(MSBuildProjectDirectory)/Themes/PopupMenu.xaml">
+      <Output TaskParameter="Lines" ItemName="_PopupMenuLines" />
+    </ReadLinesFromFile>
+    <WriteLinesToFile File="$(IntermediateOutputPath)Themes/PopupMenu.xaml"
+                      Lines="@(_PopupMenuLines->Replace('%3Bassembly=Phiale.Design.Wpf', ''))"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <ReadLinesFromFile File="$(MSBuildProjectDirectory)/Themes/DragGrip.xaml">
+      <Output TaskParameter="Lines" ItemName="_DragGripLines" />
+    </ReadLinesFromFile>
+    <WriteLinesToFile File="$(IntermediateOutputPath)Themes/DragGrip.xaml"
+                      Lines="@(_DragGripLines->Replace('%3Bassembly=Phiale.Design.Wpf', ''))"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
 </Project>

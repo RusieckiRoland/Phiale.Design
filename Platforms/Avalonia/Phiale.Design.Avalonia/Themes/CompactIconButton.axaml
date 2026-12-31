@@ -1,0 +1,32 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/Controls.axaml" />
+  </ResourceDictionary.MergedDictionaries>
+  <ControlTheme x:Key="Phiale.Design.Style.Button.CompactIcon" TargetType="Button"
+                BasedOn="{StaticResource Phiale.Design.Style.Button.Secondary}">
+    <Setter Property="Width" Value="34" />
+    <Setter Property="Height" Value="30" />
+    <Setter Property="MinHeight" Value="0" />
+    <Setter Property="Padding" Value="0" />
+    <Setter Property="HorizontalContentAlignment" Value="Center" />
+    <Setter Property="VerticalContentAlignment" Value="Center" />
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.Button.Text" TargetType="Button"
+                BasedOn="{StaticResource Phiale.Design.Style.Button.Secondary}">
+    <Style Selector="^:not(:pointerover):not(:focus-visible):not(:pressed):not(:disabled) /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderBrush" Value="Transparent" />
+    </Style>
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.Button.InlineAction" TargetType="Button"
+                BasedOn="{StaticResource Phiale.Design.Style.Button.Text}">
+    <Setter Property="MinWidth" Value="28" />
+    <Setter Property="MinHeight" Value="30" />
+    <Setter Property="Padding" Value="6,2" />
+    <Style Selector="^:disabled /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderBrush" Value="Transparent" />
+    </Style>
+  </ControlTheme>
+</ResourceDictionary>

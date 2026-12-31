@@ -1,0 +1,31 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/Controls.axaml"/>
+  </ResourceDictionary.MergedDictionaries>
+  <ControlTheme x:Key="Phiale.Design.Style.GuidedDialog.Back" TargetType="Button"
+                BasedOn="{StaticResource Phiale.Design.Style.Button.Secondary}">
+    <Setter Property="Height" Value="38"/>
+    <Setter Property="MinHeight" Value="38"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+    <Setter Property="MinWidth" Value="78"/>
+    <Setter Property="Padding" Value="10,4"/>
+    <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Accent}"/>
+    <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Accent}"/>
+    <Style Selector="^:not(:pointerover):not(:focus-visible):not(:pressed) /template/ ContentPresenter#PART_ContentPresenter">
+      <Setter Property="Background" Value="Transparent"/>
+      <Setter Property="BorderBrush" Value="Transparent"/>
+    </Style>
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.GuidedDialog.NavigationSeparator" TargetType="Border">
+    <Setter Property="Width" Value="1"/>
+    <Setter Property="Height" Value="26"/>
+    <Setter Property="Margin" Value="13,0,18,0"/>
+    <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Border.Subtle}"/>
+    <Setter Property="VerticalAlignment" Value="Center"/>
+  </ControlTheme>
+  <ControlTheme x:Key="Phiale.Design.Style.GuidedDialog.NavigationDivider" TargetType="Border"
+                BasedOn="{StaticResource Phiale.Design.Style.GuidedDialog.NavigationSeparator}">
+    <Setter Property="Width" Value="NaN"/>
+    <Setter Property="Margin" Value="0"/>
+  </ControlTheme>
+</ResourceDictionary>

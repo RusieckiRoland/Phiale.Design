@@ -1,0 +1,117 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:design="using:Phiale.Design.Avalonia">
+    <ResourceDictionary.ThemeDictionaries>
+        <ResourceDictionary x:Key="Light">
+            <SolidColorBrush x:Key="Phiale.Design.Internal.GetStarted.CardBorder" Color="Transparent" />
+            <SolidColorBrush x:Key="Phiale.Design.Internal.GetStarted.IllustrationMask" Color="White" />
+            <x:Double x:Key="Phiale.Design.Internal.GetStarted.IllustrationOpacity">1</x:Double>
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="Dark">
+            <SolidColorBrush x:Key="Phiale.Design.Internal.GetStarted.CardBorder" Color="Transparent" />
+            <RadialGradientBrush x:Key="Phiale.Design.Internal.GetStarted.IllustrationMask"
+                                 Center="50%,50%" GradientOrigin="50%,50%" RadiusX="48%" RadiusY="48%">
+                <GradientStop Color="White" Offset="0.25" />
+                <GradientStop Color="White" Offset="0.46" />
+                <GradientStop Color="Transparent" Offset="1" />
+            </RadialGradientBrush>
+            <x:Double x:Key="Phiale.Design.Internal.GetStarted.IllustrationOpacity">0.53</x:Double>
+        </ResourceDictionary>
+        <ResourceDictionary x:Key="{x:Static design:DesignThemeVariants.HighContrast}">
+            <SolidColorBrush x:Key="Phiale.Design.Internal.GetStarted.CardBorder" Color="{design:SystemColor Role=WindowText, Fallback=#FFFFFF}" />
+            <SolidColorBrush x:Key="Phiale.Design.Internal.GetStarted.IllustrationMask" Color="Transparent" />
+            <x:Double x:Key="Phiale.Design.Internal.GetStarted.IllustrationOpacity">0</x:Double>
+        </ResourceDictionary>
+    </ResourceDictionary.ThemeDictionaries>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Illustration" TargetType="Image">
+        <Setter Property="Opacity" Value="{DynamicResource Phiale.Design.Internal.GetStarted.IllustrationOpacity}" />
+        <Setter Property="OpacityMask" Value="{DynamicResource Phiale.Design.Internal.GetStarted.IllustrationMask}" />
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Group" TargetType="Border">
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Secondary}" />
+        <Setter Property="CornerRadius" Value="14" />
+        <Setter Property="Padding" Value="8" />
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Card" TargetType="Border">
+        <Setter Property="Margin" Value="0,0,0,8" />
+        <Setter Property="Padding" Value="12,10" />
+        <Setter Property="CornerRadius" Value="11" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Internal.GetStarted.CardBorder}" />
+        <Setter Property="Background" Value="{DynamicResource Phiale.Design.Brush.Surface.Base}" />
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Heading" TargetType="TextBlock">
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.Body.FontSize}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+        <Setter Property="FontWeight" Value="Bold" />
+        <Setter Property="TextWrapping" Value="Wrap" />
+        <Setter Property="VerticalAlignment" Value="Center" />
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Link" TargetType="Button">
+        <Setter Property="FontFamily" Value="{DynamicResource Phiale.Design.Text.Default.FontFamily}" />
+        <Setter Property="FontSize" Value="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}" />
+        <Setter Property="Foreground" Value="{DynamicResource Phiale.Design.Brush.Text.Accent}" />
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderBrush" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="1" />
+        <Setter Property="MinHeight" Value="25" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="Template">
+            <ControlTemplate>
+                <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="4" Padding="1,2">
+                    <Grid ColumnDefinitions="*,Auto">
+                        <TextBlock Text="{TemplateBinding Content}" TextDecorations="Underline" TextWrapping="Wrap" VerticalAlignment="Center"
+                                   Foreground="{TemplateBinding Foreground}" FontSize="{TemplateBinding FontSize}" FontFamily="{TemplateBinding FontFamily}" />
+                        <Path Grid.Column="1" Data="M 2,5 L 2,10 10,10 10,5 M 6,2 L 10,2 10,6 M 5,7 L 10,2" Stretch="Uniform"
+                              Stroke="{TemplateBinding Foreground}" StrokeThickness="1.25" StrokeJoin="Round"
+                              Width="12" Height="12" Margin="8,0,0,0" VerticalAlignment="Center" />
+                    </Grid>
+                </Border>
+            </ControlTemplate>
+        </Setter>
+        <Style Selector="^:pointerover"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Text.Accent}" /></Style>
+        <Style Selector="^:focus-visible"><Setter Property="BorderBrush" Value="{DynamicResource Phiale.Design.Brush.Text.Accent}" /></Style>
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Numbered" TargetType="ItemsControl">
+        <Setter Property="Template"><ControlTemplate><ItemsPresenter /></ControlTemplate></Setter>
+        <Setter Property="ItemTemplate">
+            <DataTemplate>
+                <Grid ColumnDefinitions="22,*" Margin="0,2,0,3">
+                    <Border Background="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" Width="17" Height="17" CornerRadius="9"
+                            VerticalAlignment="Top" HorizontalAlignment="Center">
+                        <design:GetStartedOrdinal FontFamily="{DynamicResource Phiale.Design.Text.Default.FontFamily}"
+                            Foreground="{DynamicResource Phiale.Design.Brush.Action.Primary.Text}"
+                            VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="10" FontWeight="SemiBold" />
+                    </Border>
+                    <TextBlock Grid.Column="1" Margin="4,0,0,0" Text="{Binding}" TextWrapping="Wrap" VerticalAlignment="Center"
+                               FontSize="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}"
+                               FontFamily="{DynamicResource Phiale.Design.Text.Default.FontFamily}"
+                               Foreground="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+                </Grid>
+            </DataTemplate>
+        </Setter>
+    </ControlTheme>
+
+    <ControlTheme x:Key="Phiale.Design.Style.GetStarted.Bulleted" TargetType="ItemsControl">
+        <Setter Property="Template"><ControlTemplate><ItemsPresenter /></ControlTemplate></Setter>
+        <Setter Property="ItemTemplate">
+            <DataTemplate>
+                <Grid ColumnDefinitions="15,*" Margin="0,2,0,3">
+                    <Border Background="{DynamicResource Phiale.Design.Brush.Action.Primary.Fill}" Width="4" Height="4" CornerRadius="2" Margin="0,6,0,0"
+                            VerticalAlignment="Top" HorizontalAlignment="Center" />
+                    <TextBlock Grid.Column="1" Margin="4,0,0,0" Text="{Binding}" TextWrapping="Wrap"
+                               FontSize="{DynamicResource Phiale.Design.Text.BodySmall.FontSize}"
+                               FontFamily="{DynamicResource Phiale.Design.Text.Default.FontFamily}"
+                               Foreground="{DynamicResource Phiale.Design.Brush.Text.Primary}" />
+                </Grid>
+            </DataTemplate>
+        </Setter>
+    </ControlTheme>
+</ResourceDictionary>

@@ -373,6 +373,7 @@
     <Thickness x:Key="Phiale.Design.Thickness.InputPopup.Accept.Margin">4</Thickness>
     <x:Double x:Key="Phiale.Design.Duration.Input.Switch">120</x:Double>
     <x:Double x:Key="Phiale.Design.Duration.Cylinder.Snap">170</x:Double>
+    <x:Double x:Key="Phiale.Design.Opacity.Panel.Floating">0.94</x:Double>
     <x:Double x:Key="Phiale.Design.Opacity.Wheel.Near">.96</x:Double>
     <x:Double x:Key="Phiale.Design.Opacity.Wheel.Edge">.72</x:Double>
     <x:Double x:Key="Phiale.Design.Scale.Wheel.Near">.99</x:Double>

@@ -1,0 +1,10 @@
+<ResourceDictionary xmlns="https://github.com/avaloniaui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:p="using:Avalonia.Controls.Primitives">
+  <ResourceDictionary.MergedDictionaries>
+    <ResourceInclude Source="avares://Phiale.Design.Avalonia/Themes/Controls.axaml" />
+  </ResourceDictionary.MergedDictionaries>
+  <!-- Use the named theme for scroll bars created by control templates, too. -->
+  <ControlTheme x:Key="{x:Type p:ScrollBar}" TargetType="p:ScrollBar"
+                BasedOn="{StaticResource Phiale.Design.Style.ScrollBar}" />
+</ResourceDictionary>

@@ -11,6 +11,12 @@ public static class InputIconData
     public const string Info = "M8,1.9 A6.1,6.1 0 1 0 8.01,1.9 Z M8,7.3 V11.4 M8,4.9 V5.1";
     public const string Success = "M8,1.9 A6.1,6.1 0 1 0 8.01,1.9 Z M4.5,8 L7,10.5 L11.5,5.5";
     public const string Loading = "M8,2 A6,6 0 1 1 2,8";
+    /// <summary>Six filled dots in the shared 16 DIP input glyph box.</summary>
+    public const string DragGrip =
+        "M5,4 A1,1 0 1 1 7,4 A1,1 0 1 1 5,4 Z M9,4 A1,1 0 1 1 11,4 A1,1 0 1 1 9,4 Z " +
+        "M5,8 A1,1 0 1 1 7,8 A1,1 0 1 1 5,8 Z M9,8 A1,1 0 1 1 11,8 A1,1 0 1 1 9,8 Z " +
+        "M5,12 A1,1 0 1 1 7,12 A1,1 0 1 1 5,12 Z M9,12 A1,1 0 1 1 11,12 A1,1 0 1 1 9,12 Z";
+
     public const double Size = 16;
     public const double StrokeThickness = 1.4;
 }

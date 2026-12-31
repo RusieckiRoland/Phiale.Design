@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <PackageId>Phiale.Design.ActionStyles</PackageId>
+    <Version>0.1.0-preview.3</Version>
+    <Authors>Roland Rusiecki</Authors>
+    <Description>Shared Phiale.Design styles for compact icon and text buttons.</Description>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+    <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
+    <PackageReleaseNotes>Adds the text button style for secondary actions in WPF and Avalonia.</PackageReleaseNotes>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../LICENSE.md" Pack="true" PackagePath="/" />
+    <None Include="../Platforms/Wpf/Phiale.Design.Wpf/Themes/CompactIconButton.xaml" Pack="true" PackagePath="styles/Wpf/" />
+    <None Include="../Platforms/Avalonia/Phiale.Design.Avalonia/Themes/CompactIconButton.axaml" Pack="true" PackagePath="styles/Avalonia/" />
+  <None Include="../Platforms/Wpf/Phiale.Design.Wpf/Themes/DragGrip.xaml" Pack="true" PackagePath="styles/Wpf/" /><None Include="../Platforms/Avalonia/Phiale.Design.Avalonia/Themes/DragGrip.axaml" Pack="true" PackagePath="styles/Avalonia/" /><None Include="../Platforms/WinUI3/Phiale.Design.WinUI/Themes/DragGrip.xaml" Pack="true" PackagePath="styles/WinUI/" /></ItemGroup>
+</Project>
